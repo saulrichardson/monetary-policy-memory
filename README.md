@@ -2,7 +2,7 @@
 
 **Saul Richardson · December 2026**
 
-[Read the paper (PDF)](paper/paper.pdf) · [Replication guide](REPRODUCING.md) · [Data sources](DATA_AND_LICENSES.md) · [Citation](CITATION.cff)
+[Read the paper (PDF)](paper/paper.pdf) · [Run the analysis](REPRODUCING.md) · [Data sources](DATA_AND_LICENSES.md) · [Citation](CITATION.cff)
 
 If inflation falls short of target for a year, how long should a central bank keep that shortfall on its books? A promise to make up the difference later can change spending today. Its effect depends on what people expect the bank to do and how much the announcement actually tells them.
 
@@ -18,7 +18,7 @@ I compare two optimized interest-rate rules. Both carry forward the previous rat
 - Greater confidence in the future rate path can improve both policies while eliminating the advantage of the tally. The simpler rule catches up.
 - Holding the other coefficients fixed, the ranking changes at a quarterly retention factor of **0.619**. When the horizon is omitted from controlled announcements, **55 of 96** comparisons have no unique answer.
 
-The historical test covers 2008–2026. At four quarters the model beats persistence for inflation (2.73 versus 3.70 percentage points RMSE) and loses for rates (2.00 versus 1.32). The policy comparisons are counterfactuals within the model.
+The historical test covers 2008–2026. At four quarters the model beats persistence for inflation (2.73 versus 3.70 percentage points RMSE) and loses for rates (2.00 versus 1.32).
 
 ## Reproduce
 
