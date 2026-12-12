@@ -144,15 +144,18 @@ def tune(beliefs: Beliefs, kind: str, start: Rule, cap: float | None = None,
         opt = minimize(objective, x0, method="SLSQP", bounds=bounds,
                        constraints=[{"type": "ineq", "fun": slack}],
                        options={"ftol": 1e-10, "maxiter": 300})
-        m = calc(opt.x)
-        if m is None or m["rate_sd"] > cap + 2e-6:
-            continue
-        if best is None or m["loss"] < float(best["loss"]):
-            best = {"kind": kind, "rho": float(opt.x[0]), "k_pi": float(opt.x[1]),
-                    "k_x": float(opt.x[2]),
-                    "decay": float(opt.x[3]) if free_decay else float("nan"),
-                    "loss": m["loss"], "rate_sd": m["rate_sd"],
-                    "inflation_sd": m["inflation_sd"], "output_gap_sd": m["output_gap_sd"]}
+        # A feasible nested comparator can be better than the SLSQP endpoint
+        # when the solver steps slightly back from the volatility boundary.
+        for candidate in (x0, opt.x):
+            m = calc(candidate)
+            if m is None or m["rate_sd"] > cap + 2e-6:
+                continue
+            if best is None or m["loss"] < float(best["loss"]):
+                best = {"kind": kind, "rho": float(candidate[0]), "k_pi": float(candidate[1]),
+                        "k_x": float(candidate[2]),
+                        "decay": float(candidate[3]) if free_decay else float("nan"),
+                        "loss": m["loss"], "rate_sd": m["rate_sd"],
+                        "inflation_sd": m["inflation_sd"], "output_gap_sd": m["output_gap_sd"]}
     if best is None:
         raise ValueError(f"No feasible {kind} rule at {beliefs}")
     v = [best["rho"], best["k_pi"], best["k_x"]]
