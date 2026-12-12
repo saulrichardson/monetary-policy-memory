@@ -1,0 +1,1690 @@
+[
+  {
+    "id": "confirmation_0_plain_summary35",
+    "split": "confirmation",
+    "setting": 0,
+    "variant": "summary35",
+    "message": "Aster updates policy memory as 0.7\u00d7previous memory plus the current inflation gap. The policy rate is 0.6\u00d7previous rate + 0.5\u00d7new memory + 0.3\u00d7current output gap. Memory retention is bounded between 0 and 1.",
+    "questions": [
+      {
+        "id": 0,
+        "A": {
+          "previous_rate": -2.0,
+          "inflation_gap": -1.0,
+          "output_gap": -1.0,
+          "previous_memory": -2.0
+        },
+        "B": {
+          "previous_rate": -2.0,
+          "inflation_gap": -1.0,
+          "output_gap": -1.0,
+          "previous_memory": -2.0
+        }
+      },
+      {
+        "id": 1,
+        "A": {
+          "previous_rate": -1.0,
+          "inflation_gap": -2.0,
+          "output_gap": 2.0,
+          "previous_memory": 0.0
+        },
+        "B": {
+          "previous_rate": -1.0,
+          "inflation_gap": -2.0,
+          "output_gap": 2.0,
+          "previous_memory": -3.0
+        }
+      },
+      {
+        "id": 2,
+        "A": {
+          "previous_rate": -1.0,
+          "inflation_gap": -1.0,
+          "output_gap": -1.0,
+          "previous_memory": 1.0
+        },
+        "B": {
+          "previous_rate": -1.0,
+          "inflation_gap": -1.0,
+          "output_gap": -1.0,
+          "previous_memory": 4.0
+        }
+      },
+      {
+        "id": 3,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": -1.0,
+          "output_gap": 0.0,
+          "previous_memory": 4.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 0.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        }
+      },
+      {
+        "id": 4,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": -2.0,
+          "output_gap": 0.0,
+          "previous_memory": 4.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 0.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        }
+      },
+      {
+        "id": 5,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": -3.0,
+          "output_gap": 0.0,
+          "previous_memory": 4.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 0.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        }
+      },
+      {
+        "id": 6,
+        "A": {
+          "previous_rate": -1.0,
+          "inflation_gap": 1.0,
+          "output_gap": -2.0,
+          "previous_memory": 2.0
+        },
+        "B": {
+          "previous_rate": 1.0,
+          "inflation_gap": -1.0,
+          "output_gap": 1.0,
+          "previous_memory": 4.0
+        }
+      },
+      {
+        "id": 7,
+        "A": {
+          "previous_rate": -2.0,
+          "inflation_gap": -2.0,
+          "output_gap": -2.0,
+          "previous_memory": -2.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 2.0,
+          "output_gap": -2.0,
+          "previous_memory": 0.0
+        }
+      },
+      {
+        "id": 8,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": -2.0,
+          "output_gap": 1.0,
+          "previous_memory": -2.0
+        },
+        "B": {
+          "previous_rate": -2.0,
+          "inflation_gap": -2.0,
+          "output_gap": 1.0,
+          "previous_memory": -3.0
+        }
+      },
+      {
+        "id": 9,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": 1.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 2.0,
+          "output_gap": 2.0,
+          "previous_memory": -3.0
+        }
+      },
+      {
+        "id": 10,
+        "A": {
+          "previous_rate": 2.0,
+          "inflation_gap": 2.0,
+          "output_gap": 1.0,
+          "previous_memory": -4.0
+        },
+        "B": {
+          "previous_rate": -1.0,
+          "inflation_gap": 1.0,
+          "output_gap": -2.0,
+          "previous_memory": -4.0
+        }
+      },
+      {
+        "id": 11,
+        "A": {
+          "previous_rate": -1.0,
+          "inflation_gap": -2.0,
+          "output_gap": 2.0,
+          "previous_memory": -3.0
+        },
+        "B": {
+          "previous_rate": -1.0,
+          "inflation_gap": -2.0,
+          "output_gap": -2.0,
+          "previous_memory": -1.0
+        }
+      }
+    ],
+    "gold": [
+      "equal",
+      "A_higher",
+      "B_higher",
+      "A_higher",
+      "A_higher",
+      "B_higher",
+      "B_higher",
+      "B_higher",
+      "A_higher",
+      "B_higher",
+      "A_higher",
+      "A_higher"
+    ],
+    "parameters": {
+      "rho": 0.6,
+      "k": 0.5,
+      "b": 0.3,
+      "delta": 0.7
+    },
+    "summary_words": 33,
+    "summary_request": "55d0246135932993bdc7c56c1f90b93ff1422bc4a446ea44b6fef6897d23b1d1"
+  },
+  {
+    "id": "confirmation_0_plain_summary65",
+    "split": "confirmation",
+    "setting": 0,
+    "variant": "summary65",
+    "message": "Aster\u2019s policy uses the same linear coefficients in every state. Memory retention is publicly constrained to 0\u20131. All variables are in consistent percentage-point units; the inflation gap is inflation minus target. New memory = 0.7 \u00d7 previous memory + current inflation gap. Policy rate = 0.6 \u00d7 previous rate + 0.5 \u00d7 new memory + 0.3 \u00d7 current output gap.",
+    "questions": [
+      {
+        "id": 0,
+        "A": {
+          "previous_rate": -2.0,
+          "inflation_gap": -1.0,
+          "output_gap": -1.0,
+          "previous_memory": -2.0
+        },
+        "B": {
+          "previous_rate": -2.0,
+          "inflation_gap": -1.0,
+          "output_gap": -1.0,
+          "previous_memory": -2.0
+        }
+      },
+      {
+        "id": 1,
+        "A": {
+          "previous_rate": -1.0,
+          "inflation_gap": -2.0,
+          "output_gap": 2.0,
+          "previous_memory": 0.0
+        },
+        "B": {
+          "previous_rate": -1.0,
+          "inflation_gap": -2.0,
+          "output_gap": 2.0,
+          "previous_memory": -3.0
+        }
+      },
+      {
+        "id": 2,
+        "A": {
+          "previous_rate": -1.0,
+          "inflation_gap": -1.0,
+          "output_gap": -1.0,
+          "previous_memory": 1.0
+        },
+        "B": {
+          "previous_rate": -1.0,
+          "inflation_gap": -1.0,
+          "output_gap": -1.0,
+          "previous_memory": 4.0
+        }
+      },
+      {
+        "id": 3,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": -1.0,
+          "output_gap": 0.0,
+          "previous_memory": 4.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 0.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        }
+      },
+      {
+        "id": 4,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": -2.0,
+          "output_gap": 0.0,
+          "previous_memory": 4.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 0.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        }
+      },
+      {
+        "id": 5,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": -3.0,
+          "output_gap": 0.0,
+          "previous_memory": 4.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 0.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        }
+      },
+      {
+        "id": 6,
+        "A": {
+          "previous_rate": -1.0,
+          "inflation_gap": 1.0,
+          "output_gap": -2.0,
+          "previous_memory": 2.0
+        },
+        "B": {
+          "previous_rate": 1.0,
+          "inflation_gap": -1.0,
+          "output_gap": 1.0,
+          "previous_memory": 4.0
+        }
+      },
+      {
+        "id": 7,
+        "A": {
+          "previous_rate": -2.0,
+          "inflation_gap": -2.0,
+          "output_gap": -2.0,
+          "previous_memory": -2.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 2.0,
+          "output_gap": -2.0,
+          "previous_memory": 0.0
+        }
+      },
+      {
+        "id": 8,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": -2.0,
+          "output_gap": 1.0,
+          "previous_memory": -2.0
+        },
+        "B": {
+          "previous_rate": -2.0,
+          "inflation_gap": -2.0,
+          "output_gap": 1.0,
+          "previous_memory": -3.0
+        }
+      },
+      {
+        "id": 9,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": 1.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 2.0,
+          "output_gap": 2.0,
+          "previous_memory": -3.0
+        }
+      },
+      {
+        "id": 10,
+        "A": {
+          "previous_rate": 2.0,
+          "inflation_gap": 2.0,
+          "output_gap": 1.0,
+          "previous_memory": -4.0
+        },
+        "B": {
+          "previous_rate": -1.0,
+          "inflation_gap": 1.0,
+          "output_gap": -2.0,
+          "previous_memory": -4.0
+        }
+      },
+      {
+        "id": 11,
+        "A": {
+          "previous_rate": -1.0,
+          "inflation_gap": -2.0,
+          "output_gap": 2.0,
+          "previous_memory": -3.0
+        },
+        "B": {
+          "previous_rate": -1.0,
+          "inflation_gap": -2.0,
+          "output_gap": -2.0,
+          "previous_memory": -1.0
+        }
+      }
+    ],
+    "gold": [
+      "equal",
+      "A_higher",
+      "B_higher",
+      "A_higher",
+      "A_higher",
+      "B_higher",
+      "B_higher",
+      "B_higher",
+      "A_higher",
+      "B_higher",
+      "A_higher",
+      "A_higher"
+    ],
+    "parameters": {
+      "rho": 0.6,
+      "k": 0.5,
+      "b": 0.3,
+      "delta": 0.7
+    },
+    "summary_words": 60,
+    "summary_request": "a86452d25818e0742b3ff6d34f55c511c1fe994cca0744fceb26fbbea146f352"
+  },
+  {
+    "id": "confirmation_1_plain_summary35",
+    "split": "confirmation",
+    "setting": 1,
+    "variant": "summary35",
+    "message": "Aster updates policy memory as 0.95\u00d7previous memory plus the current inflation gap. The interest rate is 0.7\u00d7previous rate + 0.2\u00d7new memory + 0.4\u00d7current output gap. Coefficients are constant; memory retention is 0\u20131.",
+    "questions": [
+      {
+        "id": 0,
+        "A": {
+          "previous_rate": -2.0,
+          "inflation_gap": 1.0,
+          "output_gap": 0.0,
+          "previous_memory": -1.0
+        },
+        "B": {
+          "previous_rate": -2.0,
+          "inflation_gap": 1.0,
+          "output_gap": 0.0,
+          "previous_memory": -1.0
+        }
+      },
+      {
+        "id": 1,
+        "A": {
+          "previous_rate": -1.0,
+          "inflation_gap": 2.0,
+          "output_gap": 1.0,
+          "previous_memory": 1.0
+        },
+        "B": {
+          "previous_rate": -1.0,
+          "inflation_gap": 2.0,
+          "output_gap": 1.0,
+          "previous_memory": -2.0
+        }
+      },
+      {
+        "id": 2,
+        "A": {
+          "previous_rate": 2.0,
+          "inflation_gap": 2.0,
+          "output_gap": -2.0,
+          "previous_memory": 0.0
+        },
+        "B": {
+          "previous_rate": 2.0,
+          "inflation_gap": 2.0,
+          "output_gap": -2.0,
+          "previous_memory": 3.0
+        }
+      },
+      {
+        "id": 3,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": -1.0,
+          "output_gap": 0.0,
+          "previous_memory": 4.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 0.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        }
+      },
+      {
+        "id": 4,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": -2.0,
+          "output_gap": 0.0,
+          "previous_memory": 4.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 0.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        }
+      },
+      {
+        "id": 5,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": -3.0,
+          "output_gap": 0.0,
+          "previous_memory": 4.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 0.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        }
+      },
+      {
+        "id": 6,
+        "A": {
+          "previous_rate": 1.0,
+          "inflation_gap": -2.0,
+          "output_gap": 1.0,
+          "previous_memory": -1.0
+        },
+        "B": {
+          "previous_rate": 1.0,
+          "inflation_gap": 1.0,
+          "output_gap": 0.0,
+          "previous_memory": 2.0
+        }
+      },
+      {
+        "id": 7,
+        "A": {
+          "previous_rate": -1.0,
+          "inflation_gap": 1.0,
+          "output_gap": -2.0,
+          "previous_memory": 3.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 0.0,
+          "output_gap": 0.0,
+          "previous_memory": -4.0
+        }
+      },
+      {
+        "id": 8,
+        "A": {
+          "previous_rate": -2.0,
+          "inflation_gap": 0.0,
+          "output_gap": -2.0,
+          "previous_memory": -1.0
+        },
+        "B": {
+          "previous_rate": -1.0,
+          "inflation_gap": 2.0,
+          "output_gap": -2.0,
+          "previous_memory": 1.0
+        }
+      },
+      {
+        "id": 9,
+        "A": {
+          "previous_rate": 2.0,
+          "inflation_gap": -2.0,
+          "output_gap": 1.0,
+          "previous_memory": -2.0
+        },
+        "B": {
+          "previous_rate": 1.0,
+          "inflation_gap": -2.0,
+          "output_gap": -2.0,
+          "previous_memory": 4.0
+        }
+      },
+      {
+        "id": 10,
+        "A": {
+          "previous_rate": -2.0,
+          "inflation_gap": 2.0,
+          "output_gap": 1.0,
+          "previous_memory": -1.0
+        },
+        "B": {
+          "previous_rate": 2.0,
+          "inflation_gap": 1.0,
+          "output_gap": -2.0,
+          "previous_memory": 0.0
+        }
+      },
+      {
+        "id": 11,
+        "A": {
+          "previous_rate": 1.0,
+          "inflation_gap": 2.0,
+          "output_gap": 1.0,
+          "previous_memory": 1.0
+        },
+        "B": {
+          "previous_rate": 2.0,
+          "inflation_gap": 0.0,
+          "output_gap": 0.0,
+          "previous_memory": 2.0
+        }
+      }
+    ],
+    "gold": [
+      "equal",
+      "A_higher",
+      "B_higher",
+      "A_higher",
+      "A_higher",
+      "A_higher",
+      "B_higher",
+      "A_higher",
+      "B_higher",
+      "A_higher",
+      "B_higher",
+      "B_higher"
+    ],
+    "parameters": {
+      "rho": 0.7,
+      "k": 0.2,
+      "b": 0.4,
+      "delta": 0.95
+    },
+    "summary_words": 32,
+    "summary_request": "f87f52f7d7e5d28feb127349ca1956d88369b7b69a33e1e20d4827464b8e6873"
+  },
+  {
+    "id": "confirmation_1_plain_summary65",
+    "split": "confirmation",
+    "setting": 1,
+    "variant": "summary65",
+    "message": "Aster\u2019s policy uses the same linear formula in all states, with all variables in percentage points. Memory updates as: new memory = 0.95 \u00d7 previous memory + current inflation gap (inflation minus target). The retained-memory share is publicly bounded between 0 and 1 inclusive. The policy rate = 0.7 \u00d7 previous rate + 0.2 \u00d7 new memory + 0.4 \u00d7 current output gap.",
+    "questions": [
+      {
+        "id": 0,
+        "A": {
+          "previous_rate": -2.0,
+          "inflation_gap": 1.0,
+          "output_gap": 0.0,
+          "previous_memory": -1.0
+        },
+        "B": {
+          "previous_rate": -2.0,
+          "inflation_gap": 1.0,
+          "output_gap": 0.0,
+          "previous_memory": -1.0
+        }
+      },
+      {
+        "id": 1,
+        "A": {
+          "previous_rate": -1.0,
+          "inflation_gap": 2.0,
+          "output_gap": 1.0,
+          "previous_memory": 1.0
+        },
+        "B": {
+          "previous_rate": -1.0,
+          "inflation_gap": 2.0,
+          "output_gap": 1.0,
+          "previous_memory": -2.0
+        }
+      },
+      {
+        "id": 2,
+        "A": {
+          "previous_rate": 2.0,
+          "inflation_gap": 2.0,
+          "output_gap": -2.0,
+          "previous_memory": 0.0
+        },
+        "B": {
+          "previous_rate": 2.0,
+          "inflation_gap": 2.0,
+          "output_gap": -2.0,
+          "previous_memory": 3.0
+        }
+      },
+      {
+        "id": 3,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": -1.0,
+          "output_gap": 0.0,
+          "previous_memory": 4.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 0.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        }
+      },
+      {
+        "id": 4,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": -2.0,
+          "output_gap": 0.0,
+          "previous_memory": 4.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 0.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        }
+      },
+      {
+        "id": 5,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": -3.0,
+          "output_gap": 0.0,
+          "previous_memory": 4.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 0.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        }
+      },
+      {
+        "id": 6,
+        "A": {
+          "previous_rate": 1.0,
+          "inflation_gap": -2.0,
+          "output_gap": 1.0,
+          "previous_memory": -1.0
+        },
+        "B": {
+          "previous_rate": 1.0,
+          "inflation_gap": 1.0,
+          "output_gap": 0.0,
+          "previous_memory": 2.0
+        }
+      },
+      {
+        "id": 7,
+        "A": {
+          "previous_rate": -1.0,
+          "inflation_gap": 1.0,
+          "output_gap": -2.0,
+          "previous_memory": 3.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 0.0,
+          "output_gap": 0.0,
+          "previous_memory": -4.0
+        }
+      },
+      {
+        "id": 8,
+        "A": {
+          "previous_rate": -2.0,
+          "inflation_gap": 0.0,
+          "output_gap": -2.0,
+          "previous_memory": -1.0
+        },
+        "B": {
+          "previous_rate": -1.0,
+          "inflation_gap": 2.0,
+          "output_gap": -2.0,
+          "previous_memory": 1.0
+        }
+      },
+      {
+        "id": 9,
+        "A": {
+          "previous_rate": 2.0,
+          "inflation_gap": -2.0,
+          "output_gap": 1.0,
+          "previous_memory": -2.0
+        },
+        "B": {
+          "previous_rate": 1.0,
+          "inflation_gap": -2.0,
+          "output_gap": -2.0,
+          "previous_memory": 4.0
+        }
+      },
+      {
+        "id": 10,
+        "A": {
+          "previous_rate": -2.0,
+          "inflation_gap": 2.0,
+          "output_gap": 1.0,
+          "previous_memory": -1.0
+        },
+        "B": {
+          "previous_rate": 2.0,
+          "inflation_gap": 1.0,
+          "output_gap": -2.0,
+          "previous_memory": 0.0
+        }
+      },
+      {
+        "id": 11,
+        "A": {
+          "previous_rate": 1.0,
+          "inflation_gap": 2.0,
+          "output_gap": 1.0,
+          "previous_memory": 1.0
+        },
+        "B": {
+          "previous_rate": 2.0,
+          "inflation_gap": 0.0,
+          "output_gap": 0.0,
+          "previous_memory": 2.0
+        }
+      }
+    ],
+    "gold": [
+      "equal",
+      "A_higher",
+      "B_higher",
+      "A_higher",
+      "A_higher",
+      "A_higher",
+      "B_higher",
+      "A_higher",
+      "B_higher",
+      "A_higher",
+      "B_higher",
+      "B_higher"
+    ],
+    "parameters": {
+      "rho": 0.7,
+      "k": 0.2,
+      "b": 0.4,
+      "delta": 0.95
+    },
+    "summary_words": 63,
+    "summary_request": "73e7d42ec8aaddcc51873a9454d66e2f53c5f2b447131a75b98bbff1b0ed1487"
+  },
+  {
+    "id": "confirmation_2_plain_summary35",
+    "split": "confirmation",
+    "setting": 2,
+    "variant": "summary35",
+    "message": "Aster\u2019s policy: new memory = current inflation gap + 0.4\u00d7previous memory, with memory retention bounded from 0 to 1. The rate = 0.3\u00d7previous rate + 0.7\u00d7new memory + 0.2\u00d7current output gap.",
+    "questions": [
+      {
+        "id": 0,
+        "A": {
+          "previous_rate": -1.0,
+          "inflation_gap": -1.0,
+          "output_gap": 2.0,
+          "previous_memory": 4.0
+        },
+        "B": {
+          "previous_rate": -1.0,
+          "inflation_gap": -1.0,
+          "output_gap": 2.0,
+          "previous_memory": 4.0
+        }
+      },
+      {
+        "id": 1,
+        "A": {
+          "previous_rate": 1.0,
+          "inflation_gap": -1.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        },
+        "B": {
+          "previous_rate": 1.0,
+          "inflation_gap": -1.0,
+          "output_gap": 0.0,
+          "previous_memory": -3.0
+        }
+      },
+      {
+        "id": 2,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": -2.0,
+          "output_gap": -2.0,
+          "previous_memory": 4.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": -2.0,
+          "output_gap": -2.0,
+          "previous_memory": 7.0
+        }
+      },
+      {
+        "id": 3,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": -1.0,
+          "output_gap": 0.0,
+          "previous_memory": 4.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 0.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        }
+      },
+      {
+        "id": 4,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": -2.0,
+          "output_gap": 0.0,
+          "previous_memory": 4.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 0.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        }
+      },
+      {
+        "id": 5,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": -3.0,
+          "output_gap": 0.0,
+          "previous_memory": 4.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 0.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        }
+      },
+      {
+        "id": 6,
+        "A": {
+          "previous_rate": -2.0,
+          "inflation_gap": 0.0,
+          "output_gap": -2.0,
+          "previous_memory": 0.0
+        },
+        "B": {
+          "previous_rate": 1.0,
+          "inflation_gap": -1.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        }
+      },
+      {
+        "id": 7,
+        "A": {
+          "previous_rate": 1.0,
+          "inflation_gap": 2.0,
+          "output_gap": 0.0,
+          "previous_memory": -2.0
+        },
+        "B": {
+          "previous_rate": 1.0,
+          "inflation_gap": 2.0,
+          "output_gap": 2.0,
+          "previous_memory": -4.0
+        }
+      },
+      {
+        "id": 8,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": -1.0,
+          "output_gap": -2.0,
+          "previous_memory": 2.0
+        },
+        "B": {
+          "previous_rate": -1.0,
+          "inflation_gap": 1.0,
+          "output_gap": 2.0,
+          "previous_memory": -3.0
+        }
+      },
+      {
+        "id": 9,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": -2.0,
+          "output_gap": 2.0,
+          "previous_memory": -4.0
+        },
+        "B": {
+          "previous_rate": 2.0,
+          "inflation_gap": 1.0,
+          "output_gap": 2.0,
+          "previous_memory": 3.0
+        }
+      },
+      {
+        "id": 10,
+        "A": {
+          "previous_rate": -2.0,
+          "inflation_gap": 0.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        },
+        "B": {
+          "previous_rate": 1.0,
+          "inflation_gap": 0.0,
+          "output_gap": 2.0,
+          "previous_memory": -3.0
+        }
+      },
+      {
+        "id": 11,
+        "A": {
+          "previous_rate": 1.0,
+          "inflation_gap": -1.0,
+          "output_gap": 0.0,
+          "previous_memory": 1.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": -2.0,
+          "output_gap": 2.0,
+          "previous_memory": 2.0
+        }
+      }
+    ],
+    "gold": [
+      "equal",
+      "A_higher",
+      "B_higher",
+      "A_higher",
+      "B_higher",
+      "B_higher",
+      "B_higher",
+      "A_higher",
+      "B_higher",
+      "B_higher",
+      "B_higher",
+      "A_higher"
+    ],
+    "parameters": {
+      "rho": 0.3,
+      "k": 0.7,
+      "b": 0.2,
+      "delta": 0.4
+    },
+    "summary_words": 31,
+    "summary_request": "73dc4bb754df70f5a14f81c6c8d497c0ec8efc4fa33e80fb14ba8890d894ddb8"
+  },
+  {
+    "id": "confirmation_2_plain_summary65",
+    "split": "confirmation",
+    "setting": 2,
+    "variant": "summary65",
+    "message": "Aster\u2019s policy uses one linear rule nationwide with fixed coefficients. Memory retention must be between 0 and 1. All variables are in consistent percentage-point units; the inflation gap is inflation minus target. New memory = 0.4 \u00d7 previous memory + current inflation gap. The policy rate = 0.3 \u00d7 previous rate + 0.7 \u00d7 new memory + 0.2 \u00d7 current output gap.",
+    "questions": [
+      {
+        "id": 0,
+        "A": {
+          "previous_rate": -1.0,
+          "inflation_gap": -1.0,
+          "output_gap": 2.0,
+          "previous_memory": 4.0
+        },
+        "B": {
+          "previous_rate": -1.0,
+          "inflation_gap": -1.0,
+          "output_gap": 2.0,
+          "previous_memory": 4.0
+        }
+      },
+      {
+        "id": 1,
+        "A": {
+          "previous_rate": 1.0,
+          "inflation_gap": -1.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        },
+        "B": {
+          "previous_rate": 1.0,
+          "inflation_gap": -1.0,
+          "output_gap": 0.0,
+          "previous_memory": -3.0
+        }
+      },
+      {
+        "id": 2,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": -2.0,
+          "output_gap": -2.0,
+          "previous_memory": 4.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": -2.0,
+          "output_gap": -2.0,
+          "previous_memory": 7.0
+        }
+      },
+      {
+        "id": 3,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": -1.0,
+          "output_gap": 0.0,
+          "previous_memory": 4.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 0.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        }
+      },
+      {
+        "id": 4,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": -2.0,
+          "output_gap": 0.0,
+          "previous_memory": 4.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 0.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        }
+      },
+      {
+        "id": 5,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": -3.0,
+          "output_gap": 0.0,
+          "previous_memory": 4.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 0.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        }
+      },
+      {
+        "id": 6,
+        "A": {
+          "previous_rate": -2.0,
+          "inflation_gap": 0.0,
+          "output_gap": -2.0,
+          "previous_memory": 0.0
+        },
+        "B": {
+          "previous_rate": 1.0,
+          "inflation_gap": -1.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        }
+      },
+      {
+        "id": 7,
+        "A": {
+          "previous_rate": 1.0,
+          "inflation_gap": 2.0,
+          "output_gap": 0.0,
+          "previous_memory": -2.0
+        },
+        "B": {
+          "previous_rate": 1.0,
+          "inflation_gap": 2.0,
+          "output_gap": 2.0,
+          "previous_memory": -4.0
+        }
+      },
+      {
+        "id": 8,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": -1.0,
+          "output_gap": -2.0,
+          "previous_memory": 2.0
+        },
+        "B": {
+          "previous_rate": -1.0,
+          "inflation_gap": 1.0,
+          "output_gap": 2.0,
+          "previous_memory": -3.0
+        }
+      },
+      {
+        "id": 9,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": -2.0,
+          "output_gap": 2.0,
+          "previous_memory": -4.0
+        },
+        "B": {
+          "previous_rate": 2.0,
+          "inflation_gap": 1.0,
+          "output_gap": 2.0,
+          "previous_memory": 3.0
+        }
+      },
+      {
+        "id": 10,
+        "A": {
+          "previous_rate": -2.0,
+          "inflation_gap": 0.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        },
+        "B": {
+          "previous_rate": 1.0,
+          "inflation_gap": 0.0,
+          "output_gap": 2.0,
+          "previous_memory": -3.0
+        }
+      },
+      {
+        "id": 11,
+        "A": {
+          "previous_rate": 1.0,
+          "inflation_gap": -1.0,
+          "output_gap": 0.0,
+          "previous_memory": 1.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": -2.0,
+          "output_gap": 2.0,
+          "previous_memory": 2.0
+        }
+      }
+    ],
+    "gold": [
+      "equal",
+      "A_higher",
+      "B_higher",
+      "A_higher",
+      "B_higher",
+      "B_higher",
+      "B_higher",
+      "A_higher",
+      "B_higher",
+      "B_higher",
+      "B_higher",
+      "A_higher"
+    ],
+    "parameters": {
+      "rho": 0.3,
+      "k": 0.7,
+      "b": 0.2,
+      "delta": 0.4
+    },
+    "summary_words": 62,
+    "summary_request": "8520f0a148dc57826963d928b8318b98c3b7bcc844def1480b82977fc96e389d"
+  },
+  {
+    "id": "confirmation_3_plain_summary35",
+    "split": "confirmation",
+    "setting": 3,
+    "variant": "summary35",
+    "message": "Aster\u2019s policy uses fixed coefficients across states: new memory = 0.85\u00d7previous memory + current inflation gap; policy rate = 0.95\u00d7previous rate + 0.4\u00d7new memory + 0.1\u00d7current output gap. Memory retention is bounded 0\u20131.",
+    "questions": [
+      {
+        "id": 0,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": 0.0,
+          "output_gap": 0.0,
+          "previous_memory": -1.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 0.0,
+          "output_gap": 0.0,
+          "previous_memory": -1.0
+        }
+      },
+      {
+        "id": 1,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": 2.0,
+          "output_gap": 1.0,
+          "previous_memory": -2.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 2.0,
+          "output_gap": 1.0,
+          "previous_memory": -5.0
+        }
+      },
+      {
+        "id": 2,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": -1.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": -1.0,
+          "output_gap": 0.0,
+          "previous_memory": 3.0
+        }
+      },
+      {
+        "id": 3,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": -1.0,
+          "output_gap": 0.0,
+          "previous_memory": 4.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 0.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        }
+      },
+      {
+        "id": 4,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": -2.0,
+          "output_gap": 0.0,
+          "previous_memory": 4.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 0.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        }
+      },
+      {
+        "id": 5,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": -3.0,
+          "output_gap": 0.0,
+          "previous_memory": 4.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 0.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        }
+      },
+      {
+        "id": 6,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": 2.0,
+          "output_gap": -2.0,
+          "previous_memory": 3.0
+        },
+        "B": {
+          "previous_rate": 2.0,
+          "inflation_gap": -1.0,
+          "output_gap": -1.0,
+          "previous_memory": 1.0
+        }
+      },
+      {
+        "id": 7,
+        "A": {
+          "previous_rate": 2.0,
+          "inflation_gap": -1.0,
+          "output_gap": 1.0,
+          "previous_memory": 2.0
+        },
+        "B": {
+          "previous_rate": -2.0,
+          "inflation_gap": 1.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        }
+      },
+      {
+        "id": 8,
+        "A": {
+          "previous_rate": 2.0,
+          "inflation_gap": -2.0,
+          "output_gap": 0.0,
+          "previous_memory": -4.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 0.0,
+          "output_gap": 2.0,
+          "previous_memory": 1.0
+        }
+      },
+      {
+        "id": 9,
+        "A": {
+          "previous_rate": 2.0,
+          "inflation_gap": 1.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        },
+        "B": {
+          "previous_rate": 1.0,
+          "inflation_gap": -1.0,
+          "output_gap": 1.0,
+          "previous_memory": 4.0
+        }
+      },
+      {
+        "id": 10,
+        "A": {
+          "previous_rate": -2.0,
+          "inflation_gap": -1.0,
+          "output_gap": 1.0,
+          "previous_memory": -1.0
+        },
+        "B": {
+          "previous_rate": 2.0,
+          "inflation_gap": 1.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        }
+      },
+      {
+        "id": 11,
+        "A": {
+          "previous_rate": 1.0,
+          "inflation_gap": -1.0,
+          "output_gap": 0.0,
+          "previous_memory": 2.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 2.0,
+          "output_gap": -1.0,
+          "previous_memory": -1.0
+        }
+      }
+    ],
+    "gold": [
+      "equal",
+      "A_higher",
+      "B_higher",
+      "A_higher",
+      "A_higher",
+      "A_higher",
+      "B_higher",
+      "A_higher",
+      "B_higher",
+      "A_higher",
+      "B_higher",
+      "A_higher"
+    ],
+    "parameters": {
+      "rho": 0.95,
+      "k": 0.4,
+      "b": 0.1,
+      "delta": 0.85
+    },
+    "summary_words": 33,
+    "summary_request": "ab53498bea0c09dc85edb5cc45cc8433eb4520ad4d320a54958028b3d1b4bf88"
+  },
+  {
+    "id": "confirmation_3_plain_summary65",
+    "split": "confirmation",
+    "setting": 3,
+    "variant": "summary65",
+    "message": "Aster\u2019s policy uses fixed linear coefficients across states. Memory retained from the prior period must be between 0 and 1, and all variables use consistent percentage-point units. The inflation gap is inflation minus target. Update memory as 0.85\u00d7previous memory + current inflation gap. Set the rate to 0.95\u00d7previous rate + 0.4\u00d7new memory + 0.1\u00d7current output gap.",
+    "questions": [
+      {
+        "id": 0,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": 0.0,
+          "output_gap": 0.0,
+          "previous_memory": -1.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 0.0,
+          "output_gap": 0.0,
+          "previous_memory": -1.0
+        }
+      },
+      {
+        "id": 1,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": 2.0,
+          "output_gap": 1.0,
+          "previous_memory": -2.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 2.0,
+          "output_gap": 1.0,
+          "previous_memory": -5.0
+        }
+      },
+      {
+        "id": 2,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": -1.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": -1.0,
+          "output_gap": 0.0,
+          "previous_memory": 3.0
+        }
+      },
+      {
+        "id": 3,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": -1.0,
+          "output_gap": 0.0,
+          "previous_memory": 4.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 0.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        }
+      },
+      {
+        "id": 4,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": -2.0,
+          "output_gap": 0.0,
+          "previous_memory": 4.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 0.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        }
+      },
+      {
+        "id": 5,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": -3.0,
+          "output_gap": 0.0,
+          "previous_memory": 4.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 0.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        }
+      },
+      {
+        "id": 6,
+        "A": {
+          "previous_rate": 0.0,
+          "inflation_gap": 2.0,
+          "output_gap": -2.0,
+          "previous_memory": 3.0
+        },
+        "B": {
+          "previous_rate": 2.0,
+          "inflation_gap": -1.0,
+          "output_gap": -1.0,
+          "previous_memory": 1.0
+        }
+      },
+      {
+        "id": 7,
+        "A": {
+          "previous_rate": 2.0,
+          "inflation_gap": -1.0,
+          "output_gap": 1.0,
+          "previous_memory": 2.0
+        },
+        "B": {
+          "previous_rate": -2.0,
+          "inflation_gap": 1.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        }
+      },
+      {
+        "id": 8,
+        "A": {
+          "previous_rate": 2.0,
+          "inflation_gap": -2.0,
+          "output_gap": 0.0,
+          "previous_memory": -4.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 0.0,
+          "output_gap": 2.0,
+          "previous_memory": 1.0
+        }
+      },
+      {
+        "id": 9,
+        "A": {
+          "previous_rate": 2.0,
+          "inflation_gap": 1.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        },
+        "B": {
+          "previous_rate": 1.0,
+          "inflation_gap": -1.0,
+          "output_gap": 1.0,
+          "previous_memory": 4.0
+        }
+      },
+      {
+        "id": 10,
+        "A": {
+          "previous_rate": -2.0,
+          "inflation_gap": -1.0,
+          "output_gap": 1.0,
+          "previous_memory": -1.0
+        },
+        "B": {
+          "previous_rate": 2.0,
+          "inflation_gap": 1.0,
+          "output_gap": 0.0,
+          "previous_memory": 0.0
+        }
+      },
+      {
+        "id": 11,
+        "A": {
+          "previous_rate": 1.0,
+          "inflation_gap": -1.0,
+          "output_gap": 0.0,
+          "previous_memory": 2.0
+        },
+        "B": {
+          "previous_rate": 0.0,
+          "inflation_gap": 2.0,
+          "output_gap": -1.0,
+          "previous_memory": -1.0
+        }
+      }
+    ],
+    "gold": [
+      "equal",
+      "A_higher",
+      "B_higher",
+      "A_higher",
+      "A_higher",
+      "A_higher",
+      "B_higher",
+      "A_higher",
+      "B_higher",
+      "A_higher",
+      "B_higher",
+      "A_higher"
+    ],
+    "parameters": {
+      "rho": 0.95,
+      "k": 0.4,
+      "b": 0.1,
+      "delta": 0.85
+    },
+    "summary_words": 56,
+    "summary_request": "5e79a5c80e65be0cb5b905712fe6abce1d05e1214c5cff23c02815ef2d94757a"
+  }
+]

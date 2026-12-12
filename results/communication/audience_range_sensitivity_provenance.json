@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-09",
+  "design": "Post-review deterministic boundary perturbations; equal weight per feasible grid cell; no new optimization or population estimation.",
+  "source_sha256": {
+    "e6_surface_summary_gain0.08.csv": "587035278d86088f88f55a935e4ab34607da39ee5657b52eb9da5e610c9991b7",
+    "e6_surface_summary_gain0.25.csv": "c44474709c806754e2dee2220c4f93d06fb2e69cfaaeee17250c78166159d1cc"
+  },
+  "regions": [
+    [
+      "Households: narrower",
+      0,
+      0.2,
+      0,
+      0.2
+    ],
+    [
+      "Households: reference",
+      0,
+      0.3,
+      0,
+      0.3
+    ],
+    [
+      "Households: wider",
+      0,
+      0.4,
+      0,
+      0.4
+    ],
+    [
+      "Households: shifted",
+      0.1,
+      0.4,
+      0.1,
+      0.4
+    ],
+    [
+      "Professionals: wider",
+      0.7,
+      1,
+      0.7,
+      1
+    ],
+    [
+      "Professionals: reference",
+      0.8,
+      1,
+      0.8,
+      1
+    ],
+    [
+      "Professionals: narrower",
+      0.9,
+      1,
+      0.9,
+      1
+    ],
+    [
+      "Professionals: lower understanding",
+      0.7,
+      1,
+      0.8,
+      1
+    ],
+    [
+      "Professionals: lower path belief",
+      0.8,
+      1,
+      0.7,
+      1
+    ]
+  ]
+}

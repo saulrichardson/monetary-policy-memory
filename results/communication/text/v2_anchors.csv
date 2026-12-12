@@ -1,0 +1,16 @@
+model,anchor,instances,recall_instances,groups,recall_groups,ci_lo,ci_hi
+gpt54,calendar,11,1.0,4,1.0,0.5100999795960008,1.0
+gpt54,threshold,12,1.0,4,1.0,0.5100999795960008,1.0
+gpt54,coverage_of_model_labels,59,0.3898305084745763,18,,,
+sonnet55,calendar,11,1.0,4,1.0,0.5100999795960008,1.0
+sonnet55,threshold,12,0.9166666666666666,4,0.75,0.3006360524426366,0.9544139373553637
+sonnet55,coverage_of_model_labels,45,0.4888888888888889,14,,,
+gemini38f,calendar,11,1.0,4,1.0,0.5100999795960008,1.0
+gemini38f,threshold,12,0.9166666666666666,4,0.75,0.3006360524426366,0.9544139373553637
+gemini38f,coverage_of_model_labels,58,0.3793103448275862,16,,,
+dsv41f,calendar,11,1.0,4,1.0,0.5100999795960008,1.0
+dsv41f,threshold,12,1.0,4,1.0,0.5100999795960008,1.0
+dsv41f,coverage_of_model_labels,66,0.3484848484848485,20,,,
+keyword,calendar,11,1.0,4,1.0,0.5100999795960008,1.0
+keyword,threshold,12,1.0,4,1.0,0.5100999795960008,1.0
+keyword,coverage_of_model_labels,23,1.0,8,,,

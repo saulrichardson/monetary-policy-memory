@@ -1,0 +1,30 @@
+[
+  {
+    "name": "mptd-corpus-v1/README.md",
+    "size": 4349,
+    "compressed_size": 2087,
+    "offset": 0,
+    "method": 8
+  },
+  {
+    "name": "mptd-corpus-v1/corpus.jsonl",
+    "size": 1769779524,
+    "compressed_size": 581429444,
+    "offset": 2141,
+    "method": 8
+  },
+  {
+    "name": "mptd-corpus-v1/metadata.csv",
+    "size": 11742396,
+    "compressed_size": 2473406,
+    "offset": 581431642,
+    "method": 8
+  },
+  {
+    "name": "mptd-corpus-v1/mptd-metadata.sqlite",
+    "size": 13160448,
+    "compressed_size": 2893071,
+    "offset": 583905105,
+    "method": 8
+  }
+]

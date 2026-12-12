@@ -1,0 +1,108 @@
+{
+  "meaning": "Finer menu over the same domain, containing all coarse candidates. The original 288-policy experiment remains separate.",
+  "rate_sd_cap": 3.132691728848797,
+  "scenarios": [
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9
+  ],
+  "menu_count": 10962,
+  "invalid_cases": 0,
+  "all_scenario_feasible_count": 1782,
+  "selected": [
+    {
+      "selection": "central_calibration",
+      "rho": 0.8,
+      "phi_pi": 10.549999999999999,
+      "phi_x": 0.8,
+      "kind": "rolling",
+      "window": 12,
+      "decay": 0.0,
+      "central_loss": 10.32649181563495,
+      "max_rate_sd": 3.2914424507824904,
+      "budget_violations": 2,
+      "worst_excess_loss_percent": 16.084554715324305,
+      "central_cost_percent": 0.0,
+      "scenario_losses": [
+        15.36213450248188,
+        12.520893442251937,
+        10.32649181563495,
+        8.58206925294044,
+        7.0437693058746005
+      ],
+      "scenario_rate_sds": [
+        3.2914424507824904,
+        3.2107268952771313,
+        3.1320366265341737,
+        3.053984440438372,
+        2.9731219630134227
+      ]
+    },
+    {
+      "selection": "minimax_regret",
+      "rho": 0.8,
+      "phi_pi": 7.565789473684211,
+      "phi_x": 0.75,
+      "kind": "rolling",
+      "window": 12,
+      "decay": 0.0,
+      "central_loss": 10.725017752087442,
+      "max_rate_sd": 3.0679970225801627,
+      "budget_violations": 0,
+      "worst_excess_loss_percent": 14.69917600989108,
+      "central_cost_percent": 3.859257757306289,
+      "scenario_losses": [
+        16.80644781807717,
+        13.370583425810707,
+        10.725017752087442,
+        8.655819221151209,
+        6.939517878660606
+      ],
+      "scenario_rate_sds": [
+        3.0679970225801627,
+        3.0126578282013807,
+        2.957965698199967,
+        2.9024039713188374,
+        2.8432116578134976
+      ]
+    },
+    {
+      "selection": "current_only_minimax",
+      "rho": 0.8,
+      "phi_pi": 1.5,
+      "phi_x": 0.0,
+      "kind": "current",
+      "window": 1,
+      "decay": 0.0,
+      "central_loss": 21.14012811273624,
+      "max_rate_sd": 3.115248144467992,
+      "budget_violations": 0,
+      "worst_excess_loss_percent": 190.54536286690956,
+      "central_cost_percent": 104.71742475725172,
+      "scenario_losses": [
+        29.985737985957897,
+        24.837382725389517,
+        21.14012811273624,
+        18.739044209238212,
+        17.62968823841276
+      ],
+      "scenario_rate_sds": [
+        3.115248144467992,
+        2.7998586929639355,
+        2.461894031211543,
+        2.0840442758921642,
+        1.617626563454396
+      ]
+    }
+  ],
+  "oracle_losses": [
+    14.652631695129063,
+    12.406571081172283,
+    10.32649181563495,
+    8.199120811906809,
+    6.067791984168893
+  ],
+  "seconds": 9.710065499995835
+}

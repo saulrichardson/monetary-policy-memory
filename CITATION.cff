@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this working paper and its replication code."
+title: "What Must the Public Know About Monetary Policy’s Memory?"
+authors:
+  - family-names: Richardson
+    given-names: Saul
+version: "1.0.0"
+date-released: 2026-12-12
+repository-code: "https://github.com/saulrichardson/monetary-policy-memory"
+url: "https://github.com/saulrichardson/monetary-policy-memory/blob/v1.0.0/paper/paper.pdf"

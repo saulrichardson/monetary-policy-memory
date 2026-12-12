@@ -1,0 +1,506 @@
+{
+  "protocol": "Source policy/structure/persistence fixed. Sample means and three shock SDs use 1984Q1-2007Q4 only. 80-quarter origin filters, frozen offsets, revised Dec1 2026 vintage. No subsequent observations enter fit.",
+  "training_quarters": 96,
+  "training_mean": [
+    3.055526818423193,
+    5.270232183732121
+  ],
+  "fit": {
+    "logs": [
+      -0.12917515662377174,
+      -0.4541975697950474,
+      -0.27866934432677276
+    ],
+    "nll": 279.343785323301,
+    "success": true,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "at_boundary": false,
+    "sd_multipliers": [
+      0.8788200209159993,
+      0.6349572724745202,
+      0.7567900987880815
+    ],
+    "common_sd_multiplier": 0.7022358719825967,
+    "common_nll": 280.61858173289073,
+    "likelihood_ratio_vs_common": 2.549592819179452,
+    "asymptotic_pvalue_vs_common": 0.2794878634783386,
+    "aic_difference_mix_minus_common": 1.450407180820548,
+    "starts": [
+      {
+        "logs": [
+          -0.12917264568083064,
+          -0.454197796128005,
+          -0.27867143791609184
+        ],
+        "nll": 279.34378532374336,
+        "success": true,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "at_boundary": false
+      },
+      {
+        "logs": [
+          -0.129175844838554,
+          -0.4541974778195155,
+          -0.27866937752251275
+        ],
+        "nll": 279.34378532330436,
+        "success": true,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "at_boundary": false
+      },
+      {
+        "logs": [
+          -0.12917515662377174,
+          -0.4541975697950474,
+          -0.27866934432677276
+        ],
+        "nll": 279.343785323301,
+        "success": true,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "at_boundary": false
+      }
+    ]
+  },
+  "identification": {
+    "normalized_moment_jacobian_rank": 3,
+    "normalized_moment_jacobian_singular_values": [
+      1.5199924094327453,
+      0.7542607604809684,
+      0.3474388873823859
+    ],
+    "normalized_moment_jacobian_condition": 4.374848252837815,
+    "log_scale_hessian": [
+      [
+        5.839811915819837,
+        8.255087280417683,
+        -3.208509991026176
+      ],
+      [
+        8.255087280417683,
+        171.6354716307933,
+        4.204252821438104
+      ],
+      [
+        -3.208509991026176,
+        4.204252821438104,
+        188.0247473025065
+      ]
+    ],
+    "log_scale_hessian_eigenvalues": [
+      5.36598808200101,
+      171.08594673654093,
+      189.04809603057782
+    ],
+    "profile_cutoff_loglik": 1.9207294103470602,
+    "profiles": [
+      {
+        "shock": "productivity",
+        "lower": {
+          "log_scale": -8.0,
+          "sd_multiplier": 0.00033546262790251185,
+          "logs": [
+            -8.0,
+            -0.399740841297794,
+            -0.2842729136066668
+          ],
+          "nll": 280.76369680159473,
+          "bounded": false
+        },
+        "upper": {
+          "log_scale": 0.5233309793649367,
+          "sd_multiplier": 1.6876397908654064,
+          "logs": [
+            0.5233309793649367,
+            -0.4816606289013026,
+            -0.25715952064580655
+          ],
+          "nll": 281.264513887936,
+          "bounded": true
+        }
+      },
+      {
+        "shock": "spending",
+        "lower": {
+          "log_scale": -0.6046374755795283,
+          "sd_multiplier": 0.5462724278427286,
+          "logs": [
+            0.08317839923043682,
+            -0.6046374755795283,
+            -0.2683112012838508
+          ],
+          "nll": 281.26443916406373,
+          "bounded": true
+        },
+        "upper": {
+          "log_scale": -0.29327753375826743,
+          "sd_multiplier": 0.745815123097278,
+          "logs": [
+            -0.39155772265457894,
+            -0.29327753375826743,
+            -0.2837309042200871
+          ],
+          "nll": 281.2645150640716,
+          "bounded": true
+        }
+      },
+      {
+        "shock": "markup",
+        "lower": {
+          "log_scale": -0.4160116216131882,
+          "sd_multiplier": 0.6596726039800063,
+          "logs": [
+            -0.2048349914862858,
+            -0.4472364998579676,
+            -0.4160116216131882
+          ],
+          "nll": 281.264374625353,
+          "bounded": true
+        },
+        "upper": {
+          "log_scale": -0.12778785996102274,
+          "sd_multiplier": 0.880040051074385,
+          "logs": [
+            -0.028270849995487148,
+            -0.4629455096843388,
+            -0.12778785996102274
+          ],
+          "nll": 281.26451476553376,
+          "bounded": true
+        }
+      }
+    ],
+    "interpretation": "Conditional local identification; fixed means, persistence, policy and structure. Positive rank and curvature do not identify omitted structural mechanisms."
+  },
+  "synthetic_recovery": {
+    "seed": 20261207,
+    "draws_training_length": 40,
+    "draws_long_sample": 5,
+    "truth_sd_multipliers": [
+      0.8788200209159993,
+      0.6349572724745202,
+      0.7567900987880815
+    ],
+    "training_length_boundary_fraction": 0.075,
+    "training_length_medians": {
+      "productivity": 0.0019288887618914125,
+      "spending": 0.6344796215038914,
+      "markup": 0.7300188599214741
+    },
+    "training_length_95percent_range": {
+      "productivity": [
+        0.00033546266838221895,
+        1.4949829208472103
+      ],
+      "spending": [
+        0.5813682090534873,
+        0.6895684249291409
+      ],
+      "markup": [
+        0.6342217345939518,
+        0.8222457377520384
+      ]
+    },
+    "long_sample_medians": {
+      "productivity": 1.0034139666104587,
+      "spending": 0.6303349299486996,
+      "markup": 0.7605512887638143
+    },
+    "note": "Synthetic recovery under the maintained model; this verifies estimation behavior, not empirical truth. Means are reestimated in every draw."
+  },
+  "estimated_params": {
+    "sigma": 2.0,
+    "gamma": 3.86,
+    "beta": 0.9902427357425654,
+    "markup": 0.25,
+    "gov_share": 0.17,
+    "calvo": 0.8,
+    "rho_z": 0.95,
+    "rho_g": 0.56,
+    "rho_m": 0.64,
+    "sd_z": 0.0061517401464119955,
+    "sd_g": 0.14223042903429253,
+    "sd_m": 0.08703086136062937
+  },
+  "heldout_scores": [
+    {
+      "period": "2008-15",
+      "variable": "inflation",
+      "horizon": 1,
+      "n": 32,
+      "calendar_quarters": 32,
+      "estimated_mix_rmse": 2.99781853410214,
+      "source_mix_rmse": 3.0414201304241057,
+      "persistence_rmse": 3.456294560222743,
+      "training_mean_rmse": 3.151417199539797,
+      "mix_minus_source_mse": -0.26332044634268037,
+      "mix_minus_source_mse_ci_lower": -0.4386842310506635,
+      "mix_minus_source_mse_ci_upper": -0.08823290964076319
+    },
+    {
+      "period": "2008-15",
+      "variable": "inflation",
+      "horizon": 4,
+      "n": 29,
+      "calendar_quarters": 29,
+      "estimated_mix_rmse": 3.0929987409969857,
+      "source_mix_rmse": 3.188907865113398,
+      "persistence_rmse": 4.335854207581471,
+      "training_mean_rmse": 3.22900554292746,
+      "mix_minus_source_mse": -0.6024921603731528,
+      "mix_minus_source_mse_ci_lower": -0.9973891823278217,
+      "mix_minus_source_mse_ci_upper": -0.22050462361156134
+    },
+    {
+      "period": "2008-15",
+      "variable": "rate",
+      "horizon": 1,
+      "n": 32,
+      "calendar_quarters": 32,
+      "estimated_mix_rmse": 0.6541780798064244,
+      "source_mix_rmse": 0.7388360353151043,
+      "persistence_rmse": 0.39796643042723373,
+      "training_mean_rmse": 4.963788840469499,
+      "mix_minus_source_mse": -0.11792972698092152,
+      "mix_minus_source_mse_ci_lower": -0.128284015663502,
+      "mix_minus_source_mse_ci_upper": -0.10730836380792916
+    },
+    {
+      "period": "2008-15",
+      "variable": "rate",
+      "horizon": 4,
+      "n": 29,
+      "calendar_quarters": 29,
+      "estimated_mix_rmse": 2.495604304587011,
+      "source_mix_rmse": 2.8363779242667575,
+      "persistence_rmse": 1.044219715971124,
+      "training_mean_rmse": 5.1284444150582615,
+      "mix_minus_source_mse": -1.8169988841945814,
+      "mix_minus_source_mse_ci_lower": -1.971829382227757,
+      "mix_minus_source_mse_ci_upper": -1.6408770029750757
+    },
+    {
+      "period": "2016-19",
+      "variable": "inflation",
+      "horizon": 1,
+      "n": 16,
+      "calendar_quarters": 16,
+      "estimated_mix_rmse": 1.211258764412541,
+      "source_mix_rmse": 1.2352239958959512,
+      "persistence_rmse": 1.4653563405829038,
+      "training_mean_rmse": 1.4419682670101759,
+      "mix_minus_source_mse": -0.05863052567096538,
+      "mix_minus_source_mse_ci_lower": -0.15407050236965547,
+      "mix_minus_source_mse_ci_upper": 0.019725576993170076
+    },
+    {
+      "period": "2016-19",
+      "variable": "inflation",
+      "horizon": 4,
+      "n": 16,
+      "calendar_quarters": 16,
+      "estimated_mix_rmse": 1.000174847933521,
+      "source_mix_rmse": 1.0814833802871975,
+      "persistence_rmse": 1.6302012957090606,
+      "training_mean_rmse": 1.4419682670101759,
+      "mix_minus_source_mse": -0.16925657539858108,
+      "mix_minus_source_mse_ci_lower": -0.3037984286517064,
+      "mix_minus_source_mse_ci_upper": -0.021057513174061813
+    },
+    {
+      "period": "2016-19",
+      "variable": "rate",
+      "horizon": 1,
+      "n": 16,
+      "calendar_quarters": 16,
+      "estimated_mix_rmse": 0.33759753240823326,
+      "source_mix_rmse": 0.41464142851332575,
+      "persistence_rmse": 0.23009108363005246,
+      "training_mean_rmse": 3.993402908108924,
+      "mix_minus_source_mse": -0.0579554203514433,
+      "mix_minus_source_mse_ci_lower": -0.07960057153521725,
+      "mix_minus_source_mse_ci_upper": -0.03638187526928522
+    },
+    {
+      "period": "2016-19",
+      "variable": "rate",
+      "horizon": 4,
+      "n": 16,
+      "calendar_quarters": 16,
+      "estimated_mix_rmse": 1.294101968992442,
+      "source_mix_rmse": 1.62682967422307,
+      "persistence_rmse": 0.6313848136660604,
+      "training_mean_rmse": 3.993402908108924,
+      "mix_minus_source_mse": -0.9718748827826245,
+      "mix_minus_source_mse_ci_lower": -1.2883215860876474,
+      "mix_minus_source_mse_ci_upper": -0.6528863824656995
+    },
+    {
+      "period": "2020-22Q2",
+      "variable": "inflation",
+      "horizon": 1,
+      "n": 10,
+      "calendar_quarters": 10,
+      "estimated_mix_rmse": 3.3135284634192286,
+      "source_mix_rmse": 3.2455712915426775,
+      "persistence_rmse": 3.507978999451015,
+      "training_mean_rmse": 4.29462308832971,
+      "mix_minus_source_mse": 0.44573786940338955,
+      "mix_minus_source_mse_ci_lower": -0.1010225384453379,
+      "mix_minus_source_mse_ci_upper": 0.8773348842859439
+    },
+    {
+      "period": "2020-22Q2",
+      "variable": "inflation",
+      "horizon": 4,
+      "n": 10,
+      "calendar_quarters": 10,
+      "estimated_mix_rmse": 4.495354927069596,
+      "source_mix_rmse": 4.353802474571834,
+      "persistence_rmse": 5.007617266587657,
+      "training_mean_rmse": 4.29462308832971,
+      "mix_minus_source_mse": 1.2526199327410694,
+      "mix_minus_source_mse_ci_lower": -0.16612933041221556,
+      "mix_minus_source_mse_ci_upper": 2.581722363599298
+    },
+    {
+      "period": "2020-22Q2",
+      "variable": "rate",
+      "horizon": 1,
+      "n": 10,
+      "calendar_quarters": 10,
+      "estimated_mix_rmse": 0.6844448742801689,
+      "source_mix_rmse": 0.773251530348375,
+      "persistence_rmse": 0.4478981974134942,
+      "training_mean_rmse": 5.014161192727948,
+      "mix_minus_source_mse": -0.12945314325770774,
+      "mix_minus_source_mse_ci_lower": -0.15974876286210654,
+      "mix_minus_source_mse_ci_upper": -0.09705050131767808
+    },
+    {
+      "period": "2020-22Q2",
+      "variable": "rate",
+      "horizon": 4,
+      "n": 10,
+      "calendar_quarters": 10,
+      "estimated_mix_rmse": 2.4753388162836365,
+      "source_mix_rmse": 2.786194733682237,
+      "persistence_rmse": 1.2399189429058897,
+      "training_mean_rmse": 5.014161192727948,
+      "mix_minus_source_mse": -1.635578838598157,
+      "mix_minus_source_mse_ci_lower": -1.774093363064118,
+      "mix_minus_source_mse_ci_upper": -1.5183306248663886
+    },
+    {
+      "period": "2022Q3-26",
+      "variable": "inflation",
+      "horizon": 1,
+      "n": 15,
+      "calendar_quarters": 17,
+      "estimated_mix_rmse": 1.5289122063551723,
+      "source_mix_rmse": 1.5340206924100168,
+      "persistence_rmse": 1.9556706896140397,
+      "training_mean_rmse": 1.2153446524001004,
+      "mix_minus_source_mse": -0.015646950000266724,
+      "mix_minus_source_mse_ci_lower": -0.15061640003410384,
+      "mix_minus_source_mse_ci_upper": 0.12317049266363103
+    },
+    {
+      "period": "2022Q3-26",
+      "variable": "inflation",
+      "horizon": 4,
+      "n": 15,
+      "calendar_quarters": 17,
+      "estimated_mix_rmse": 1.2807919682427757,
+      "source_mix_rmse": 1.2125119882800812,
+      "persistence_rmse": 2.851176365665629,
+      "training_mean_rmse": 1.2153446524001004,
+      "mix_minus_source_mse": 0.17024274419228758,
+      "mix_minus_source_mse_ci_lower": 0.023588875448876282,
+      "mix_minus_source_mse_ci_upper": 0.36867568460623085
+    },
+    {
+      "period": "2022Q3-26",
+      "variable": "rate",
+      "horizon": 1,
+      "n": 17,
+      "calendar_quarters": 17,
+      "estimated_mix_rmse": 0.3267429377721354,
+      "source_mix_rmse": 0.2852097078299039,
+      "persistence_rmse": 0.5856105864245466,
+      "training_mean_rmse": 1.240852967815512,
+      "mix_minus_source_mse": 0.025416369943546402,
+      "mix_minus_source_mse_ci_lower": -0.007281445876867717,
+      "mix_minus_source_mse_ci_upper": 0.06722322352501274
+    },
+    {
+      "period": "2022Q3-26",
+      "variable": "rate",
+      "horizon": 4,
+      "n": 17,
+      "calendar_quarters": 17,
+      "estimated_mix_rmse": 1.0442135902754586,
+      "source_mix_rmse": 0.8422958489271315,
+      "persistence_rmse": 2.0531211471454376,
+      "training_mean_rmse": 1.240852967815512,
+      "mix_minus_source_mse": 0.38091972499608606,
+      "mix_minus_source_mse_ci_lower": -0.12164453135966362,
+      "mix_minus_source_mse_ci_upper": 1.0054251669375471
+    },
+    {
+      "period": "all_after_training",
+      "variable": "inflation",
+      "horizon": 1,
+      "n": 73,
+      "calendar_quarters": 75,
+      "estimated_mix_rmse": 2.49907920669885,
+      "source_mix_rmse": 2.5131316505495462,
+      "persistence_rmse": 2.859869472934179,
+      "training_mean_rmse": 2.763925998396559,
+      "mix_minus_source_mse": -0.07043381163933304,
+      "mix_minus_source_mse_ci_lower": -0.2202150650125206,
+      "mix_minus_source_mse_ci_upper": 0.09676680766609187
+    },
+    {
+      "period": "all_after_training",
+      "variable": "inflation",
+      "horizon": 4,
+      "n": 70,
+      "calendar_quarters": 72,
+      "estimated_mix_rmse": 2.7258727854120353,
+      "source_mix_rmse": 2.7392055895418226,
+      "persistence_rmse": 3.704072327883351,
+      "training_mean_rmse": 2.7831893341744505,
+      "mix_minus_source_mse": -0.07286481952719726,
+      "mix_minus_source_mse_ci_lower": -0.4448459730797803,
+      "mix_minus_source_mse_ci_upper": 0.349201145862306
+    },
+    {
+      "period": "all_after_training",
+      "variable": "rate",
+      "horizon": 1,
+      "n": 75,
+      "calendar_quarters": 75,
+      "estimated_mix_rmse": 0.5418179791553184,
+      "source_mix_rmse": 0.6064211443405301,
+      "persistence_rmse": 0.42819383950847534,
+      "training_mean_rmse": 4.197148167713598,
+      "mix_minus_source_mse": -0.07417988176732493,
+      "mix_minus_source_mse_ci_lower": -0.09973853607548003,
+      "mix_minus_source_mse_ci_upper": -0.045285324778511785
+    },
+    {
+      "period": "all_after_training",
+      "variable": "rate",
+      "horizon": 4,
+      "n": 72,
+      "calendar_quarters": 72,
+      "estimated_mix_rmse": 1.997282528613362,
+      "source_mix_rmse": 2.2525942413468094,
+      "persistence_rmse": 1.3177948625377758,
+      "training_mean_rmse": 4.241784360145048,
+      "mix_minus_source_mse": -1.0850433170446219,
+      "mix_minus_source_mse_ci_lower": -1.4813084337469564,
+      "mix_minus_source_mse_ci_upper": -0.5920608937714202
+    }
+  ]
+}

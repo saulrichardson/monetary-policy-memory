@@ -1,0 +1,1640 @@
+{
+  "meaning": "Finite menu augmented with constrained multistart oracle and epigraph candidates; exact finite selection, not a certified continuous global optimum.",
+  "rate_sd_cap": 3.132691728848797,
+  "menu_count": 56332,
+  "additional_candidates": 18,
+  "all_scenario_feasible_count": 20133,
+  "selected": [
+    {
+      "selection": "nominal",
+      "policy_id": 56322,
+      "kind": "geometric",
+      "rho": 1.0,
+      "k_pi": 1.5230019694655959,
+      "k_x": 0.15428912805942593,
+      "window": 12,
+      "decay": 0.8461538461538461,
+      "phi_pi": null,
+      "phi_x": null,
+      "inflation_sd": 2.04406671249522,
+      "output_gap_sd": 2.2979606539191884,
+      "rate_sd": 3.1326917288565785,
+      "rate_change_sd": 1.27282972898158,
+      "loss": 9.655107041452649,
+      "rate_sd_cap": 3.132691728848797,
+      "max_rate_sd": 3.2936610438506277,
+      "budget_violations": 2,
+      "central_cost_percent": 0.0,
+      "worst_excess_loss_percent": 14.114549163071777,
+      "equilibrium_residual": 8.881784197001252e-16,
+      "spectral_radius": 0.95
+    },
+    {
+      "selection": "minimax_regret",
+      "policy_id": 56331,
+      "kind": "geometric",
+      "rho": 1.0,
+      "k_pi": 1.2322969001914867,
+      "k_x": 0.150113143729345,
+      "window": 12,
+      "decay": 0.8461538461538461,
+      "phi_pi": null,
+      "phi_x": null,
+      "inflation_sd": 2.163443003297402,
+      "output_gap_sd": 2.2340539921653155,
+      "rate_sd": 3.018323277790235,
+      "rate_change_sd": 1.2241068101487644,
+      "loss": 9.853688376611276,
+      "rate_sd_cap": 3.132691728848797,
+      "max_rate_sd": 3.132691728848979,
+      "budget_violations": 0,
+      "central_cost_percent": 2.056749182645512,
+      "worst_excess_loss_percent": 11.936731249318555,
+      "equilibrium_residual": 1.4432899320127035e-15,
+      "spectral_radius": 0.95
+    }
+  ],
+  "continuous_oracles": [
+    {
+      "kind": "current",
+      "calvo": 0.7,
+      "rho": 1.0,
+      "k_pi": 0.5441031991735731,
+      "k_x": 0.027653148649677946,
+      "loss": 15.787633587220972,
+      "multistart_loss_spread": 3.114131175152579e-11
+    },
+    {
+      "kind": "rolling",
+      "calvo": 0.7,
+      "rho": 1.0,
+      "k_pi": 2.5219381986865907,
+      "k_x": 0.08233730109156114,
+      "loss": 13.94356400846563,
+      "multistart_loss_spread": 1.6274981362585095e-11
+    },
+    {
+      "kind": "geometric",
+      "calvo": 0.7,
+      "rho": 1.0,
+      "k_pi": 1.8380293632251472,
+      "k_x": 0.07726307704408172,
+      "loss": 13.586475676915379,
+      "multistart_loss_spread": 7.652545264136279e-12
+    },
+    {
+      "kind": "current",
+      "calvo": 0.75,
+      "rho": 1.0,
+      "k_pi": 0.5794414476827157,
+      "k_x": 0.059489362619483566,
+      "loss": 13.461869699072665,
+      "multistart_loss_spread": 1.581668129801983e-11
+    },
+    {
+      "kind": "rolling",
+      "calvo": 0.75,
+      "rho": 1.0,
+      "k_pi": 2.3071863447757943,
+      "k_x": 0.12068428136460162,
+      "loss": 11.796553616501583,
+      "multistart_loss_spread": 2.4622082150926872e-11
+    },
+    {
+      "kind": "geometric",
+      "calvo": 0.75,
+      "rho": 0.9999999999999741,
+      "k_pi": 1.802447921774416,
+      "k_x": 0.1166849943090899,
+      "loss": 11.617905151572895,
+      "multistart_loss_spread": 1.2091483370113565e-10
+    },
+    {
+      "kind": "current",
+      "calvo": 0.8,
+      "rho": 1.0,
+      "k_pi": 0.5716666203561617,
+      "k_x": 0.1065877410660549,
+      "loss": 11.235496906642181,
+      "multistart_loss_spread": 2.851940905657102e-11
+    },
+    {
+      "kind": "rolling",
+      "calvo": 0.8,
+      "rho": 1.0,
+      "k_pi": 1.7339775565343887,
+      "k_x": 0.15564740709797492,
+      "loss": 9.692226119471506,
+      "multistart_loss_spread": 5.0523141226221924e-11
+    },
+    {
+      "kind": "geometric",
+      "calvo": 0.8,
+      "rho": 1.0,
+      "k_pi": 1.5230019694655959,
+      "k_x": 0.15428912805942593,
+      "loss": 9.655107041452649,
+      "multistart_loss_spread": 5.007549930269306e-12
+    },
+    {
+      "kind": "current",
+      "calvo": 0.85,
+      "rho": 1.0,
+      "k_pi": 0.44955167003129926,
+      "k_x": 0.1624410952596053,
+      "loss": 8.43406281436673,
+      "multistart_loss_spread": 2.5332624886686972e-11
+    },
+    {
+      "kind": "rolling",
+      "calvo": 0.85,
+      "rho": 1.0,
+      "k_pi": 1.1101402345788312,
+      "k_x": 0.1784609840810539,
+      "loss": 7.4686601868200615,
+      "multistart_loss_spread": 1.759925538635798e-11
+    },
+    {
+      "kind": "geometric",
+      "calvo": 0.85,
+      "rho": 1.0,
+      "k_pi": 1.0631631977645826,
+      "k_x": 0.1785772918850247,
+      "loss": 7.489407206305855,
+      "multistart_loss_spread": 1.0394352045750566e-11
+    },
+    {
+      "kind": "current",
+      "calvo": 0.9,
+      "rho": 0.9999999999999917,
+      "k_pi": 0.220484756584454,
+      "k_x": 0.18835651167276454,
+      "loss": 5.545130671031551,
+      "multistart_loss_spread": 2.660183184843845e-11
+    },
+    {
+      "kind": "rolling",
+      "calvo": 0.9,
+      "rho": 0.9999999999999238,
+      "k_pi": 0.5686325509828387,
+      "k_x": 0.1871278739406746,
+      "loss": 5.3421728711777545,
+      "multistart_loss_spread": 2.7061908269843116e-11
+    },
+    {
+      "kind": "geometric",
+      "calvo": 0.9,
+      "rho": 1.0,
+      "k_pi": 0.5678314321720542,
+      "k_x": 0.1869094846271529,
+      "loss": 5.347746415906189,
+      "multistart_loss_spread": 4.416023102749023e-12
+    }
+  ],
+  "continuous_robust_by_family": [
+    {
+      "kind": "current",
+      "rho": 0.9999999999999998,
+      "k_pi": 0.4026440801621327,
+      "k_x": 0.09234588668775663,
+      "worst_regret_percent": 32.07313039833948,
+      "central_loss": 11.788747155242387,
+      "max_rate_sd": 3.1326917288488,
+      "multistart_regret_spread": 9.892087149410145e-13
+    },
+    {
+      "kind": "rolling",
+      "rho": 1.0,
+      "k_pi": 1.5090941655198384,
+      "k_x": 0.14994551524488037,
+      "worst_regret_percent": 14.434420885207588,
+      "central_loss": 9.817334559859695,
+      "max_rate_sd": 3.132691728848781,
+      "multistart_regret_spread": 7.087663789206999e-13
+    },
+    {
+      "kind": "geometric",
+      "rho": 1.0,
+      "k_pi": 1.2322969001914867,
+      "k_x": 0.150113143729345,
+      "worst_regret_percent": 11.936731249318555,
+      "central_loss": 9.853688376611276,
+      "max_rate_sd": 3.132691728848979,
+      "multistart_regret_spread": 6.328271240363392e-14
+    }
+  ],
+  "optimizer_outcomes": [
+    {
+      "stage": "scenario_oracle",
+      "kind": "current",
+      "calvo": 0.7,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        0.5441032426656639,
+        0.027653128648910466
+      ],
+      "loss": 15.787633587249296
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "current",
+      "calvo": 0.7,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        0.5441031991735731,
+        0.027653148649677946
+      ],
+      "loss": 15.787633587220972
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "current",
+      "calvo": 0.7,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        0.5441032040172872,
+        0.027653146420987533
+      ],
+      "loss": 15.787633587243178
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "current",
+      "calvo": 0.7,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        0.5441032627648079,
+        0.02765311940654566
+      ],
+      "loss": 15.787633587252113
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "rolling",
+      "calvo": 0.7,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999988,
+        2.5219363302911404,
+        0.08233746330700008
+      ],
+      "loss": 13.943564008475269
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "rolling",
+      "calvo": 0.7,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        2.5219386813408784,
+        0.08233725918523449
+      ],
+      "loss": 13.943564008481905
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "rolling",
+      "calvo": 0.7,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        2.5219381986865907,
+        0.08233730109156114
+      ],
+      "loss": 13.94356400846563
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "rolling",
+      "calvo": 0.7,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        2.521937619365738,
+        0.08233735138754059
+      ],
+      "loss": 13.943564008476866
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "geometric",
+      "calvo": 0.7,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999258,
+        1.8380291199637688,
+        0.07726311485846654
+      ],
+      "loss": 13.586475676915693
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "geometric",
+      "calvo": 0.7,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        1.8380293632251472,
+        0.07726307704408172
+      ],
+      "loss": 13.586475676915379
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "geometric",
+      "calvo": 0.7,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        1.8380296304586958,
+        0.07726303550322695
+      ],
+      "loss": 13.586475676916452
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "geometric",
+      "calvo": 0.7,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999097,
+        1.8380299613961126,
+        0.0772629840592933
+      ],
+      "loss": 13.586475676923031
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "current",
+      "calvo": 0.75,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        0.5794414476827157,
+        0.059489362619483566
+      ],
+      "loss": 13.461869699072665
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "current",
+      "calvo": 0.75,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999801,
+        0.5794413851478182,
+        0.05948938580578065
+      ],
+      "loss": 13.461869699087131
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "current",
+      "calvo": 0.75,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.999999999999999,
+        0.5794413806323634,
+        0.05948938748009429
+      ],
+      "loss": 13.461869699087035
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "current",
+      "calvo": 0.75,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999072,
+        0.5794413703430114,
+        0.05948939129529109
+      ],
+      "loss": 13.461869699088481
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "rolling",
+      "calvo": 0.75,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999668,
+        2.3071898031353797,
+        0.12068411533681554
+      ],
+      "loss": 11.796553616524262
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "rolling",
+      "calvo": 0.75,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999412,
+        2.307194368569069,
+        0.1206838961691867
+      ],
+      "loss": 11.796553616506802
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "rolling",
+      "calvo": 0.75,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        2.3071863447757943,
+        0.12068428136460162
+      ],
+      "loss": 11.796553616501583
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "rolling",
+      "calvo": 0.75,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        2.3071906078974824,
+        0.12068407670268433
+      ],
+      "loss": 11.796553616526205
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "geometric",
+      "calvo": 0.75,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        1.8024484318566265,
+        0.1166849501949843
+      ],
+      "loss": 11.617905151692696
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "geometric",
+      "calvo": 0.75,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999979,
+        1.8024481433744843,
+        0.11668497513572956
+      ],
+      "loss": 11.61790515169381
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "geometric",
+      "calvo": 0.75,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999741,
+        1.802447921774416,
+        0.1166849943090899
+      ],
+      "loss": 11.617905151572895
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "geometric",
+      "calvo": 0.75,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999978,
+        1.8024484631463928,
+        0.11668494749706312
+      ],
+      "loss": 11.617905151633337
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "current",
+      "calvo": 0.8,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        0.5716665656435583,
+        0.1065877558344328
+      ],
+      "loss": 11.235496906646219
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "current",
+      "calvo": 0.8,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        0.5716665647685826,
+        0.10658775607056918
+      ],
+      "loss": 11.235496906646565
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "current",
+      "calvo": 0.8,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        0.5716665840996866,
+        0.10658775084873541
+      ],
+      "loss": 11.2354969066707
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "current",
+      "calvo": 0.8,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        0.5716666203561617,
+        0.1065877410660549
+      ],
+      "loss": 11.235496906642181
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "rolling",
+      "calvo": 0.8,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        1.7339775565343887,
+        0.15564740709797492
+      ],
+      "loss": 9.692226119471506
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "rolling",
+      "calvo": 0.8,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        1.7339787837946787,
+        0.15564736615851174
+      ],
+      "loss": 9.69222611952203
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "rolling",
+      "calvo": 0.8,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        1.7339742118532693,
+        0.15564751865400628
+      ],
+      "loss": 9.692226119486602
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "rolling",
+      "calvo": 0.8,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999698,
+        1.733981107313712,
+        0.15564728866649796
+      ],
+      "loss": 9.692226119482598
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "geometric",
+      "calvo": 0.8,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        1.5229999711552025,
+        0.15428922677321685
+      ],
+      "loss": 9.655107041455734
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "geometric",
+      "calvo": 0.8,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        1.5229999610244602,
+        0.15428922727357178
+      ],
+      "loss": 9.655107041456494
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "geometric",
+      "calvo": 0.8,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        1.5230019694655959,
+        0.15428912805942593
+      ],
+      "loss": 9.655107041452649
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "geometric",
+      "calvo": 0.8,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        1.5230010270939263,
+        0.15428917461070768
+      ],
+      "loss": 9.655107041457656
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "current",
+      "calvo": 0.85,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999951,
+        0.44955061959690057,
+        0.16244124869530382
+      ],
+      "loss": 8.434062814392062
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "current",
+      "calvo": 0.85,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        0.44955167003129926,
+        0.1624410952596053
+      ],
+      "loss": 8.43406281436673
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "current",
+      "calvo": 0.85,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999922,
+        0.4495517643669033,
+        0.16244108147905245
+      ],
+      "loss": 8.434062814372526
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "current",
+      "calvo": 0.85,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.999999999999996,
+        0.44955169815399315,
+        0.1624410911492414
+      ],
+      "loss": 8.434062814383378
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "rolling",
+      "calvo": 0.85,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        1.1101402345788312,
+        0.1784609840810539
+      ],
+      "loss": 7.4686601868200615
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "rolling",
+      "calvo": 0.85,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999998552,
+        1.1101372615786458,
+        0.1784610614500761
+      ],
+      "loss": 7.468660186837661
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "rolling",
+      "calvo": 0.85,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        1.1101392484365311,
+        0.17846100974455592
+      ],
+      "loss": 7.468660186822314
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "rolling",
+      "calvo": 0.85,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        1.1101361601651087,
+        0.17846109011608183
+      ],
+      "loss": 7.468660186823311
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "geometric",
+      "calvo": 0.85,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999923,
+        1.0631644764513084,
+        0.17857725521255058
+      ],
+      "loss": 7.48940720631082
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "geometric",
+      "calvo": 0.85,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        1.0631631977645826,
+        0.1785772918850247
+      ],
+      "loss": 7.489407206305855
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "geometric",
+      "calvo": 0.85,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999887,
+        1.06316410698291,
+        0.1785772658079408
+      ],
+      "loss": 7.489407206316249
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "geometric",
+      "calvo": 0.85,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        1.0631638503741083,
+        0.17857727316836136
+      ],
+      "loss": 7.489407206307593
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "current",
+      "calvo": 0.9,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999938,
+        0.22048475612070462,
+        0.18835651169366893
+      ],
+      "loss": 5.545130671031627
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "current",
+      "calvo": 0.9,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        0.22048269285988634,
+        0.18835660473095808
+      ],
+      "loss": 5.5451306710581525
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "current",
+      "calvo": 0.9,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999917,
+        0.220484756584454,
+        0.18835651167276454
+      ],
+      "loss": 5.545130671031551
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "current",
+      "calvo": 0.9,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        0.2204847556868733,
+        0.1883565117131188
+      ],
+      "loss": 5.5451306710325845
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "rolling",
+      "calvo": 0.9,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999238,
+        0.5686325509828387,
+        0.1871278739406746
+      ],
+      "loss": 5.3421728711777545
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "rolling",
+      "calvo": 0.9,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999862,
+        0.5686346168727314,
+        0.18712784209501676
+      ],
+      "loss": 5.34217287118273
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "rolling",
+      "calvo": 0.9,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        0.5686359668088826,
+        0.1871278212839906
+      ],
+      "loss": 5.342172871204816
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "rolling",
+      "calvo": 0.9,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999563,
+        0.5686334762259395,
+        0.18712785967638773
+      ],
+      "loss": 5.342172871193887
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "geometric",
+      "calvo": 0.9,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        0.5678309538166196,
+        0.18690949179465868
+      ],
+      "loss": 5.347746415909684
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "geometric",
+      "calvo": 0.9,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        0.5678314321720542,
+        0.1869094846271529
+      ],
+      "loss": 5.347746415906189
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "geometric",
+      "calvo": 0.9,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        0.5678317531447019,
+        0.18690947981753314
+      ],
+      "loss": 5.347746415906511
+    },
+    {
+      "stage": "scenario_oracle",
+      "kind": "geometric",
+      "calvo": 0.9,
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999964,
+        0.5678326390800514,
+        0.18690946654193966
+      ],
+      "loss": 5.347746415910605
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "current",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        0.40264408016213477,
+        0.09234588668775709,
+        0.32073130398338406
+      ],
+      "worst_regret": 0.32073130398339633
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "current",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999252,
+        0.4026440801621821,
+        0.09234588668775857,
+        0.32073130398268673
+      ],
+      "worst_regret": 0.32073130398343985
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "current",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999982,
+        0.4026440801621072,
+        0.09234588668775422,
+        0.3207313039834978
+      ],
+      "worst_regret": 0.3207313039834243
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "current",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        0.40264408016213066,
+        0.09234588668776036,
+        0.3207313039832283
+      ],
+      "worst_regret": 0.32073130398340743
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "current",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999993,
+        0.40264408016213216,
+        0.09234588668775688,
+        0.32073130398339067
+      ],
+      "worst_regret": 0.32073130398339633
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "current",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999953,
+        0.4026440801621268,
+        0.09234588668774783,
+        0.3207313039833367
+      ],
+      "worst_regret": 0.32073130398343697
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "current",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999998,
+        0.4026440801621327,
+        0.09234588668775663,
+        0.3207313039833963
+      ],
+      "worst_regret": 0.3207313039833948
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "current",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999994,
+        0.40264408016213243,
+        0.09234588668775644,
+        0.32073130398339394
+      ],
+      "worst_regret": 0.3207313039833968
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "current",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999936,
+        0.40264408016164044,
+        0.09234588668790128,
+        0.3207313039822936
+      ],
+      "worst_regret": 0.320731303984384
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "current",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        0.40264408016212544,
+        0.09234588668774675,
+        0.320731303981637
+      ],
+      "worst_regret": 0.3207313039834443
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "current",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999252,
+        0.4026440801621821,
+        0.09234588668775857,
+        0.32073130398268673
+      ],
+      "worst_regret": 0.32073130398343985
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "current",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        0.40264408016213477,
+        0.09234588668775709,
+        0.32073130398338406
+      ],
+      "worst_regret": 0.32073130398339633
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "rolling",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        1.5090941655198384,
+        0.14994551524488037,
+        0.14434420885207463
+      ],
+      "worst_regret": 0.14434420885207588
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "rolling",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999992,
+        1.5090941655198336,
+        0.1499455152448819,
+        0.1443442088520738
+      ],
+      "worst_regret": 0.14434420885207944
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "rolling",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        1.5090941655198244,
+        0.14994551524488786,
+        0.14434420885198726
+      ],
+      "worst_regret": 0.1443442088520861
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "rolling",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        1.5090941655198544,
+        0.14994551524489602,
+        0.14434420885191054
+      ],
+      "worst_regret": 0.14434420885207833
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "rolling",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        1.509094165519884,
+        0.14994551524487218,
+        0.1443442088521627
+      ],
+      "worst_regret": 0.14434420885210675
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "rolling",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        1.5090941655197907,
+        0.14994551524486394,
+        0.1443442088521747
+      ],
+      "worst_regret": 0.14434420885212096
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "rolling",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        1.509094165519854,
+        0.14994551524487834,
+        0.14434420885220844
+      ],
+      "worst_regret": 0.14434420885208765
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "rolling",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999963,
+        1.5090941655198404,
+        0.14994551524487945,
+        0.14434420885201998
+      ],
+      "worst_regret": 0.14434420885207944
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "rolling",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        1.5090941655191727,
+        0.14994551524482821,
+        0.14434420885578783
+      ],
+      "worst_regret": 0.14434420885217625
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "rolling",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999946,
+        1.5090941655198782,
+        0.1499455152448826,
+        0.14434420885196422
+      ],
+      "worst_regret": 0.14434420885207833
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "rolling",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        1.5090941655162768,
+        0.14994551524486663,
+        0.14434420885035065
+      ],
+      "worst_regret": 0.14434420885278465
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "rolling",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        1.509094165519884,
+        0.14994551524487218,
+        0.1443442088521627
+      ],
+      "worst_regret": 0.14434420885210675
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "rolling",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        1.5090941655198244,
+        0.14994551524488786,
+        0.14434420885198726
+      ],
+      "worst_regret": 0.1443442088520861
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "rolling",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        1.5090941655198384,
+        0.14994551524488037,
+        0.14434420885207463
+      ],
+      "worst_regret": 0.14434420885207588
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "geometric",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        1.2322969001913384,
+        0.15011314372932366,
+        0.11936731249321296
+      ],
+      "worst_regret": 0.11936731249321464
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "geometric",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999981,
+        1.2322969001913218,
+        0.1501131437293234,
+        0.11936731249320177
+      ],
+      "worst_regret": 0.11936731249321819
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "geometric",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        1.2322969001913215,
+        0.15011314372932466,
+        0.11936731249321308
+      ],
+      "worst_regret": 0.11936731249321575
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "geometric",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        1.2322969001913433,
+        0.15011314372932733,
+        0.1193673124932185
+      ],
+      "worst_regret": 0.11936731249321242
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "geometric",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        1.2322969001913202,
+        0.15011314372932086,
+        0.11936731249319966
+      ],
+      "worst_regret": 0.11936731249321952
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "geometric",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999991,
+        1.2322969001913546,
+        0.15011314372932608,
+        0.11936731249321042
+      ],
+      "worst_regret": 0.11936731249320975
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "geometric",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        1.2322969001914867,
+        0.150113143729345,
+        0.11936731249206284
+      ],
+      "worst_regret": 0.11936731249318555
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "geometric",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999362,
+        1.2322969001913304,
+        0.15011314372931872,
+        0.11936731249254984
+      ],
+      "worst_regret": 0.11936731249324883
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "geometric",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        1.2322969001914161,
+        0.15011314372932819,
+        0.11936731249347671
+      ],
+      "worst_regret": 0.11936731249320709
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "geometric",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.999999999999997,
+        1.232296900191336,
+        0.1501131437293233,
+        0.119367312492889
+      ],
+      "worst_regret": 0.11936731249321508
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "geometric",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999997,
+        1.2322969001913404,
+        0.15011314372932388,
+        0.1193673124932106
+      ],
+      "worst_regret": 0.11936731249321264
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "geometric",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999991,
+        1.2322969001913546,
+        0.15011314372932608,
+        0.11936731249321042
+      ],
+      "worst_regret": 0.11936731249320975
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "geometric",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        0.9999999999999981,
+        1.2322969001913218,
+        0.1501131437293234,
+        0.11936731249320177
+      ],
+      "worst_regret": 0.11936731249321819
+    },
+    {
+      "stage": "fixed_robust_epigraph",
+      "kind": "geometric",
+      "success": true,
+      "feasible": true,
+      "message": "Optimization terminated successfully",
+      "point": [
+        1.0,
+        1.2322969001913384,
+        0.15011314372932366,
+        0.11936731249321296
+      ],
+      "worst_regret": 0.11936731249321464
+    }
+  ],
+  "oracle_losses": [
+    13.586475676915379,
+    11.617905151572895,
+    9.655107041452649,
+    7.4686601868200615,
+    5.3421728711777545
+  ],
+  "oracle_improvement_after_adding_robust_candidates": 0.0,
+  "seconds": 2.011977207963355,
+  "input_sha256": {
+    "eolie_tuned_robust_arrays.npz": "2819cce3e0255ee91b2b3a05c9afc41531ea3bdd280bbea293a353fffe0fbc6e"
+  }
+}

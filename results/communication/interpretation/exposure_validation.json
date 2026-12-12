@@ -1,0 +1,23 @@
+{
+  "closed_form_vs_10000_quarters_max_error": 9.458744898438454e-11,
+  "beta": 0.9902427357425654,
+  "reference": {
+    "lam": 1.0,
+    "lam_i": 1.0,
+    "gain": 0.08,
+    "rule": "fading",
+    "kind": "accumulator",
+    "rho": 1.0,
+    "k_pi": 0.18798561266198624,
+    "k_x": 0.1660342124906188,
+    "decay": 0.9909737331367604,
+    "loss": 9.340620092921341,
+    "rate_sd": 3.132691729480615,
+    "inflation_sd": 2.001351435763284,
+    "output_gap_sd": 2.266922445530605,
+    "at_bound": true,
+    "evaluations": 1101.0,
+    "feasible": true
+  },
+  "interpretation": "Conditional exposure is not a GE causal effect. GE rows are separate known-policy equilibria, with fixed gains and variable decay; rate-cap failures are reported, never silently excluded."
+}

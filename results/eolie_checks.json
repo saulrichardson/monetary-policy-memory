@@ -1,0 +1,84 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "current: QZ equilibrium residual",
+      "error": 2.220446049250313e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "current: Lyapunov vs independent impulse sum",
+      "error": 5.421010862427522e-19,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "current: independent-shock covariance sum",
+      "error": 6.505213034913027e-19,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "rolling: QZ equilibrium residual",
+      "error": 1.3322676295501878e-15,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "rolling: Lyapunov vs independent impulse sum",
+      "error": 2.168404344971009e-19,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "rolling: independent-shock covariance sum",
+      "error": 4.336808689942018e-19,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "geometric: QZ equilibrium residual",
+      "error": 2.220446049250313e-15,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "geometric: Lyapunov vs independent impulse sum",
+      "error": 1.2197274440461925e-19,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "geometric: independent-shock covariance sum",
+      "error": 1.0842021724855044e-19,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "Zero added memory reproduces current-rule covariance",
+      "error": 1.3010426069826053e-18,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "Exact memory-filter interchange with zero output feedback",
+      "error": 2.42861286636753e-17,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "name": "Geometric averaging unit total gain",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "Matched mean lag, 12-quarter rolling vs geometric",
+      "error": 8.881784197001252e-16,
+      "tolerance": 1e-12,
+      "passed": true
+    }
+  ],
+  "meaning": "Implementation verification; not independent empirical validation."
+}

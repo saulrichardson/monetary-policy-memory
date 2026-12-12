@@ -1,0 +1,13 @@
+kind,inheritance,depth,persistence,status160,status320,first80_max_difference_pp
+current,actual,6.0,0.95,converged,converged,0.0
+current,actual,8.0,0.95,converged,converged,0.0
+current,shadow,6.0,0.95,converged,converged,0.0
+current,shadow,8.0,0.95,converged,converged,0.0
+rolling,actual,6.0,0.95,converged,converged,0.0
+rolling,actual,8.0,0.95,converged,converged,0.0
+rolling,shadow,6.0,0.95,converged,converged,0.0
+rolling,shadow,8.0,0.95,converged,converged,0.0
+accumulator,actual,6.0,0.95,converged,converged,0.0
+accumulator,actual,8.0,0.95,converged,converged,0.0
+accumulator,shadow,6.0,0.95,converged,converged,0.0
+accumulator,shadow,8.0,0.95,converged,converged,0.0

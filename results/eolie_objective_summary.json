@@ -1,0 +1,353 @@
+{
+  "weights": [
+    [
+      0.25,
+      0.0
+    ],
+    [
+      0.25,
+      0.02
+    ],
+    [
+      0.25,
+      0.1
+    ],
+    [
+      0.5,
+      0.0
+    ],
+    [
+      0.5,
+      0.02
+    ],
+    [
+      0.5,
+      0.1
+    ],
+    [
+      1.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.02
+    ],
+    [
+      1.0,
+      0.1
+    ],
+    [
+      2.0,
+      0.0
+    ],
+    [
+      2.0,
+      0.02
+    ],
+    [
+      2.0,
+      0.1
+    ],
+    [
+      4.0,
+      0.0
+    ],
+    [
+      4.0,
+      0.02
+    ],
+    [
+      4.0,
+      0.1
+    ],
+    [
+      1.0,
+      0.04
+    ],
+    [
+      0.048,
+      0.0
+    ],
+    [
+      0.048,
+      0.077
+    ],
+    [
+      0.048,
+      0.154
+    ],
+    [
+      1.0,
+      0.25
+    ]
+  ],
+  "reference_rate_cap": 3.132691728848797,
+  "max_mean_age": 12.0,
+  "rolling_windows": [
+    1,
+    25
+  ],
+  "selected_policy_count": 60,
+  "rolling_profile_count": 500,
+  "fading_gain_percent_range": [
+    9.685744860752122,
+    20.44674543492849
+  ],
+  "all_selected_inertia_one": true,
+  "winners": [
+    {
+      "output_weight": 0.048,
+      "rate_weight": 0.0,
+      "winner": "geometric",
+      "fading_minus_rolling": -0.11642743342425588
+    },
+    {
+      "output_weight": 0.048,
+      "rate_weight": 0.077,
+      "winner": "geometric",
+      "fading_minus_rolling": -0.11642743345378426
+    },
+    {
+      "output_weight": 0.048,
+      "rate_weight": 0.154,
+      "winner": "geometric",
+      "fading_minus_rolling": -0.13133403239682861
+    },
+    {
+      "output_weight": 0.25,
+      "rate_weight": 0.0,
+      "winner": "geometric",
+      "fading_minus_rolling": -0.1685192036860208
+    },
+    {
+      "output_weight": 0.25,
+      "rate_weight": 0.02,
+      "winner": "geometric",
+      "fading_minus_rolling": -0.16851920371909035
+    },
+    {
+      "output_weight": 0.25,
+      "rate_weight": 0.1,
+      "winner": "geometric",
+      "fading_minus_rolling": -0.16851920383796237
+    },
+    {
+      "output_weight": 0.5,
+      "rate_weight": 0.0,
+      "winner": "geometric",
+      "fading_minus_rolling": -0.21474042521504177
+    },
+    {
+      "output_weight": 0.5,
+      "rate_weight": 0.02,
+      "winner": "geometric",
+      "fading_minus_rolling": -0.21474042517944536
+    },
+    {
+      "output_weight": 0.5,
+      "rate_weight": 0.1,
+      "winner": "geometric",
+      "fading_minus_rolling": -0.21474042527345816
+    },
+    {
+      "output_weight": 1.0,
+      "rate_weight": 0.0,
+      "winner": "geometric",
+      "fading_minus_rolling": -0.2572068549180955
+    },
+    {
+      "output_weight": 1.0,
+      "rate_weight": 0.02,
+      "winner": "geometric",
+      "fading_minus_rolling": -0.2572068550519546
+    },
+    {
+      "output_weight": 1.0,
+      "rate_weight": 0.04,
+      "winner": "geometric",
+      "fading_minus_rolling": -0.25720685491581996
+    },
+    {
+      "output_weight": 1.0,
+      "rate_weight": 0.1,
+      "winner": "geometric",
+      "fading_minus_rolling": -0.2572068556892724
+    },
+    {
+      "output_weight": 1.0,
+      "rate_weight": 0.25,
+      "winner": "geometric",
+      "fading_minus_rolling": -0.25320417068316026
+    },
+    {
+      "output_weight": 2.0,
+      "rate_weight": 0.0,
+      "winner": "geometric",
+      "fading_minus_rolling": -0.27130329175267676
+    },
+    {
+      "output_weight": 2.0,
+      "rate_weight": 0.02,
+      "winner": "geometric",
+      "fading_minus_rolling": -0.27130329245909657
+    },
+    {
+      "output_weight": 2.0,
+      "rate_weight": 0.1,
+      "winner": "geometric",
+      "fading_minus_rolling": -0.2713032923390255
+    },
+    {
+      "output_weight": 4.0,
+      "rate_weight": 0.0,
+      "winner": "geometric",
+      "fading_minus_rolling": -0.2442987314916003
+    },
+    {
+      "output_weight": 4.0,
+      "rate_weight": 0.02,
+      "winner": "geometric",
+      "fading_minus_rolling": -0.24429873148477554
+    },
+    {
+      "output_weight": 4.0,
+      "rate_weight": 0.1,
+      "winner": "geometric",
+      "fading_minus_rolling": -0.244298731906337
+    }
+  ],
+  "fixed_policy_crossings": [
+    {
+      "domain": "stationary_full_shock_mixture",
+      "policy_a": "geometric",
+      "policy_b": "current",
+      "a_components": [
+        4.085062624541054,
+        5.149013367228869,
+        9.81375748027718
+      ],
+      "b_components": [
+        4.977961877554966,
+        6.061259879705811,
+        9.813757468134156
+      ],
+      "difference_at_zero_output_weight": -0.8928992530139119,
+      "difference_slope": -0.9122465124769423,
+      "positive_crossing": null,
+      "preferred_below": "a",
+      "rate_weight": 0.02,
+      "variance_tolerance": 1e-07
+    },
+    {
+      "domain": "stationary_full_shock_mixture",
+      "policy_a": "geometric",
+      "policy_b": "rolling",
+      "a_components": [
+        4.085062624541054,
+        5.149013367228869,
+        9.81375748027718
+      ],
+      "b_components": [
+        4.293522559468244,
+        5.19776029005663,
+        9.813757468303615
+      ],
+      "difference_at_zero_output_weight": -0.2084599349271894,
+      "difference_slope": -0.048746922827761274,
+      "positive_crossing": null,
+      "preferred_below": "a",
+      "rate_weight": 0.02,
+      "variance_tolerance": 1e-07
+    },
+    {
+      "domain": "stationary_full_shock_mixture",
+      "policy_a": "rolling",
+      "policy_b": "current",
+      "a_components": [
+        4.293522559468244,
+        5.19776029005663,
+        9.813757468303615
+      ],
+      "b_components": [
+        4.977961877554966,
+        6.061259879705811,
+        9.813757468134156
+      ],
+      "difference_at_zero_output_weight": -0.6844393180867225,
+      "difference_slope": -0.863499589649181,
+      "positive_crossing": null,
+      "preferred_below": "a",
+      "rate_weight": 0.02,
+      "variance_tolerance": 1e-07
+    },
+    {
+      "domain": "conditional_markup_episode",
+      "policy_a": "geometric",
+      "policy_b": "current",
+      "a_components": [
+        3.7593478089733834,
+        2.1639063690598186,
+        0.4034981169054798
+      ],
+      "b_components": [
+        4.4497624653189245,
+        2.3098963477883245,
+        3.6604701848706056
+      ],
+      "difference_at_zero_output_weight": -0.7555540977048436,
+      "difference_slope": -0.14598997872850594,
+      "positive_crossing": null,
+      "preferred_below": "a",
+      "rate_weight": 0.02,
+      "variance_tolerance": 1e-07
+    },
+    {
+      "domain": "conditional_markup_episode",
+      "policy_a": "geometric",
+      "policy_b": "rolling",
+      "a_components": [
+        3.7593478089733834,
+        2.1639063690598186,
+        0.4034981169054798
+      ],
+      "b_components": [
+        3.9536948771226084,
+        2.1167959073552765,
+        0.7759560237581552
+      ],
+      "difference_at_zero_output_weight": -0.2017962262862785,
+      "difference_slope": 0.04711046170454214,
+      "positive_crossing": 4.2834695094236865,
+      "preferred_below": "a",
+      "rate_weight": 0.02,
+      "variance_tolerance": 1e-07
+    },
+    {
+      "domain": "conditional_markup_episode",
+      "policy_a": "rolling",
+      "policy_b": "current",
+      "a_components": [
+        3.9536948771226084,
+        2.1167959073552765,
+        0.7759560237581552
+      ],
+      "b_components": [
+        4.4497624653189245,
+        2.3098963477883245,
+        3.6604701848706056
+      ],
+      "difference_at_zero_output_weight": -0.5537578714185651,
+      "difference_slope": -0.19310044043304808,
+      "positive_crossing": null,
+      "preferred_below": "a",
+      "rate_weight": 0.02,
+      "variance_tolerance": 1e-07
+    }
+  ],
+  "max_negative_area_tail_bound": 3.759361530390368e-09,
+  "max_equilibrium_residual": 8.43769498715119e-15,
+  "max_constraint_residual": 9.143126256105916e-10,
+  "maximum_gain_domain_expansions": 1,
+  "elapsed_seconds": 173.2108910829993,
+  "scope": "Normative weight sensitivity; no estimated preferences or consumption-equivalent welfare. Retuned stationary scores use all source shocks; markup cumulative metrics and conditional crossings use one source-SD markup innovation."
+}

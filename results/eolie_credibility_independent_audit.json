@@ -1,0 +1,129 @@
+{
+  "cases": [
+    {
+      "kind": "geometric",
+      "inheritance": "shadow",
+      "hazard": 0.05,
+      "horizon": 80,
+      "private_equation_error": 1.0408340855860843e-17,
+      "reset_error": 0.0,
+      "state_law_error": 8.023096076392733e-18,
+      "hazard_graph_error": 8.215650382226158e-15,
+      "probability_sum_error": 8.881784197001252e-16,
+      "expected_loss": 85.65674698013807,
+      "expected_loss_error": 1.4210854715202004e-14,
+      "mean_path_error_pp": 5.329070518200751e-15,
+      "loss_of_mean": 71.45956170645918,
+      "jensen_gap": 14.197185273678883,
+      "horizon80_160_difference_pp": 4.336808689942018e-17
+    },
+    {
+      "kind": "geometric",
+      "inheritance": "actual",
+      "hazard": 0.2,
+      "horizon": 80,
+      "private_equation_error": 1.734723475976807e-17,
+      "reset_error": 0.0,
+      "state_law_error": 3.469446951953614e-18,
+      "hazard_graph_error": 3.774758283725532e-15,
+      "probability_sum_error": 2.220446049250313e-16,
+      "expected_loss": 294.60259003207454,
+      "expected_loss_error": 1.1368683772161603e-13,
+      "mean_path_error_pp": 5.329070518200751e-15,
+      "loss_of_mean": 291.9596014906137,
+      "jensen_gap": 2.642988541460852
+    },
+    {
+      "kind": "current",
+      "inheritance": "actual",
+      "hazard": 0.2,
+      "horizon": 80,
+      "private_equation_error": 5.898059818321144e-17,
+      "reset_error": 0.0,
+      "state_law_error": 0.0,
+      "hazard_graph_error": 7.771561172376096e-16,
+      "probability_sum_error": 2.220446049250313e-16,
+      "expected_loss": 356.5774742511725,
+      "expected_loss_error": 1.7053025658242404e-13,
+      "mean_path_error_pp": 3.552713678800501e-15,
+      "loss_of_mean": 356.5774742511725,
+      "jensen_gap": 0.0,
+      "limiting_case_error_pp": 5.551115123125783e-15
+    },
+    {
+      "kind": "geometric",
+      "inheritance": "shadow",
+      "hazard": 0.0,
+      "horizon": 80,
+      "private_equation_error": 1.734723475976807e-17,
+      "reset_error": 0.0,
+      "state_law_error": 3.469446951953614e-18,
+      "hazard_graph_error": 8.396061623727746e-15,
+      "probability_sum_error": 0.0,
+      "expected_loss": 47.057633980414124,
+      "expected_loss_error": 0.0,
+      "mean_path_error_pp": 0.0,
+      "loss_of_mean": 47.057633980414124,
+      "jensen_gap": 0.0,
+      "limiting_case_error_pp": 0.0
+    },
+    {
+      "kind": "geometric",
+      "inheritance": "shadow",
+      "hazard": 1.0,
+      "horizon": 80,
+      "private_equation_error": 5.898059818321144e-17,
+      "reset_error": 0.0,
+      "state_law_error": 2.7755575615628914e-17,
+      "hazard_graph_error": 9.992007221626409e-16,
+      "probability_sum_error": 0.0,
+      "expected_loss": 356.57747425117304,
+      "expected_loss_error": 0.0,
+      "mean_path_error_pp": 0.0,
+      "loss_of_mean": 356.57747425117304,
+      "jensen_gap": 0.0,
+      "limiting_case_error_pp": 1.6653345369377348e-14
+    }
+  ],
+  "independent_fallback": [
+    {
+      "abandonment_quarter": 1,
+      "direct_solve_horizon": 640,
+      "iterations": 5,
+      "first80_error_pp": 1.1102230246251565e-14,
+      "initial_actual_rate": -0.008975462294900255,
+      "discarded_notional_rate": -0.008975462294900255
+    },
+    {
+      "abandonment_quarter": 4,
+      "direct_solve_horizon": 640,
+      "iterations": 5,
+      "first80_error_pp": 1.3877787807814457e-15,
+      "initial_actual_rate": -0.009805178288320315,
+      "discarded_notional_rate": -0.028189410320094782
+    },
+    {
+      "abandonment_quarter": 11,
+      "direct_solve_horizon": 640,
+      "iterations": 1,
+      "first80_error_pp": 1.3877787807814457e-15,
+      "initial_actual_rate": -0.009805178288320315,
+      "discarded_notional_rate": -0.03194217106475379
+    },
+    {
+      "abandonment_quarter": 31,
+      "direct_solve_horizon": 640,
+      "iterations": 1,
+      "first80_error_pp": 3.469446951953614e-16,
+      "initial_actual_rate": -0.0041012488554221516,
+      "discarded_notional_rate": -0.0041012488554221516
+    }
+  ],
+  "scope": "Independent scalar-equation fallback, direct private equations/reset/graph, probability-weighted losses; five fresh severe-episode cases.",
+  "sha256": {
+    "src/eolie/credibility.py": "a6233559458d45e9cf1765d5b5c5a173eda5e2d55acd23d9b61d97c27fb2baaf",
+    "scripts/audit_credibility.py": "4ed2f41fe52da09322416975cac4428b94d1325fd24492f8646f9682f035d723",
+    "results/eolie_memory_design_selected.json": "79247e122948aecf19f51a95b0b74eda7c17234328291d88d506a1f37f5f9905"
+  },
+  "status": "passed"
+}

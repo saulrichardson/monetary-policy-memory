@@ -1,0 +1,500 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{XCharter}
+\usepackage[xcharter]{newtxmath}
+\usepackage{amsmath,array,booktabs,graphicx,caption,enumitem,microtype}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,citecolor=accent,linkcolor=accent,urlcolor=accent]{hyperref}
+\usepackage{xurl}
+\usepackage{xcolor,titlesec}
+\definecolor{accent}{HTML}{1F3A5F}
+\definecolor{muted}{HTML}{5A6270}
+\graphicspath{{../figures/communication/}}
+\newcommand{\li}{\lambda_i}
+\captionsetup{font=small,labelfont={bf,color=accent},labelsep=period}
+\setlist{itemsep=1pt,topsep=3pt}
+\titleformat{\section}{\Large\sffamily\bfseries\color{accent}}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\large\sffamily\bfseries\color{accent}}{\thesubsection}{0.6em}{}
+\titleformat{\paragraph}[runin]{\normalsize\bfseries}{}{}{}[.]
+\titlespacing*{\section}{0pt}{1.4ex plus .4ex}{0.7ex}
+\titlespacing*{\subsection}{0pt}{1.1ex plus .3ex}{0.5ex}
+\titlespacing*{\paragraph}{0pt}{0.8ex plus .2ex}{0.6em}
+\setlength{\parskip}{0pt}
+\setlength{\textfloatsep}{12pt plus 2pt minus 2pt}
+\setlength{\dbltextfloatsep}{12pt plus 2pt minus 2pt}
+\setlength{\parindent}{1em}
+\raggedbottom
+\setcounter{topnumber}{4}\setcounter{bottomnumber}{3}\setcounter{totalnumber}{6}\setcounter{dbltopnumber}{3}
+\renewcommand{\topfraction}{.9}\renewcommand{\bottomfraction}{.8}\renewcommand{\textfraction}{.05}
+\renewcommand{\floatpagefraction}{.85}\renewcommand{\dbltopfraction}{.9}\renewcommand{\dblfloatpagefraction}{.85}
+\usepackage{adjustbox,placeins}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\arraystretch}{1.16}
+\renewcommand{\floatpagefraction}{.58}
+\hypersetup{pdftitle={What Must the Public Know About Monetary Policy's Memory?},pdfauthor={Saul Richardson}}
+\begin{document}
+\noindent{\small\sffamily\color{muted} WORKING PAPER \hfill DECEMBER 2026}\par
+\medskip\hrule\bigskip
+\noindent{\huge\sffamily\bfseries\color{accent} What Must the Public Know About\\[3pt] Monetary Policy's Memory?}\par
+\medskip\noindent{\large Saul Richardson}\hfill
+\href{https://github.com/saulrichardson/monetary-policy-memory}{\small Replication code and data}\par
+\bigskip
+\noindent\textbf{Abstract.} A central bank can promise to make up past inflation misses. How much does that promise add when interest rates already adjust gradually? I optimize two feedback rules under the same limit on interest-rate volatility. One responds to current inflation and output while carrying forward the previous rate. The other also tracks a fading tally of inflation misses. Under full information, the tally reduces stabilization loss by 16.9\%. Its value changes sharply with the way people form expectations. Greater confidence in the future rate path can improve stabilization so much under the simpler rule that the tally adds almost nothing. A separate experiment asks whether a reader can recover the policy from its description. Omitting the duration of memory leaves 55 of 96 comparisons unresolved. In the model, changing that duration alone can reverse the ranking of the two rules. The analysis connects the design of a policy to the information people need to anticipate its effects.
+\bigskip
+
+\section{Introduction}
+\textbf{When a central bank promises to make up for past inflation misses, what must people understand and believe for that promise to improve economic stabilization?} To answer it, I compare two interest-rate rules. The first, which I call the \emph{current rule}, responds to today's inflation and output and moves rates gradually. The second, the \emph{fading rule}, also keeps a running tally of past inflation misses and responds to it; it is named for the way old misses slowly fade from the tally. I tune each rule as well as it can be tuned and measure how much the tally reduces swings in inflation, output and interest rates. I then ask whether a central bank's announcement says enough for people to tell the rules that deliver those gains from the ones that do not.
+
+\paragraph{A promise changes decisions before it is fulfilled} The Federal Reserve influences borrowing costs through a short-term interest rate. Higher rates discourage borrowing and spending, reducing demand and eventually inflation. A household considering a mortgage cares about future borrowing costs; a firm choosing its price cares about future demand and price growth. Their decisions today therefore depend on what they expect the bank to do tomorrow. After inflation has been below its target, a promise to keep rates low until inflation runs above target can support spending immediately, because expected higher inflation reduces the real cost of borrowing. This is the logic of average-inflation targeting, the strategy the Fed adopted in 2020. Much of its benefit arrives before any make-up happens, and only if people understand and believe the promise. Before the 2020 change, about one US household in ten could name both the Fed's strategy and its inflation target, and households asked how rates would respond after a period of low inflation answered the opposite of what make-up implies~\citep{cgks}.
+
+\paragraph{An expectations-dependent control problem} Start with a thermostat. It measures the room, compares the reading with its set point and adjusts the heat. The room responds only to the heat it receives now; it does not care what the thermostat plans to do in an hour. An economy differs in one essential way. The people in it read the controller's plans. When the central bank cuts its rate and says it will keep rates low, households borrow and spend now, before most of the low rates arrive. The bank's rule is therefore part of the input, not just the rate it sets today. Two rules that set the same rate this quarter can lead to different outcomes because they imply different futures. 
+
+A rule can remember the past in two ways. The first is smoothing. Each quarter's rate starts from the previous quarter's rate and moves only part of the way toward its new target, so earlier responses linger, and central banks typically adjust rates gradually in this way. The second is an explicit running tally of past inflation misses. Suppose inflation runs a point below target for a year and then returns to target. A rule that reacts only to current inflation starts raising rates as soon as inflation recovers, gradually if it smooths. A rule with a tally keeps rates low until the shortfall has largely been made up, which means letting inflation run somewhat above target for a while. The two kinds of memory hold different things. Smoothing remembers what the bank did, its own past rates. The tally remembers what happened to the economy, its past misses of the inflation target. A bank that smooths can still let a year of low inflation go once it has passed; a bank with a tally cannot. This promise of make-up is what the paper calls memory, and the question is what it adds beyond the memory that smoothing already provides.
+
+\paragraph{The tally in numbers} Table~\ref{c:tally} follows that example quarter by quarter. Inflation runs one point below target for four quarters and is back on target from the fifth. Each quarter the tally keeps a share $\delta$ of its old value and adds the newest miss. A rule with $\delta=0$ looks only at current inflation, so by quarter 5 it sees nothing left to respond to. With $\delta=.5$ the tally is almost gone a year after inflation recovers. With $\delta=.9$ it still holds $-2.26$ a year later, so the bank is still holding rates down. With $\delta=1$ it stays at $-4$, the full shortfall, until inflation has run above target by enough to cancel it. The same four quarters of low inflation therefore produce anything from no further response to a response that lasts for years, depending on one number.
+
+\begin{table}[!htbp]\centering\footnotesize\setlength{\tabcolsep}{2.6pt}
+\caption{The tally after a one-point inflation shortfall lasting four quarters, for four values of the decay $\delta$.}\label{c:tally}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lrrrrrrrr@{}}\toprule
+Quarter & 1 & 2 & 3 & 4 & 5 & 6 & 8 & 12\\\midrule
+Inflation gap & $-1$ & $-1$ & $-1$ & $-1$ & 0 & 0 & 0 & 0\\
+Tally, $\delta=0$ & $-1$ & $-1$ & $-1$ & $-1$ & 0 & 0 & 0 & 0\\
+Tally, $\delta=.5$ & $-1$ & $-1.50$ & $-1.75$ & $-1.88$ & $-.94$ & $-.47$ & $-.12$ & $-.01$\\
+Tally, $\delta=.9$ & $-1$ & $-1.90$ & $-2.71$ & $-3.44$ & $-3.10$ & $-2.79$ & $-2.26$ & $-1.48$\\
+Tally, $\delta=1$ & $-1$ & $-2$ & $-3$ & $-4$ & $-4$ & $-4$ & $-4$ & $-4$\\\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+Memory works mostly through anticipation. If people expect higher inflation later, the real cost of borrowing falls today and the downturn is smaller before any make-up occurs. If they do not understand the tally, or do not believe the bank will follow it, that early effect disappears. Three features make this harder than a textbook feedback loop. Expectations about the future act as conditions at the far end of time, so the system must be solved forward and backward at once. The interest-rate floor switches off part of the controller in deep recessions, making the system piecewise linear. And communication determines how much weight people's forecasts put on the bank's future actions, which sets how strongly its plans feed back into today.
+
+\paragraph{Three things the public must do} For a make-up promise to work, a person has to do three separate things, and the model gives each its own parameter (Table~\ref{c:concepts}). They can come apart. Someone can see that make-up means higher inflation later, still forecast interest rates from recent experience, and doubt that the policy will outlast the next recession. The two weights $\lambda$ and $\li$ run from 0, for a person who ignores the policy when forecasting, to 1, for a person who forecasts with the actual model of the economy. The third parameter $h$ is the chance each quarter that the bank abandons the policy, so a higher $h$ means weaker commitment. Three people make the distinction concrete. A homeowner who has never heard of the policy has low $\lambda$ and low $\li$. A business owner who follows the news may grasp that the bank now wants inflation above 2\% for a while, yet still expect rates to move as they always have; that is high $\lambda$ with low $\li$. A bond trader who prices the announced path into every contract has both near 1, and may still wonder whether the next chair of the bank will keep the policy, which is $h$. All three presuppose a prior step, knowing which rule is being promised. The model takes that as given, and Section~\ref{s:announce} tests it.
+
+\begin{table}[!htbp]\centering\small
+\caption{The three requirements and their parameters. $h$ is the chance per quarter that the policy is abandoned, so a higher $h$ means weaker commitment.}\label{c:concepts}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.24\columnwidth}>{\raggedright\arraybackslash}p{.58\columnwidth}c@{}}\toprule
+Requirement & Question a person faces & \\\midrule
+Understanding & Do I see what this policy implies for inflation and economic activity? & $\lambda$\\[2pt]
+Belief in the rate path & Do my interest-rate forecasts follow the path the policy implies? & $\li$\\[2pt]
+Commitment & Do I expect the bank to keep following the policy? & $h$\\\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+The investigation has two halves, and the second tests an assumption the first relies on. The first asks which forms of memory improve stabilization under which expectations. I tune both rules for different ways of forming expectations, test whether memory's advantage survives doubt and the interest-rate floor, and measure what one unstated choice, how long memory lasts, does to the ranking. The second asks whether the announcements central banks actually make say enough for people to tell those forms apart. The model writes policy as an equation, but central banks announce it in words. Language models bridge the two, and exact arithmetic separates a reader's mistake from information the announcement never gave. Fed statements and market reactions then show the same gap in real communication. Figures follow the main text.
+
+\paragraph{Two ways to use memory} The bank can spread its response over future quarters or act immediately on the accumulated shortfall. Which strategy works depends on how people forecast the bank's actions.
+\begin{itemize}[leftmargin=1.2em]
+\item \emph{A gradual path.} When people understand the policy and believe its rate path, the best rule moves rates slowly and remembers for a long time. It works through the expected future path, so it needs both understanding and belief at about the level of professional forecasters. Memory then cuts the loss by a median 9.7\%, and by 16.9\% when everyone fully understands and believes (8.4--20.7\% for the middle 90\% of 300 draws of the economy's parameters).
+\item \emph{A direct response.} When people do not believe the rate path, the best rule responds directly to cumulative inflation misses instead. It works through what people expect for inflation, and it is the form that helps at household-like beliefs, by a median 4.3\%.
+\item \emph{In between}, the current rule's own gradual adjustment already does the work, and memory adds less than 1\%.
+\end{itemize}
+Belief in the rate path matters most when policy is under strain, which means when people doubt the policy will last and when rates are stuck at zero. And the promise itself is incomplete. A make-up promise rarely says how long memory lasts, and that one number decides whether the fading rule beats the current rule. Leaving it out makes 55 of 96 policy comparisons impossible to answer, however carefully the announcement is read.
+
+Table~\ref{c:map} lays the argument out as a chain of questions. Each later section answers one of them, and each answer raises the next.
+
+\begin{table}[!htbp]\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\caption{The argument as a chain of questions, with where each is answered.}\label{c:map}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.31\linewidth}>{\raggedright\arraybackslash}p{0.53\linewidth}>{\raggedright\arraybackslash}p{0.10\linewidth}@{}}\toprule
+Question & Answer & Where\\\midrule
+Does a tally of past misses help at all? & Yes. It cuts the loss by 16.9\% when everyone understands and believes (8.4--20.7\% across parameter draws). & \S4\\
+Does that depend on what people believe? & Yes. The gradual path needs understanding and belief; the direct response works without belief in the rate path; in between, memory adds under 1\%. & \S\ref{s:und}\\
+Does better communication always make memory worth more? & No. Belief in the rate path more than halves the loss and makes memory unnecessary. & \S\ref{s:paths}\\
+Does the gain survive doubt and the rate floor? & Only if the policy is expected to last, and beliefs matter far more at the floor. & \S\ref{s:doubt}--\ref{s:floor}\\
+What does the rule's duration decide? & Whether memory helps at all. The ranking reverses at $\delta=.619$. & \S\ref{s:duration}\\
+Does an announcement reveal that duration? & Often not. Leaving it out makes 55 of 96 comparisons unanswerable, and the Fed's make-up statements leave it out. & \S\ref{s:announce}--6.4\\
+Can the model and code be trusted? & The code matches known mathematics, and the economy forecasts inflation better than persistence on unseen data, though not interest rates near zero. & \S5, \S\ref{s:heldout}\\\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+\section{Economic setting and assumptions}
+The question needs an economy in which a promise about the future changes decisions today. The assumptions are chosen to keep that channel and little else, and each is stated with where it breaks. The model has three kinds of actors. Households decide how much to spend and how much to save. Firms set prices but can change them only occasionally, so a firm that resets its price today must think about costs and demand over the coming quarters. The central bank sets a short-term interest rate by following a rule. Time moves in quarters.
+
+Three numbers carry the story. Inflation $\pi_t$ is measured relative to the bank's target, so a positive value means inflation above target. The output gap $x_t$ measures how far production is from what the economy could produce if prices adjusted freely; a negative gap is a slump, with idle workers and machines. The policy rate $i_t$ is measured relative to its normal level, about 3.9\% a year. The equations in Section~3 are written per quarter. Every reported result multiplies inflation and the rate by four, so they are in percentage points at annual rates, and the output gap is in percent. Table~\ref{c:glossary} collects the economic terms used below.
+
+\begin{table}[!htbp]\centering\footnotesize
+\caption{Economic terms used in the paper.}\label{c:glossary}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.27\columnwidth}>{\raggedright\arraybackslash}p{.68\columnwidth}@{}}\toprule
+Term & Meaning\\\midrule
+Output gap & Production relative to what the economy could produce at full capacity. Negative in a slump.\\
+Real interest rate & The interest rate minus expected inflation; the true cost of borrowing.\\
+Natural rate & The real interest rate at which the economy would run exactly at capacity.\\
+Average-inflation targeting & Aiming for inflation that averages 2\% over time, so that a period below target is followed by one above.\\
+Price-level targeting & The limiting case in which every past miss is eventually made up in full.\\\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+\paragraph{Why a linear model} I use a linear economy, in which every relationship is a weighted sum of deviations from the economy's normal state, so that the feedback between policy and expectations can be isolated and solved exactly; that is also what makes it possible to tune rules over many thousands of candidates. A straight-line description of the economy is reliable for ordinary fluctuations and unreliable for extreme ones. A recession in which output falls 15\% below capacity is far outside the range where the approximation holds. The recession experiments therefore flag any path in which inflation or the output gap moves by more than 10 percentage points, and read such paths as evidence of amplification rather than as predictions of size.
+
+\paragraph{What disturbs the economy} Three kinds of random shocks hit the economy, to productivity, to government spending and to firms' price markups. Each fades gradually, and they arrive independently. Productivity and spending shocks move the \emph{natural rate}, the interest rate at which the economy would run exactly at capacity; markup shocks push inflation up directly. Every rule faces exactly the same shocks, so differences in outcomes come from the rules alone. Independence breaks when supply and demand shocks arrive together, as they did in 2021--22.
+
+\paragraph{How rules are scored} A rule is judged by how much inflation and the output gap fluctuate under it, with equal weight on the two and a small extra penalty on interest-rate swings. Fluctuations are measured by variance, which counts a four-point miss as four times as bad as a two-point miss, so the score rewards avoiding large swings. This is a stabilization goal. A bank that cared mainly about cumulative job losses, or about who bears them, would score rules differently.
+
+\paragraph{Two implicit assumptions} Two assumptions are easy to miss because no equation states them. The first is that everyone observes today's interest rate, inflation and output gap accurately, so all errors in the model are errors about the future; in practice, data revisions and delayed estimates of the output gap add errors about the present. The second is that people form part of their forecasts with the true model, including the bank's exact rule. They may put little weight on that part, but when they use it they use the right rule. This second assumption fails when an announcement is consistent with several rules, which is exactly what Section~6 tests.
+
+\paragraph{Commitment and recessions} The baseline assumes the bank follows its rule forever. Section~4 relaxes this with a chance each quarter that the rule is abandoned. The normal-times comparison allows negative interest rates. The recession experiments then impose a floor at zero and hit the economy with a single large shock whose entire path is known once it arrives. This design isolates the role of promises about the future; surprises arriving during the recession would require people to revise their forecasts along the way. Sections~\ref{s:doubt}--\ref{s:duration} and~\ref{s:announce} relax commitment, unconstrained rates and knowledge of the rule and measure each one; for example, memory keeps its advantage until the chance of abandonment reaches .133 per quarter, and leaving one number out of the rule makes 55 of 96 policy comparisons unanswerable. Independent shocks and accurate observation of the present are kept throughout.
+
+\section{A feedback rule that people anticipate}
+The model needs three ingredients to answer the question: spending that depends on expected future interest rates, prices that depend on expected future inflation, and forecasts that can be partly wrong. The first two are what make a promise matter today. The third is what lets understanding and belief vary. The two policy rules and the score then define the comparison.
+
+\paragraph{Spending} The output gap today depends on what people expect about the whole future:
+\begin{equation}
+x_t=\hat E_t\sum_{T\ge t}\beta^{T-t}\left[(1-\beta)x_{T+1}-a^{-1}(i_T-\pi_{T+1}-r_T^n)\right].\label{c:is}
+\end{equation}
+Read the bracket term by term. The quantity $i_T-\pi_{T+1}$ is the \emph{real} interest rate in quarter $T$, the borrowing rate minus the inflation expected over the following quarter. It is what borrowing really costs once rising prices are taken into account. A loan at 3\% costs 1\% in real terms when prices are expected to rise 2\%, and nothing when they are expected to rise 3\%. This is how a promise of higher inflation later makes borrowing cheaper today without any change in the rate itself. When it exceeds the natural rate $r^n_T$, saving is attractive and spending falls, with $a^{-1}$ setting how strongly. The term $(1-\beta)x_{T+1}$ is income, since people who expect good times later spend more now. The sum adds these effects over every future quarter, each discounted by $\beta$, which is just below one. The hat on $\hat E_t$ marks the forecast actually held by people in the model, which can differ from the model's own correct forecast $E_t$. That difference is the subject of the paper. Because of the sum, a promise about rates two years from now moves spending today.
+
+\paragraph{Prices} Firms that reset prices today look ahead, so inflation follows
+\begin{equation}
+\pi_t=\kappa x_t+\beta\left[\lambda E_t\pi_{t+1}+(1-\lambda)\rho_b\omega^\pi_{t-1}\right]+u_t.\label{c:pc}
+\end{equation}
+Inflation rises when output runs above capacity (the slope $\kappa$), when firms expect inflation next quarter (the bracket) and when a markup shock $u_t$ arrives. The bracket mixes two forecasts. With weight $\lambda$ firms use the model's correct forecast; with weight $1-\lambda$ they extrapolate from experience through the state $\omega^\pi$, described next. The expectation term is there because prices are sticky. A firm that cannot change its price again for several quarters, and expects prices in general to rise, sets a higher price today. With $\lambda=1$ this is the standard pricing equation of sticky-price models, the New Keynesian Phillips curve. Prices follow a two-period form~\citep{bgr}; spending keeps the full sum above.
+
+The parameters follow a standard calibration~\citep{eolie} (Table~\ref{c:symbols}). The discount factor is $\beta=1.04^{-1/4}$, a 4\% annual discount rate. Spending sensitivity is $a=1.445783$ and the Phillips-curve slope is $\kappa=0.075565$. Each of the three shocks follows $q_t=\rho_q q_{t-1}+\varepsilon_t$ with independent normal innovations. Their persistences are .95, .56 and .64 and their innovation standard deviations .007, .224 and .115, for productivity, government spending and markups. Productivity and government spending enter the natural rate with loadings $-0.110302$ and $0.090662$, and markups enter $u_t$ with loading $0.024650$.
+
+\begin{table}[!tbp]\centering\footnotesize
+\caption{Every parameter, where it comes from, the uncertainty its source reports, and how the paper treats that uncertainty.}\label{c:symbols}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{.21\textwidth}l>{\raggedright\arraybackslash}p{.25\textwidth}>{\raggedright\arraybackslash}p{.31\textwidth}@{}}\toprule
+Symbol & Meaning & Value & Source and reported uncertainty & Treatment here\\\midrule
+$\beta$ & Weight on next quarter & $1.04^{-1/4}$ & Calibrated~\citep{eolie}; none reported & Fixed\\
+$a$ & How little spending reacts to the real rate & 1.445783 & Implied by utility curvature of 2~\citep{eolie}; none reported & Curvature drawn from 1 to 3\\
+$\kappa$ & Response of inflation to the output gap & 0.075565 & Implied by price stickiness of .8~\citep{eolie}; none reported & Stickiness drawn from .70 to .85\\
+ & Shock persistences & .95, .56, .64 & Calibrated~\citep{eolie}; none reported & Each drawn within $\pm.05$\\
+ & Shock sizes & .007, .224, .115 & Calibrated~\citep{eolie}; none reported & Estimated here on 1984--2007 data at .88, .63 and .76 of these values; 95\% ranges .55--.75 (spending), .66--.88 (markups), up to 1.69 (productivity)\\
+$\rho_b$, $g$ & Rule-of-thumb persistence and learning speed & .95; .08 or .25 & Chosen here within an existing framework~\citep{bgr}; no estimate exists & Both speeds reported; $\rho_b=.90$ and .99 checked; tested against surveys (Section~\ref{s:heldout})\\
+ & Loss weights and rate cap & 1, 1, .02; 3.13 & Standard weights~\citep{eolie}; the cap is the benchmark rule's rate volatility & Cap raised to 4.70 as a check\\
+$\lambda$, $\li$ & Understanding; belief in the rate path & 0 to 1 & Ranges motivated by the evidence in Table~\ref{c:evidence} & Whole grid computed; box edges moved\\
+$h$ & Chance per quarter the policy is abandoned & 0 to .2 & No measurement exists & Varied over its range\\
+$\rho$, $k_\pi$, $k_x$, $\delta$ & Smoothing, responses, share of tally kept & tuned & Chosen by the optimizer at each setting & Retuned for every setting and every draw\\\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+\paragraph{Two expectation channels} The forecasts in the model blend two ways of thinking. For inflation and output, $z\in\{\pi,x\}$,
+\begin{equation}
+\begin{split}
+\hat E_t z_{t+j}&=\lambda E_tz_{t+j}+(1-\lambda)\rho_b^j\omega^z_{t-1},\quad j\ge1,\\
+\omega^z_t&=\rho_b(1-g)\omega^z_{t-1}+\rho_b gz_t.
+\end{split}\label{c:belief}
+\end{equation}
+The first term is the forecast made with the actual model, $E_t$, which accounts for how everyone, including the extrapolators, behaves. I call it the model-consistent forecast. The second term is a rule of thumb. The state $\omega^z$ is a running average of recent experience. Each quarter it moves a fraction $g$ of the way toward the latest outcome, so $g=.08$ averages over roughly the last 12 quarters and $g=.25$ over the last 4. People using this rule of thumb expect the average to fade back to normal at rate $\rho_b=.95$ per quarter. In numbers, with $g=.08$ the update is $\omega_t=.874\,\omega_{t-1}+.076\,z_t$. A one-point surprise in inflation raises the running average by only .076 points, and that trace then fades by about an eighth each quarter. With $g=.25$ the update is $\omega_t=.7125\,\omega_{t-1}+.2375\,z_t$, so the same surprise moves beliefs three times as much and is forgotten faster. Fast learners chase recent data, which makes the economy harder to stabilize. The weight $\lambda$ on the model forecast is what I call \emph{understanding}.
+
+Forecasts of the interest rate itself get their own weight $\li$, \emph{belief in the rate path}:
+\[
+\hat E_t i_{t+j}=\li E_t i_{t+j}+(1-\li)\rho_b^j\omega^i_{t-1},\quad j\ge1,
+\]
+with $\omega^i$ updated as in equation~\eqref{c:belief}. The two weights are separate because they can come apart. A person can understand that make-up means higher inflation later and still forecast rates by extrapolating recent rates, for instance because they do not trust the path the bank announces. Today's rate is always observed exactly. At $(\lambda,\li)=(1,1)$ everyone forecasts with the true model, the standard full-information benchmark. A third parameter, $h$ below, captures doubt that the rule will last at all. Table~\ref{c:symbols} lists every symbol with its source.
+
+\paragraph{Two policy rules} The current rule and the fading rule are
+\begin{align}
+i_t^{C}&=\rho i_{t-1}+k_\pi\pi_t+k_xx_t,\\
+i_t^{F}&=\rho i_{t-1}+k_\pi m_t+k_xx_t,\label{c:memory}\\
+m_t&=\delta m_{t-1}+\pi_t,\quad 0\le\delta\le1.\nonumber
+\end{align}
+The \emph{current rule} $i^C$ sets today's rate from three inputs: last quarter's rate, weighted by the smoothing coefficient $\rho$; current inflation, weighted by $k_\pi$; and the output gap, weighted by $k_x$. The \emph{fading rule} $i^F$ replaces current inflation with a tally $m_t$. Each quarter the tally keeps a share $\delta$ of its old value and adds the latest inflation reading. With $\delta=0$ the tally is just current inflation, so the fading rule contains the current rule as a special case. With $\delta=1$ the tally never forgets and equals the cumulative gap between the price level and its target path, so the bank aims to bring prices back to that path. In between, old misses fade. The tally is a discounted running sum, not an average, and its effective length is about $1/(1-\delta)$ quarters, 10 for $\delta=.9$ and 100 for $\delta=.99$.
+
+Smoothing and the tally both remember, and how they combine sets the character of the rule. High $\rho$ with high $\delta$ moves the rate slowly and keeps it low for a long time after a shortfall. I call this the \emph{gradual path}. Low $\rho$ with high $\delta$ ties today's rate level directly to cumulative inflation misses. I call this the \emph{direct response}; economists know it as price-level targeting. The paper uses these two names throughout. The difference matters when people do not believe the announced rate path. I also evaluate the \emph{full-information design}, the fading rule tuned as if everyone understands and believes and then held fixed while actual beliefs vary. It shows what a bank gets if it designs policy as if everyone understood it.
+
+\paragraph{Tuning and scoring the rules} For every belief setting I search separately for the best coefficients of each rule. ``Best'' means the lowest loss
+\begin{equation}
+\begin{split}
+L&=\operatorname{Var}(\pi^{ann})+\operatorname{Var}(x)+.02\operatorname{Var}(i^{ann}),\\
+\operatorname{SD}(i^{ann})&\le3.132692,
+\end{split}\label{c:loss}
+\end{equation}
+where the superscript marks annualized percentage points. The constraint caps how much the policy rate may swing. Its value is the rate volatility of a standard benchmark rule~\citep{eolie} under full information, and it is the same for every comparison, so neither rule can win simply by moving rates more aggressively.
+
+Scoring one candidate rule takes three steps. First, solve the model. Because today depends on expected future values, the solution must satisfy conditions at both ends of time. The past is given, and the future must stay bounded. A generalized Schur decomposition~\citep{klein} finds whether exactly one bounded solution exists, a property economists call \emph{determinacy}; rules with none or many are discarded. A rule that reacts too weakly to inflation, for example, has many solutions, because a rise in expected inflation can then make itself come true. Second, the solution is a linear law of motion $s_{t+1}=Ts_t+B\epsilon_{t+1}$, where $s_t$ stacks all the economy's states, including the policy tally and the extrapolators' running averages. The long-run covariance of the states then solves the discrete Lyapunov equation $\Sigma=T\Sigma T'+BB'$, which gives the variances in the loss. Third, an optimizer searches over coefficients from many starting points. The fading rule's search always includes the best current rule, which is its $\delta=0$ case, so memory can never appear to hurt because of a failed search. I study short rules with three or four coefficients, rather than the fully optimal policy, because a rule like this is something a bank can state and the public can learn.
+
+The \emph{gain from memory} is $100(L_C-L_F)/L_C$, the percentage by which the fading rule lowers the loss; positive means memory helps. To give a sense of scale, under full information the current rule leaves inflation with a standard deviation of 2.23 percentage points and the output gap with 2.46 ($L=11.24$, of which the rate term contributes 0.20). The fading rule lowers these to 2.00 and 2.27 ($L=9.34$). At $(\lambda,\li)=(.2,.2)$ the two rules leave 2.50 and 3.86 ($L=21.38$) and 2.47 and 3.70 ($L=19.97$).
+
+\paragraph{Doubt} In the doubt experiment, the bank abandons the fading rule for good with probability $h$ each quarter and switches to the best current rule for the same beliefs. People know this, so their forecasts average over the futures in which the rule survives and the futures in which it has been dropped. An abandonment rate of $h$ means an expected lifetime of $1/h$ quarters; $h=.05$ is five years, and it leaves an 81\% chance that the policy is still in place a year from now. The coefficients are held fixed, so the experiment shows how doubt alone erodes the rule's advantage.
+
+\begin{table}[!tbp]\centering\footnotesize
+\caption{The evidence behind the belief scenarios.}\label{c:evidence}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.17\textwidth}>{\raggedright\arraybackslash}p{.62\textwidth}>{\raggedright\arraybackslash}p{.15\textwidth}@{}}\toprule
+Who & What was found & Suggests\\\midrule
+US households & About 10\% could name both the Fed's strategy and its 2\% target. Asked how rates would respond after low or high inflation, they answered with the wrong sign. News of make-up moved their expectations no more than news of ordinary inflation targeting~\citep{cgks}. & $\lambda$ near 0\\
+Households given rate guidance & Their new rate expectations put a weight of about .2 on the guidance and .8 on what they believed before~\citep{cggw}. & $\li$ about .2\\
+Firm executives & Between 19\% and 36\% place the Fed's target between 1.5\% and 2.5\%; 20--55\% say they do not know~\citep{ccg}. & Close to households\\
+Laboratory subjects & Fewer than 5\% forecast as the model does under any policy regime~\citep{kpy}. Shown the model-consistent rate path, they forecast no differently than with no communication~\citep{mp}. & $\lambda$ 0--.2, $\li$ 0--.15\\
+Households told how average-inflation targeting works & Expectations move in the right direction by a small fraction of the model-consistent amount~\citep{hmps}. & $\lambda$ above 0, well below 1\\
+Laboratory subjects shown projections of outcomes & They use the projections in 25--45\% of their forecasts~\citep{mp}. & $\lambda$ .3--.6\\
+Professional forecasters and markets & Market participants' expected inflation at the first rate rise went from 2.0\% to 2.3\% across the 2020 announcement~\citep{nyfed}. Forecasters' disagreement about future rates collapsed after the dated guidance of August 2011~\citep{agmm}. & Both close to 1\\\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+\paragraph{The interest-rate floor} In a deep recession the rule may call for a negative rate, which the bank cannot set. The rate actually set is
+\begin{equation}
+i_t=\max\bigl(-\bar\imath,\, i_t^*\bigr),\qquad \bar\imath=-\ln\beta,\label{c:floor_eq}
+\end{equation}
+where $i_t^*$ is the rule's desired rate and $\bar\imath$ is the normal nominal rate, about 0.98\% per quarter, which is the 3.9\% a year of Section~2. Like the other equations, this one is per quarter and in deviations from normal, so a nominal rate of zero is $i_t=-\bar\imath$, or $-3.9$ in the annual units in which results are reported. What the smoothing term remembers then matters. If it carries forward the rate actually set, any cuts the rule wanted but could not make are forgotten. If it carries forward the desired, negative \emph{shadow rate}, the missed cuts are stored and delivered later as extra quarters at zero. Suppose the rule wants a nominal rate of $-2$\% for a year. The bank sets zero. When the economy recovers and the rule starts to raise its desired rate, a rule that forgot the missed cuts lifts the actual rate off zero at once. A rule that remembered them must first work the shadow rate back up from a nominal $-2$\%, so the actual rate stays at zero for longer. People who expect this spend more during the recession itself. Each recession experiment lowers the natural rate by 1 to 8 percentage points at once and lets it recover at .95 per quarter; the episode loss adds up the same squared deviations over 80 quarters. With a floor, the solver must also find which quarters are stuck at zero. An iterative solver guesses those quarters. An exact mixed-integer search~\citep{holden} then treats each of 120 quarters as a yes-or-no choice, at the floor or not, and covers every combination, so it checks the guess and can prove that no consistent path exists. Where forgetting missed cuts allows more than one path, I use the one with fewer quarters at the floor.
+
+\section{When inflation memory improves stabilization}
+\textbf{Main result.} Adding a tally of past inflation misses to the best current rule lowers the loss by \textbf{16.9\%} when everyone understands and believes the policy. Across 300 draws of the structural parameters the median gain is 16.4\%, with a 5--95\% range of 8.4--20.7\%. So the direction of the result survives structural uncertainty, but its size depends far more on how people form expectations: across the belief map it runs from zero to 37\%. Table~\ref{c:unc} gives the professional-like and household-like cases.
+
+\paragraph{The plan from here} After the uncertainty analysis, five experiments each change one thing: understanding and belief (Section~\ref{s:und}), paths between belief settings (\ref{s:paths}), doubt that the policy will last (\ref{s:doubt}), the interest-rate floor (\ref{s:floor}) and how long memory lasts (\ref{s:duration}). In each, both rules face the same shocks and the same cap on rate swings. Sections~\ref{s:und} and~\ref{s:paths} carry the central finding, that beliefs decide both how much memory is worth and which form of it works. Sections~\ref{s:doubt} and~\ref{s:floor} test whether that finding survives doubt and the rate floor, and Section~\ref{s:duration} sets up the second half of the paper.
+
+\paragraph{What is estimated, what is declared and what is varied} Table~\ref{c:symbols} lists every parameter with the uncertainty its source reports. The calibration~\citep{eolie} reports point values only, so there are no published intervals to carry over. I handle this in three ways. The shock sizes can be estimated, and are. For the other structural parameters I declare ranges and say so. And the belief parameters, which are what the paper is about, are varied over their whole range. At each setting I \emph{retune} both rules, meaning that I optimize their coefficients again for that setting, so each rule is always compared at its best.
+
+\paragraph{Where the belief scenarios come from} To make the map of beliefs readable, I mark three regions on it. Each is motivated by survey and laboratory evidence, summarized in Table~\ref{c:evidence}. The boxes are drawn wide, and the conclusions are checked against moving their edges. The household box has $\lambda$ and $\li$ between 0 and .3. The professional box runs from .8 to 1. A third, ``told directly'' box has $\lambda$ from .3 to .6 and $\li$ low, for people who have just had the policy explained to them. I retune both rules at every point of a grid with spacing .1 and summarize each box by the median gain across its points.
+
+\paragraph{Uncertainty from the structural parameters} The three shock sizes are estimated by maximum likelihood on inflation and interest-rate data for 1984--2007, holding the rest of the economy fixed. They come out smaller than the published values, at .88, .63 and .76 of them for productivity, spending and markups. The 95\% ranges are profile-likelihood intervals. One shock size is moved away from its estimate, the other two are re-estimated, and the range ends where the fit has worsened by the standard cutoff of 1.92 log-likelihood points. They are .55--.75 for spending and .66--.88 for markups. Productivity is only loosely pinned down, with an upper end of 1.69 and no lower end, because removing productivity shocks altogether worsens the fit by less than the cutoff. For price stickiness, utility curvature and the shock persistences, which the source calibrates, I use the declared ranges in Table~\ref{c:symbols}. I then draw 300 sets of shock sizes from a normal approximation to the estimate, in logs, with the spread given by the curvature of the likelihood at its peak. A further 300 sets also draw each calibrated parameter uniformly from its declared range. Both rules are retuned for every draw, and the ranges reported are the 5th and 95th percentiles of the resulting gains. In each draw the rate cap is the benchmark rule's rate volatility in that economy, so rescaling all shocks together changes nothing.
+
+\begin{table}[!htbp]\centering\footnotesize\setlength{\tabcolsep}{3.5pt}
+\caption{Gain from memory (\%) under structural uncertainty: median and 5--95\% range over 300 draws. At $(.2,.2)$ the last column uses the 170 draws in which some rule meets the rate cap.}\label{c:unc}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lccc@{}}\toprule
+$(\lambda,\li)$ & Published & Shock sizes & All parameters\\\midrule
+$(1,1)$ & 16.9 & 18.7 [16.7, 21.6] & 16.4 [8.4, 20.7]\\
+$(.9,.9)$ & 9.7 & 10.8 [9.7, 12.3] & 10.2 [5.2, 12.1]\\
+$(.2,.2)$ & 6.6 & 9.9 [3.0, 40.3] & 8.1 [2.4, 34.7]\\\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+Table~\ref{c:unc} gives the result. With the estimated shock sizes the full-information gain is somewhat larger than with the published ones, 18.7\% against 16.9\%. Adding the declared ranges widens the interval to 8.4--20.7\%. Three things hold in every one of the 600 draws. Memory never raises the loss, the gain is larger at full information than at professional-like beliefs, and the best tally at full information stays long. The gain at full information exceeds 10\% in every shock-size draw and in 91\% of the all-parameter draws. The household setting is another matter. Its gain ranges from 2\% to 35\%, and in 130 of 300 draws no rule can meet the rate cap there at all. What the paper can say about households is the direction of the effect and the form of the rule, not the size of the gain.
+
+\paragraph{Numerical error in the deterministic results} The doubt, floor and duration experiments (Sections~\ref{s:doubt}--\ref{s:duration}) are deterministic once the parameters are fixed, so the error left in them is numerical. The abandonment thresholds in Table~\ref{c:doubt} are roots found by Brent's method to within $10^{-6}$ per quarter, far finer than the three decimals reported, and the duration crossing at .619 is found the same way to within about $10^{-12}$. The recession paths behind Table~\ref{c:floortab} and Figure~\ref{c:floor} satisfy every model equation to within $2.7\times10^{-14}$, and doubling the horizon in a test case leaves the first 80 quarters unchanged (Section~5). How these results move with beliefs is reported alongside each one, for example the crossing moving to .685 and .738 at $(.8,.8)$.
+
+\paragraph{The headline and the belief scenarios} Under full information the best current rule has loss 11.2355 and the best fading rule 9.3406, a 16.9\% reduction. Both choose $\rho=1$, which does not mean the rate never moves. Each quarter's rate starts from all of last quarter's rate and then adds the response to inflation and output, so the rule sets the change in the rate rather than its level. The gain therefore comes from the tally on top of a rule that already remembers through its past rates. With slow learning, the median gain is 4.3\% in the household box and 9.7\% in the professional box. Narrowing, widening and shifting the boxes moves the household median within 3.1--5.3\% and the professional median within 6.4--12.9\%, so the ordering does not depend on where exactly the boxes are drawn.
+
+\paragraph{What the two rules do after a shock} Before the maps and medians, it helps to watch one shock play out. Figure~\ref{c:irffig} follows a typical rise in firms' markups, one standard deviation, which pushes inflation up by one to two points, under both rules and at three belief settings. A fall in markups gives the mirror image.
+
+Start with the left column, where everyone understands and believes the policy (Table~\ref{c:irf} gives its numbers). Under the current rule the bank raises its rate by almost a point and holds it up for a year. Inflation is back on target after about four quarters, at the cost of output running about three-quarters of a point below capacity. Under the fading rule the bank hardly moves the rate at all. Yet inflation is lower from the very first quarter, 1.65 against 1.83, and the initial fall in output is a third smaller. The reason is the tally. It now holds the inflation overshoot, and people expect the bank to work it back down, which means inflation below target for a while. The figure shows this make-up directly, with inflation at $-.27$ after a year and still below target after three. Firms setting prices today build that expected future into their prices, so the promise does most of the work that the rate does under the current rule.
+
+The middle column is the case where people understand the policy but forecast rates from experience. The best fading rule here is the direct response, with no smoothing and a tally that never fades. The bank moves the rate by about a quarter of a point, against a full point under the current rule, and inflation again starts lower and is made up afterwards, at $-.30$ after a year. People are not following the rate path, so the path is not what moves them. What moves them is the expectation that the bank will bring the price level back, which firms build into prices today.
+
+The right column repeats the shock when people mostly extrapolate from experience. The two rules now look almost the same. Inflation comes down slowly under both, still .4 above target after a year, and there is no make-up for people to anticipate, because they do not put enough weight on the rule to expect one. This figure is the paper's argument in miniature. Memory works through what people expect, and it works only as far as they expect it.
+
+\begin{table}[!htbp]\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\caption{The first column of Figure~\ref{c:irffig} in numbers: responses to the markup shock when everyone understands and believes the policy. Inflation and the policy rate are in annualized percentage points and the output gap in percent, as deviations from normal.}\label{c:irf}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lrrrrrrr@{}}\toprule
+Quarters after shock & 0 & 1 & 2 & 4 & 8 & 12 & 20\\\midrule
+Inflation, current & 1.83 & .93 & .44 & .05 & $-.03$ & $-.01$ & .00\\
+Inflation, fading & 1.65 & .67 & .13 & $-.27$ & $-.22$ & $-.09$ & $-.01$\\
+Output gap, current & $-.73$ & $-.77$ & $-.68$ & $-.43$ & $-.12$ & $-.03$ & .00\\
+Output gap, fading & $-.48$ & $-.60$ & $-.62$ & $-.52$ & $-.25$ & $-.09$ & $-.01$\\
+Policy rate, current & .73 & .94 & .90 & .61 & .18 & .04 & .00\\
+Policy rate, fading & $-.01$ & .02 & .06 & .12 & .11 & .06 & .01\\
+\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=\textwidth]{impulse_responses.png}
+\caption{The same markup shock under the best current rule and the best fading rule, at three belief settings (slow learning). When people understand and believe the policy (left), the fading rule barely moves the rate, yet inflation starts lower and is later made up. When people mostly extrapolate (right), the two rules give almost the same outcome.}\label{c:irffig}
+\end{figure}
+\subsection{Understanding changes both the gain and the controller}\label{s:und}
+\textbf{The less people understand the policy, the less memory is worth and the shorter it should be.} Memory works through the expected future response, so its value depends on how much weight forecasts put on that response. The less weight people put on the model's forecast of future make-up, the less a promise of make-up stabilizes the economy today, so the bank should promise less of it. Table~\ref{c:lambda} shows this with belief in the rate path held at its maximum. At full understanding the best tally is extremely long, with $\delta=.99$, an effective length of about 100 quarters, close to never forgetting. When everyone anticipates the make-up, a long memory is nearly free to use, because the promise itself steadies inflation and the bank seldom has to deliver much of it. As understanding falls, the gain and the best memory length shrink together, and with no understanding memory adds nothing.
+
+\begin{table}[!htbp]\centering\small\setlength{\tabcolsep}{3.2pt}
+\caption{Gain from memory as understanding falls, with full belief in the rate path ($\li=1$) and slow learning. Both rules are retuned at each value. At $\lambda=0$ the decay barely affects the loss and is not shown.}\label{c:lambda}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{lcccccccc}\toprule
+$\lambda$ & 1 & .9 & .8 & .7 & .6 & .5 & .25 & 0\\\midrule
+Gain (\%) & 16.9 & 11.7 & 7.1 & 3.8 & 1.7 & 0.7 & 0.1 & 0.0\\
+Best decay $\delta$ & .99 & .93 & .86 & .77 & .67 & .56 & .37 & --\\\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+Retuning matters. A bank that keeps the full-information design while understanding falls does worse than the current rule once $\lambda$ is below about .75, and it breaks the volatility cap. A fixed averaging window, the more familiar way of writing average-inflation targeting, behaves the same way. Its best length shortens from 13 quarters at full understanding, where it gains 13.8\%, to 4 quarters at $\lambda=.6$.
+
+\paragraph{Reading the full map} \textbf{Memory pays in two separate regions of the map, and it works differently in each.} Figure~\ref{c:surface} repeats the exercise above for every combination of understanding (rows) and belief in the rate path (columns). Each cell is one setting, both rules are retuned there, and the colour shows the gain from memory.
+
+In the top right, where people understand the policy and believe its path, the best fading rule keeps full smoothing and a very long tally. This is the gradual path, and it works because people anticipate it and believe it. On the left, where belief in the path is weak but understanding is not, the best fading rule drops smoothing and ties the rate directly to cumulative inflation misses: the direct response ($\rho\le.3$, with $\delta$ between .95 and 1). To see why, recall what weak belief in the path means. These people forecast rates by extrapolating recent rates, so a promised gradual path does not move their expectations. But they still understand what the rule implies for inflation, and a direct response works through that channel. At full understanding and slow learning it gains 6.6--12.3\% when belief in the path is .2 or lower, and the largest gains on the whole map, up to 37\%, are in this left-hand region.
+
+Between the two regions, memory adds almost nothing, at most 0.65\% with $\li$ from .5 to .8 and $\lambda$ at most .6. There the path is believed enough that the current rule's own smoothing already does much of what the gradual path would, but understanding is too low for an extra make-up promise to add anything.
+
+\paragraph{When the bank does not know its audience} \textbf{Memory makes policy depend more on knowing who is listening.} The map assumes the bank knows the beliefs it faces. Suppose instead it must pick one rule for a range of possible beliefs ($\lambda$ and $\li$ each .6, .8 or 1, with both learning speeds). The best such rule gains only about 0.9\% from memory. Measured against the rule tuned for each actual setting, the single fading rule's loss is 31.1\% higher on average and the single current rule's 24.0\% higher. This is why the second half of the report asks what an announcement actually tells its audience.
+
+\paragraph{Robustness} Across every variation of the boxes, learning speed, belief persistence ($\rho_b=.90$ and .99) and the cap, three features hold. Memory's value rises with understanding, belief in the rate path decides which form of memory works, and a middle region gains almost nothing. So the first answer is conditional. Memory helps, but which form helps depends on what people believe, and the next section asks what happens as those beliefs improve.
+
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=\textwidth]{e6_belief_surface.png}
+\caption{\textbf{Memory helps in two separate belief regions, through two different rules.} Each cell is one combination of understanding $\lambda$ (rows) and belief in the rate path $\li$ (columns); colour is the percentage reduction in loss from adding memory, after both rules are reoptimized there under the same rate-volatility cap. The gradual path wins at top right, the direct response on the left, and the middle gains almost nothing. Hatched cells have no feasible pair under the cap. Boxes mark the household (H), told-directly (T) and professional (P) scenarios. Labels on the left panel mark the three mechanisms described in Section~\ref{s:und}.}\label{c:surface}
+\end{figure}
+\subsection{Better-informed people can make additional memory unnecessary}\label{s:paths}
+\textbf{How well the economy is stabilized and how much memory adds are different outcomes: better expectations can improve the first while shrinking the second.} The reason is that belief in the rate path makes the current rule work better. Once people believe the path, the current rule's smoothing already gives them a slow, predictable rate path to plan around, and there is nothing left for the tally to add.
+
+Figure~\ref{c:paths} starts from household-like beliefs, $(\lambda,\li)=(.2,.2)$, and tries three interventions: teaching the policy (understanding rises), establishing belief in the rate path (belief rises), and doing both. Its top row is the gain from memory and its bottom row the losses themselves, and the two rows can move in opposite directions. Establishing belief raises $\li$ from .2 to .8 while understanding stays at .2. The loss more than halves under both rules, from 21.38 to 9.59 for the current rule, while memory's gain falls from 6.56\% to zero.
+
+The other two interventions complete the picture. Teaching the policy alone first makes stabilization worse. The current rule's loss climbs from 21.38 to 25.69 at $\lambda=.4$ before falling to 17.03 at full understanding.
+
+Why would a better understanding of the economy make outcomes worse? The spending equation~\eqref{c:is} gives the reason. What matters for spending is the real rate people expect, their forecast of rates minus their forecast of inflation. The inflation forecast follows the model with weight $\lambda$, and the rate forecast follows the bank's rule with weight $\li$. When a shock raises inflation, people with more understanding raise their inflation forecast at once. The bank's planned rate increases would offset that, but people who discount the rate path count them only in part. The real rate they expect therefore falls, spending rises, and inflation rises further. Understanding without belief in the path lets expected inflation run ahead of expected policy. The model confirms it. Holding the rule tuned for $(.2,.2)$ fixed and raising understanding to .4 lifts inflation's standard deviation from 2.50 to 3.00 and pushes rate swings past the cap, from 3.13 to 3.57. At .6 and above that rule no longer gives a unique solution, the sign that expectations can feed on themselves. To stay within the cap and keep a unique solution, the retuned rule has to respond far less to inflation, its coefficient falling from .34 to .16, and that leaves inflation and output freer to move. The loss falls again at high understanding because forecasts made with the model also see that inflation will be brought back. People who understand the consequences of policy but discount its rate path are where the direct response earns its keep. Along this path its gain peaks at 14.7\% when understanding is .5. Doing both halves the losses, and memory's gain disappears in the middle of the path before returning, at 4.1\% when both are .8, 9.7\% at .9 and 16.9\% at full information.
+
+Taken together, the three interventions show what each kind of communication would buy. Convincing people of the rate path lowers the loss the most, from 21.38 to 7.41 at full belief, and makes memory unnecessary. Teaching people what the policy implies without convincing them of the path leaves the loss high and makes memory valuable. Doing both recovers the full-information result only at the very top. So explaining a policy better does not automatically make a make-up promise worth more. Belief in the rate path substitutes for memory, while understanding without that belief raises its value.
+
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=\textwidth]{communication_paths.png}
+\caption{\textbf{Better expectations can make memory redundant.} Three interventions from household-like beliefs $(.2,.2)$: teaching the policy (left, $\lambda$ rises), establishing belief in the rate path (middle, $\li$ rises) and doing both (right). Both rules are reoptimized at every step. Top: gain from memory. Bottom: absolute losses. In the middle panel the loss more than halves while memory's gain falls to zero, because the current rule catches up.}\label{c:paths}
+\end{figure}
+\subsection{Credibility determines how much future control is usable}\label{s:doubt}
+\textbf{Memory needs people to expect the policy to last, and to last far longer when the rate path is not believed.} Understanding and belief in the path are not the only requirements. People must also expect the policy to last. In the doubt experiment the fading rule's coefficients are fixed and the abandonment rate $h$ rises until the rule's advantage over the current rule disappears.
+
+Under full information that happens at $h=.133$ per quarter, an expected lifetime of about 7.5 quarters. Lower understanding barely moves this threshold; it is .106 at $(\lambda,\li)=(.6,1)$. Lower belief in the path moves it a great deal, to \textbf{.052} at $(1,.6)$, an expected lifetime of about 19 quarters. A policy expected to last five years, $h=.05$, sits right at that threshold. Table~\ref{c:doubt} lists the thresholds, with the expected lifetime each implies and the chance that the policy is still in place after one year. At full information the policy keeps its advantage even if people give it barely better than even odds of lasting the year. When belief in the path is .6, they must be 81\% sure. The two weaknesses compound because they act on the same channel. Doubt shrinks the future in which the promised support from low rates arrives, and weak belief in the path shrinks the weight people put on that future in the first place. A make-up promise is therefore only as usable as its expected lifetime, a third thing communication has to establish alongside understanding and belief.
+
+\begin{table}[!htbp]\centering\footnotesize
+\caption{How much doubt memory can withstand. The threshold is the abandonment rate at which the fading rule's advantage over the current rule disappears. Lifetimes are computed from unrounded thresholds.}\label{c:doubt}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lccc@{}}\toprule
+$(\lambda,\li)$ & Threshold $h$ & Expected lifetime & Still in place\\
+ & (per quarter) & (quarters) & after a year\\\midrule
+$(1,1)$ & .133 & 7.5 & 57\%\\
+$(.8,1)$ & .130 & 7.7 & 57\%\\
+$(.6,1)$ & .106 & 9.4 & 64\%\\
+$(.8,.8)$ & .075 & 13.3 & 73\%\\
+$(1,.6)$ & .052 & 19.4 & 81\%\\\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+\subsection{The rate floor makes future promises more important}\label{s:floor}
+\textbf{When rates are stuck at zero, belief in the future path matters far more than in normal times.} At the floor the bank cannot cut today, so policy works only through what people expect it to do later. Small recessions never get there. The rate first hits zero when the natural rate falls by 2--3 points under household-like beliefs, by 5 points at $(.8,.8)$ and by 6 at $(1,1)$. In an 8-point fall with full understanding, the current rule's episode loss rises from 55 when the path is fully believed to 894 when belief is .2, a sixteenfold increase. Over the same range the normal-times loss rises by only about half. Table~\ref{c:floortab} shows the steps in between, together with how deep the slump gets. With the path fully believed, output bottoms out 3.9\% below capacity. With belief at .2 it falls 14.3\% below.
+
+\begin{table}[!htbp]\centering\footnotesize
+\caption{An 8-point fall in the natural rate at the floor, with full understanding, the current rule and missed cuts remembered. $\dagger$~The output gap moves by more than 10 points, so by the flag of Section~2 these columns show amplification, not predicted size.}\label{c:floortab}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lccccc@{}}\toprule
+Belief in the rate path $\li$ & 1 & .8 & .6 & .4$^\dagger$ & .2$^\dagger$\\\midrule
+Episode loss & 55 & 139 & 294 & 539 & 894\\
+Deepest output gap (\%) & $-3.9$ & $-6.0$ & $-8.6$ & $-11.4$ & $-14.3$\\\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+Remembering missed cuts matters even more than the form of memory. With full belief in the path, carrying the shadow rate forward keeps every episode loss between 46 and 103 at all levels of understanding, while forgetting missed cuts produces losses in the thousands once belief in the path is incomplete. The intuition is the same as for the tally. Stored cuts become a promise of low rates later, and that promise supports spending now. With missed cuts remembered and the path fully believed, the fading rule's advantage over the current rule at the floor follows understanding just as it does in normal times. It falls from 16.7\% at $\lambda=1$ to 3.6\% at .6. Doubt compounds here too. In the same 8-point fall, raising $h$ from 0 to .2 multiplies the fading rule's expected loss by 5.1 when the path is fully believed and by 13.1 when belief is .8.
+
+Figure~\ref{c:floor} shows the two rules separating as recessions deepen. Losses are on a logarithmic scale, with solid lines for the fading rule, dashed lines for the current rule and a cross wherever the exact search proves that no consistent path exists. The lines for household-like beliefs sit more than ten times higher than those for professional beliefs and stop at 4 points; the household crosses begin at 5. At professional beliefs the fading rule wins in every case with a consistent path, by a median 16.7\% with missed cuts remembered (by coincidence the same figure as the 8-point advantage above) and 65\% with them forgotten. At household-like beliefs, $(.2,.2)$, weak expectations amplify every shock. The mechanism is a spiral. A recession lowers inflation, people who extrapolate come to expect lower inflation still, and lower expected inflation raises the real interest rate just when the bank cannot cut. Higher real rates deepen the recession, which lowers inflation again. The fading rule still helps there, by 9.5--57\% in falls of up to 4 points. In the deepest household recessions (6 and 8 points), the exact search proves that no consistent path exists in 38 of 60 current-rule cases and 38 of 64 fading-rule cases. A case here is one belief setting in the household box, one recession depth, one learning speed and one treatment of missed cuts.
+
+Taken together, Sections~\ref{s:doubt} and~\ref{s:floor} show that the situations in which memory is most wanted, doubted commitments and deep recessions, are the ones in which it leans hardest on what people believe.
+
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=.88\textwidth]{e7_depth_sweep.png}
+\caption{\textbf{At the rate floor, beliefs matter more than the rule.} Recession losses under household-like beliefs sit more than ten times above professional-like ones at every depth they reach, and at professional-like beliefs the fading rule wins in every case with a consistent path. The curves show recession performance as the fall in the natural rate deepens, with missed cuts remembered, and compare separately tuned current and fading rules at four belief settings. Episode loss sums squared deviations over 80 quarters; crosses flag absent consistent paths. Small shocks need not reach the rate floor.}\label{c:floor}
+\end{figure}
+\subsection{A missing duration can reverse the policy ranking}\label{s:duration}
+\textbf{One number that announcements rarely state, how long memory lasts, decides whether the fading rule beats the current rule.} Every result so far assumes people know the rule, including that number. To measure what is at stake, take the full-information fading rule, fix its other coefficients, vary only the decay $\delta$, and solve the economy again each time. At $\delta=.5$ the loss is \textbf{12.00}, worse than the current rule's 11.24. At $\delta=.8$ it is \textbf{10.04}, and at $\delta=.990974$ it is \textbf{9.34}, all within the rate cap. The crossing is at $\delta=.619$, and it moves to .685 with slow learning and .738 with fast learning at $(.8,.8)$. A promise to ``take past inflation into account'' therefore describes rules that beat the current rule and rules that lose to it. The other coefficients stay fixed, as for a public told the rule but not its duration.
+
+A short calculation shows why the duration is so consequential. Suppose the tally holds a value $m_0$ today and, to isolate its effect, all later inflation and output gaps are zero. The tally then decays as $\delta^j$, each quarter's rate passes it on through smoothing $\rho$, and people discount the future at $\beta$. The total discounted push of today's tally on all future rates is $k_\pi m_0K$, where
+\begin{equation}
+K(\rho,\delta)=\sum_{t=1}^{\infty}\beta^t\sum_{j=1}^{t}\rho^{t-j}\delta^j
+=\frac{\beta\delta}{(1-\beta\rho)(1-\beta\delta)}.\label{c:exposure}
+\end{equation}
+As $\delta$ approaches 1 the factor $1/(1-\beta\delta)$ grows large, and smoothing multiplies it through $1/(1-\beta\rho)$. Through the spending equation~\eqref{c:is}, a change in $K$ changes spending today by $-k_\pi m_0\Delta K/a$. In numbers, with no smoothing $K$ is about 1 when $\delta=.5$, about 8 when $\delta=.9$ and about 50 when $\delta=.99$. Smoothing of $\rho=.8$ multiplies each of these by 4.8, and full smoothing by about 100. So the same tally, with the same coefficient, can have a small or a very large effect on spending depending on a duration the announcement may never state. Figure~\ref{c:interpretation} shows both halves of the argument. Its lower-left panel plots the loss as $\delta$ varies, with a horizontal line at the current rule's loss; the curve crosses that line at .619. Its lower-right panel plots the exposure $K$, cut off after 20 quarters, for three levels of smoothing, and shows how steeply it rises as $\delta$ approaches 1.
+
+This is the result that sends the paper to the announcements themselves. The problem is not only whether people understand or believe a make-up promise. They must first know which promise is being made. If one unstated number can reverse the ranking, what matters next is whether real announcements state it (Section~\ref{s:announce} onward).
+
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=\textwidth]{communication_interpretation.png}
+\caption{\textbf{How long memory lasts can decide whether it helps, and announcements often leave it out.} Known-answer interpretation, unresolved information, and the economic duration mechanism. Complete numerical rules are decoded correctly, while an omitted duration leaves the answer open. Bottom: the equilibrium loss as duration varies, and the rate exposure of inherited memory.}\label{c:interpretation}
+\end{figure}
+\section{Numerical verification}
+The code solves the model it claims to solve. That matters here because every gain in Section~4 is a difference between two optimized losses, so a solver or optimizer error would look like a result. Four kinds of check establish it. First, the model must reduce to known cases. With $\lambda=\li=1$ it reproduces the full-information solution to within $1.5\times10^{-15}$. Second, a separate implementation reproduces a published table of rule comparisons~\citep[Table D1]{bgr} from its printed equations, to within 0.1 percentage points. Third, the implemented equations are checked against the originals at arbitrary states: the infinite-horizon spending identity, the pricing equation and the learning updates. Floor paths are checked against the original equations and against the independent mixed-integer search. The recession paths satisfy every model equation to within $2.7\times10^{-14}$, and doubling the horizon in a test case leaves the first 80 quarters unchanged. Fourth, every saved result is reproducible. A release audit re-solves all 403 saved policies on both belief grids, and the reconstructed losses and standard deviations match to within $2.1\times10^{-12}$. The 274-test suite covers these checks and the arithmetic of the interpretation tasks. Everything runs from one command, \texttt{uv run -{}-locked python scripts/reproduce\_final.py}, in a locked software environment. It runs the tests, re-solves the saved policies, replays the cached language-model outputs without calling any model, and regenerates the figures. The same command runs automatically on every change to the repository, so a change that broke a result would be caught before it was merged.
+
+The file \path{docs/communication/FINAL_EVIDENCE_MAP.md} maps every number in this report to the result file that holds it.
+
+One check caught a real error, and it shows why the others matter. In the first full map, the fading rule came out worse than the current rule in eight cells. That cannot be right, because the fading rule contains the current rule as its $\delta=0$ case and so can always do at least as well. The optimizer had stopped at local optima. Starting every fading search from the best current rule fixed it, and a separate sweep over fixed values of $\delta$ confirmed the new optima. The responses in Figure~\ref{c:irffig} give a further check of the same kind. Summing their squares over the three shocks and all quarters reproduces the stored volatilities exactly.
+
+\section{Forecasts, expectations and policy communication}
+Validation asks one thing of each half of the paper. For the first half, does the model economy behave like the real one on data it never saw (Section~\ref{s:heldout})? For the second, can a reader recover from an announcement the rule that the first half assumed was known, in controlled messages (Section~\ref{s:announce}) and in the Fed's own words (Section~\ref{s:fed} onward)? The held-out and text tests are each scored against a baseline that needs no model.
+
+\subsection{Does the economy track data it was not fitted to?}\label{s:heldout}
+On 2008--2026 data it was never fitted to, the model economy forecasts inflation better than a no-model baseline at both horizons. This matters because the rules in Section~4 are compared inside that economy. The test uses nothing from the period it is scored on. The shock sizes are estimated on 1984--2007 data and then frozen. From 2008 on, at every quarter the state of the economy is inferred from the previous 80 quarters, and the full-information model with its benchmark rule forecasts inflation and the interest rate one and four quarters ahead. Two baselines use no model at all. Persistence predicts that the latest value continues, and the mean predicts the 1984--2007 average. All three are scored on the same quarters by root-mean-square error (Table~\ref{c:heldout}). The table's intervals come from a block bootstrap. It resamples the forecast errors 2,000 times in runs of four consecutive quarters, so that errors in neighbouring quarters stay together.
+
+\begin{table}[!htbp]\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\caption{Forecast errors for 2008--2026 (root-mean-square error, annualized percentage points), with parameters fixed on 1984--2007 data. The last column is the model's mean squared error minus persistence's, with a 95\% block-bootstrap interval; negative means the model is better.}\label{c:heldout}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lccccc@{}}\toprule
+ & $n$ & Model & Persist. & Mean & Model $-$ persistence\\\midrule
+\input{forecast_rows}
+\end{tabular}\end{adjustbox}
+\end{table}
+
+The model forecasts inflation better than persistence at both horizons, with intervals that exclude zero, and about as well as the mean. It forecasts the interest rate far better than the mean but worse than persistence a year ahead. Those misses come from 2008--15 and 2020--21, when the model kept expecting rates to rise from zero sooner than they did. So the economy's inflation dynamics hold up on data the model never saw, and its account of interest rates in long low-rate periods does not. That weakness is the one Section~\ref{s:floor} studies on purpose: at the floor, what people expect about future rates is what matters.
+
+\paragraph{The rule-of-thumb forecaster against surveys} What this paper adds to the economy is the rule-of-thumb forecaster of equation~\eqref{c:belief}, so it gets its own test. I compare its forecast of inflation over the next year, with the paper's parameters and no fitting, with what people report: the median household in the University of Michigan survey, and the median of the Survey of Professional Forecasters. Means are frozen on 1984--2007 and the scoring runs from 2008 to 2026. The baselines are again free of any model. One says expectations never move, the other that they equal the latest year of inflation (Table~\ref{c:survey}).
+
+\begin{table}[!htbp]\centering\footnotesize\setlength{\tabcolsep}{3.5pt}
+\caption{How well each predictor matches reported one-year inflation expectations, 2008--2026 (root-mean-square error in percentage points, 75 quarters).}\label{c:survey}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lcccc@{}}\toprule
+ & Never & Latest & \multicolumn{2}{c}{Rule of thumb}\\
+Survey & move & inflation & $g=.08$ & $g=.25$\\\midrule
+\input{survey_rows}
+\end{tabular}\end{adjustbox}
+\end{table}
+
+The slow rule of thumb matches both surveys better than either baseline, and better than the fast one, which supports slow learning as the main case.
+
+\subsection{Can the announcement identify the policy action?}\label{s:announce}
+A promise to compensate for past misses leaves a practical question open. Does a shortfall from two years ago still count? In Section~\ref{s:duration}, the policy ranking changes at $\delta=.619$ when the other coefficients stay fixed. A reader who cannot recover $\delta$ may therefore face two rules consistent with the announcement and with opposite implications for stabilization. I use language models to extract policy terms and compare their answers with exact arithmetic. The arithmetic distinguishes a reading error from a question the text itself leaves open.
+
+\paragraph{A task with known answers} I write announcements for fictional central banks that follow the same rule family as Section~3, with tally $m=\delta M+\pi$ and rate $i=\rho r+k_\pi m+k_xx$, where $M$ and $r$ are last quarter's tally and rate. For each announcement, the reader faces twelve pairs of economic situations, A and B, and must say whether the bank's rate is higher in A, higher in B, equal, or impossible to determine from what the bank said. Because the rules are known exactly, exact arithmetic supplies every correct answer. When the duration is left out, the arithmetic checks every admissible $\delta$ between 0 and 1, and the answer is ``undetermined'' whenever different values give different rankings. Four coefficient settings were used to develop the task and four different ones to confirm the results, so that nothing reported here was tuned on the settings it is reported for.
+
+Here is one announcement as the readers saw it, in the plain-English version. ``Take 0.5 times the previous memory and add the current inflation gap. This is the new memory. The rate equals 0.5 times the previous rate, plus 0.4 times the new memory, plus 0.2 times the current output gap.'' The version with the duration withheld changes one sentence. ``Take an unspecified fraction between 0 and 1 of the previous memory and add the current inflation gap\ldots\ The fraction is fixed across states but is not disclosed.'' Everything else about the bank is the same, and the reader is told that the fraction exists and lies between 0 and 1. Each of the twelve comparisons then gives two situations as four numbers each, the previous rate, the inflation gap, the output gap and the previous memory. In one of them, situation A has previous memory 4 and an inflation gap of $-1$, and situation B has zeros throughout. With the full rule the new memory in A is $.5\times4-1=1$, the rate is $.4\times1=.4$, and A has the higher rate. With the fraction withheld the new memory is $4\delta-1$, which is positive only if $\delta$ exceeds .25, so the correct answer is that the announcement does not say.
+
+\begin{table}[!tbp]\centering\footnotesize
+\caption{How the Fed's guidance changed, in its own words. Each row is the first statement to use that wording.}\label{c:fedwords}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{.62\textwidth}l@{}}\toprule
+Statement & Wording & Type of guidance\\\midrule
+August 2003 & ``policy accommodation can be maintained for a considerable period'' & Duration, undated\\
+March 2009 & ``exceptionally low levels of the federal funds rate for an extended period'' & Duration, undated\\
+August 2011 & ``exceptionally low levels for the federal funds rate at least through mid-2013'' & Calendar date\\
+December 2012 & ``at least as long as the unemployment rate remains above 6-1/2 percent, inflation between one and two years ahead is projected to be no more than a half percentage point above the Committee's 2 percent longer-run goal'' & Numerical threshold\\
+September 2020 & ``the Committee will aim to achieve inflation moderately above 2 percent for some time so that inflation averages 2 percent over time''~\citep{fed2020} & Make-up, no duration\\\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+\paragraph{Readers and the baseline} The two readers are GPT-5.4 and Gemini 3.8 Flash. They see each policy written five ways (as equations, in equivalent plain English, in plain English with a worked example, and as 35- and 65-word summaries) plus versions with the duration or the whole rule withheld. The baseline asks the model to answer each comparison directly. The structured method instead asks the model only to extract the stated coefficients and then computes the comparisons with ordinary code. For the announcement quoted above, a correct extraction is four numbers: memory fraction .5, smoothing .5, response to memory .4 and response to the output gap .2. When the fraction is withheld, the correct extraction leaves that entry empty, and the code then checks every value it could take. Both are scored against the same exact answers, so no model output is ever used as a reference.
+
+\begin{table}[!htbp]\centering\footnotesize\setlength{\tabcolsep}{3.2pt}
+\caption{What a message determines, and how well readers recover it. ``Fixed'' counts the comparisons whose answer the message determines, by exact arithmetic. The other columns count correct answers, where ``cannot be determined'' is the correct answer for the rest. ``Extract'' is extract-and-compute, pooling both models; the last three rows were scored by direct answer only.}\label{c:llm}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}lcccc@{}}\toprule
+Description & Fixed & GPT & Gemini & Extract\\\midrule
+Equation & 96/96 & 93/96 & 96/96 & 192/192\\
+Plain English & 96/96 & 95/96 & 96/96 & 192/192\\
+Plain English with example & 96/96 & 96/96 & 96/96 & 192/192\\
+35-word summary & 96/96 & 96/96 & 96/96 & 192/192\\
+65-word summary & 96/96 & 89/96 & 96/96 & 192/192\\
+\textbf{Duration omitted} & \textbf{41/96} & 96/96 & 96/96 & 192/192\\
+Rule withheld & 8/96 & 96/96 & 96/96 & 192/192\\\midrule
+``If and only if'' trigger & 96/96 & 86/96 & 96/96 & --\\
+``At least as long as'' & 24/96 & 96/96 & 96/96 & --\\
+Forecast of rates only & 16/96 & 88/96 & 88/96 & --\\\bottomrule
+\end{tabular}\end{adjustbox}
+\end{table}
+
+\paragraph{What the results show} Read Table~\ref{c:llm} column by column; the top panels of Figure~\ref{c:interpretation} plot its two main facts. Panel A shows the share of direct answers that are wrong for each complete description, at most 7.3\%, and panel B the share of comparisons each message determines, which falls from 100\% to 43\% when the duration is omitted. The first column is about the message, not the reader. A complete description determines all 96 comparisons; dropping the duration leaves only 41 determined, so 55 cannot be answered by anyone. The remaining columns are about the readers. Complete messages are mostly easy, and longer wording does not help, since GPT gets 89/96 of the 65-word summaries right against 96/96 of the shorter ones. Extracting first and computing second is perfect, with 112/112 exact extractions and 1,344/1,344 correct comparisons (a 95\% interval of 99.7--100\%, against 86--96\% for GPT's 89/96), and it leaves a short list of coefficients that anyone can check. Both readers also recognize every one of the 55 undetermined comparisons, even when the message gives no warning that the duration is missing.
+
+Conditional guidance shows the same pattern (lower rows). A complete trigger, ``rates stay low if and only if these conditions hold'', determines all 96 comparisons, and it is also where direct answering is weakest, with GPT at 86/96. A promise to keep rates low \emph{at least as long as} conditions hold determines only 24, and a bare forecast of future rates only 16. The three versions differ by a few words, and only the first tells the reader what happens in every situation. The limit is in the message. A better reader cannot recover a choice the bank has not stated, and Section~\ref{s:duration} measured what that choice is worth.
+
+\subsection{What the actual Fed statements establish}\label{s:fed}
+The same distinctions appear in the Fed's own statements. The sample is every statement the Fed's policy committee issued from 2000 to 2025, 220 statements with 2,842 sentences, 207 of them after scheduled meetings. Four language models label each sentence by how explicit its guidance about future rates is (none, a direction, a duration such as ``for an extended period'', or a date or numeric threshold), whether it is conditional, which way it points, whether it promises make-up, and whether it explains mechanisms or discusses uncertainty. The date is hidden, so a model cannot guess a label from what it knows about the period, and every label must quote the words it rests on, so each one can be checked against the text. The four models are GPT-5.4, Claude Sonnet 5.5, Gemini 3.8 Flash and DeepSeek v4.1 Flash, each reading one paragraph at a time.
+
+Table~\ref{c:fedwords} shows what the categories look like in the Fed's own words. Over two decades its guidance moved from an undated ``considerable period'' to a calendar date, then to numerical thresholds, and in 2020 to a promise of make-up. That last statement is the real counterpart of the fictional announcement with the duration withheld. It commits to inflation ``moderately above 2 percent for some time'' and does not say for how long or by how much.
+
+The labels were tested against checks fixed before scoring. Controlled edits flip labels as they should in every case (72 of 72), and paraphrases change agreement by under 2 points. The four models agree on guidance type with Krippendorff's $\alpha=.81$, where 1 is perfect agreement and .8 is the usual bar. With dates hidden, make-up language is found only between September 2020 and November 2021, exactly when the Fed used it.
+
+As a baseline that needs no model at all, a fixed keyword list was compared with GPT on documented episodes of each guidance type. GPT finds 18 of 18 reference phrase groups and the keywords 14 (95\% intervals of 82--100\% and 55--91\%, which overlap). Only GPT finds ``considerable period'' (2/2 against 0/2) and ``patient'' (3/3 against 1/3). Keywords catch familiar phrases. The language models also catch guidance worded in new ways, and they identify what a statement leaves open. Figure~\ref{c:timeline} shows the whole record: the type of guidance at each meeting, the sentences that promise make-up, and the size of the market's surprise.
+
+Market reactions provide an outside check. The \emph{path surprise} measures how much markets revised the interest rate they expect about a year ahead in a short window around each announcement, beyond what the surprise in the current rate explains. A policy-shock series~\citep{jk} isolates the part of the market reaction attributed to policy news rather than to news about the economy. Of 196 meetings matched to market data, 16 changed the type of guidance. Surprises at those meetings were larger, .061 percentage points on average against .039 at the other meetings. The difference is .022, with a 95\% bootstrap interval of $-.001$ to .047 (one-sided permutation test, $p=.033$; for the policy shock, $p=.021$). With only 16 changes the evidence is suggestive rather than strong. The test shuffles which meetings count as changes many times over and asks how often the shuffled gap is as large as the real one. Changes in how explicitly the Fed describes its path are news to markets, though the direction label does not predict the sign of the surprise (rank correlation about $-.04$).
+
+\subsection{Real announcements leave duration open}
+Two original press-conference transcripts confirm that the gap identified in Section~\ref{s:announce} occurs in practice. In March 2013, Bernanke called the published conditions ``thresholds, not triggers''~\citep[p.~4]{fed2013pc}, meaning that crossing them would not automatically raise rates. In January 2021, Powell rejected a fixed make-up formula and kept discretion~\citep[p.~11]{fed2021pc}. An audit of eight statements from 2003 to 2022 points the same way. Both extractors were asked to pull out any stated averaging horizon or memory fraction. They found none in any of the eight, while recognizing the make-up language of September 2020 and November 2021, and they recovered the fraction exactly in three control statements written to include one (.4, .8 and .95). Real promises state the direction of policy and leave its duration open.
+
+
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=.9\textwidth]{text_labels_timeline.png}
+\caption{Fed statement analysis, 2000--2025. Top: most explicit guidance category at each scheduled meeting. Middle: sentences promising make-up of past inflation misses. Bottom: absolute market path surprise at the 196 distinct matched meetings, constructed from a published policy-shock series~\citep{jk}; orange points mark guidance-category changes. The surprise axis is logarithmic except near zero. Shaded intervals identify documented guidance episodes.}\label{c:timeline}
+\end{figure}
+\FloatBarrier
+\section{What the evidence can establish}
+The belief weights are scenarios drawn from evidence, not estimates, so the simulated gains are not forecasts of a particular communication campaign, and the text and market checks do not map an announcement into $\lambda$, $\li$ or $h$. The interpretation tasks measure what a message determines and what a reader recovers, not household behavior. The duration exercise compares known rules rather than an economy in which different people infer different durations from one message; building that economy, and measuring how the disagreement changes the value of memory, is the natural next step. Three things were tried without knowing whether they would work, and did not. Labels of the direction of guidance were meant to predict which way markets would move, and they do not (Section~\ref{s:fed}). The surveys were meant to place households and professionals on the belief map, and they cannot, since the same slow rule of thumb fits both (Table~\ref{c:survey}). And the economy does not forecast interest rates well through long spells at zero (Section~\ref{s:heldout}).
+
+\section{Conclusion}
+Consider two banks that both promise to compensate for last year's inflation shortfall. One responds by a little each quarter for several years. The other responds sharply now and lets the effect fade. Both can describe their policy as averaging inflation. A borrower choosing whether to spend today cares about the difference.
+
+The experiments explain why a more predictable central bank can have less need for an explicit inflation tally. When people anticipate a gradual change in interest rates, the current rule already moves spending through the expected path of borrowing costs. The extra tally then has less work to do. When that channel is weak, responding directly to accumulated misses can still help. The gain from adding a policy instrument and the quality of the resulting stabilization answer different questions.
+
+For a central bank that wants the public to anticipate a systematic response, the useful detail is how an old miss changes today's decision. A worked example showing what happens to a one-point shortfall after one year and after two would distinguish commitments that sound alike. Testing whether such examples improve human forecasts is a natural next experiment.
+
+\paragraph{Research materials} The repository contains the model, numerical checks, prompts and archived responses. I used Codex and Claude Code for implementation, derivations, experiment execution and manuscript revision. The controlled language-model experiments are described in Sections~\ref{s:announce}--\ref{s:fed}.
+\clearpage
+{\raggedright\sloppy
+\input{references}
+}
+\end{document}

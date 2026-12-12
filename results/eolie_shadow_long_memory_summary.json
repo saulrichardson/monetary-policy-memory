@@ -1,0 +1,1201 @@
+{
+  "policy_source": "results/eolie_memory_design_selected.json",
+  "policy_selection": "selected",
+  "selected": [
+    {
+      "rho": 1.0,
+      "phi_pi": null,
+      "phi_x": null,
+      "kind": "current",
+      "window": 1,
+      "decay": 0,
+      "k_pi": 0.571666567945423,
+      "k_x": 0.10658775521651,
+      "inflation_sd": 2.2311346614570278,
+      "output_gap_sd": 2.4619626072923633,
+      "rate_sd": 3.132691728870582,
+      "rate_change_sd": 1.4109426419996332,
+      "loss": 11.23549690662346,
+      "rate_sd_cap": 3.132691728848797,
+      "constraint_residual": 2.1784796189194822e-11,
+      "feasible": true,
+      "equilibrium_residual": 1.1102230246251565e-15,
+      "spectral_radius": 0.95,
+      "signal_mean_age": 0.0,
+      "gain_parameterization": "normalized_average",
+      "selection": "free_memory",
+      "free_decay": false,
+      "bounds": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0001,
+          8.0
+        ],
+        [
+          0.0,
+          1.2
+        ]
+      ],
+      "grid_feasible_count": 7,
+      "converged_starts": 8,
+      "converged_loss_spread": 3.553601857220201e-11,
+      "rho_at_upper_bound": true,
+      "impact_at_boundary": false,
+      "decay_at_boundary": false,
+      "optimizer_outcomes": [
+        {
+          "origin": "multistart",
+          "start": [
+            1.0,
+            0.35,
+            0.1
+          ],
+          "point": [
+            1.0,
+            0.5716665249015599,
+            0.10658776683218193
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 11.23549690664659,
+          "message": "Optimization terminated successfully",
+          "iterations": 8
+        },
+        {
+          "origin": "multistart",
+          "start": [
+            1.0,
+            0.8,
+            0.025
+          ],
+          "point": [
+            1.0,
+            0.5716666091558605,
+            0.10658774408884825
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 11.235496906646068,
+          "message": "Optimization terminated successfully",
+          "iterations": 5
+        },
+        {
+          "origin": "multistart",
+          "start": [
+            1.0,
+            0.35,
+            0.025
+          ],
+          "point": [
+            1.0,
+            0.571666567945423,
+            0.10658775521651
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 11.23549690662346,
+          "message": "Optimization terminated successfully",
+          "iterations": 7
+        },
+        {
+          "origin": "multistart",
+          "start": [
+            0.85,
+            0.35,
+            0.1
+          ],
+          "point": [
+            1.0,
+            0.5716666801953137,
+            0.10658772491070974
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 11.235496906658996,
+          "message": "Optimization terminated successfully",
+          "iterations": 6
+        },
+        {
+          "origin": "multistart",
+          "start": [
+            1.0,
+            0.571666567945423,
+            0.10658775521651
+          ],
+          "point": [
+            1.0,
+            0.571666567945423,
+            0.10658775521651
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 11.23549690662346,
+          "message": "Optimization terminated successfully",
+          "iterations": 1
+        },
+        {
+          "origin": "multistart",
+          "start": [
+            0.7,
+            0.6,
+            0.1
+          ],
+          "point": [
+            1.0,
+            0.5716665411085255,
+            0.10658776245994996
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 11.235496906629058,
+          "message": "Optimization terminated successfully",
+          "iterations": 7
+        },
+        {
+          "origin": "multistart",
+          "start": [
+            1.0,
+            0.6,
+            0.1
+          ],
+          "point": [
+            1.0,
+            0.571666563901743,
+            0.10658775630456427
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 11.235496906646565,
+          "message": "Optimization terminated successfully",
+          "iterations": 6
+        },
+        {
+          "origin": "global_polish",
+          "start": [
+            0.9999999975572201,
+            0.5716948444304752,
+            0.10658010463026557
+          ],
+          "point": [
+            0.9999999999999952,
+            0.5716665804384997,
+            0.10658775184140763
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 11.235496906641666,
+          "message": "Optimization terminated successfully",
+          "iterations": 3
+        }
+      ],
+      "global_search": {
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "point": [
+          0.9999999975572201,
+          0.5716948444304752,
+          0.10658010463026557
+        ],
+        "loss": 11.235497056040927,
+        "iterations": 104
+      },
+      "invalid_evaluations": 502,
+      "seconds": 0.4604615829885006,
+      "gain_percent": 0.0,
+      "cap_multiplier": 1.0
+    },
+    {
+      "rho": 1.0,
+      "phi_pi": null,
+      "phi_x": null,
+      "kind": "rolling",
+      "window": 13,
+      "decay": 0,
+      "k_pi": 1.8724819013732483,
+      "k_x": 0.15629088285659695,
+      "inflation_sd": 2.0720816971027576,
+      "output_gap_sd": 2.2798597084155485,
+      "rate_sd": 3.132691728897629,
+      "rate_change_sd": 1.2539189785100038,
+      "loss": 9.687557998890945,
+      "rate_sd_cap": 3.132691728848797,
+      "constraint_residual": 4.8831605425903035e-11,
+      "feasible": true,
+      "equilibrium_residual": 6.439293542825908e-15,
+      "spectral_radius": 0.95,
+      "signal_mean_age": 6.0,
+      "gain_parameterization": "normalized_average",
+      "selection": "free_memory",
+      "free_decay": false,
+      "bounds": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0001,
+          8.0
+        ],
+        [
+          0.0,
+          1.2
+        ]
+      ],
+      "grid_feasible_count": 27,
+      "converged_starts": 10,
+      "converged_loss_spread": 9.019984759106592e-11,
+      "rho_at_upper_bound": true,
+      "impact_at_boundary": false,
+      "decay_at_boundary": false,
+      "optimizer_outcomes": [
+        {
+          "origin": "multistart",
+          "start": [
+            1.0,
+            1.8,
+            0.1
+          ],
+          "point": [
+            0.9999999999999998,
+            1.872487308841159,
+            0.1562907236111427
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.687557998951705,
+          "message": "Optimization terminated successfully",
+          "iterations": 7
+        },
+        {
+          "origin": "multistart",
+          "start": [
+            1.0,
+            0.8,
+            0.1
+          ],
+          "point": [
+            0.9999999999999949,
+            1.8724820337422263,
+            0.15629087894775393
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.687557998981145,
+          "message": "Optimization terminated successfully",
+          "iterations": 6
+        },
+        {
+          "origin": "multistart",
+          "start": [
+            0.85,
+            1.8,
+            0.1
+          ],
+          "point": [
+            0.9999999999999969,
+            1.8724822243290173,
+            0.15629087333858566
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.687557998954018,
+          "message": "Optimization terminated successfully",
+          "iterations": 8
+        },
+        {
+          "origin": "multistart",
+          "start": [
+            0.85,
+            4.0,
+            0.1
+          ],
+          "point": [
+            0.9999999999998096,
+            1.8724852078265233,
+            0.1562907854812173
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.68755799895016,
+          "message": "Optimization terminated successfully",
+          "iterations": 7
+        },
+        {
+          "origin": "multistart",
+          "start": [
+            0.0,
+            4.0,
+            0.1
+          ],
+          "point": [
+            1.0,
+            1.8724824778808777,
+            0.15629086587208038
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.687557998953045,
+          "message": "Optimization terminated successfully",
+          "iterations": 10
+        },
+        {
+          "origin": "multistart",
+          "start": [
+            0.5,
+            4.0,
+            0.1
+          ],
+          "point": [
+            0.9999999999997767,
+            1.8724798595781604,
+            0.15629094297655596
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.687557998952508,
+          "message": "Optimization terminated successfully",
+          "iterations": 8
+        },
+        {
+          "origin": "multistart",
+          "start": [
+            1.0,
+            1.8724819013732483,
+            0.15629088285659695
+          ],
+          "point": [
+            1.0,
+            1.8724819013732483,
+            0.15629088285659695
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.687557998890945,
+          "message": "Optimization terminated successfully",
+          "iterations": 1
+        },
+        {
+          "origin": "multistart",
+          "start": [
+            0.7,
+            0.6,
+            0.1
+          ],
+          "point": [
+            0.9999999999997461,
+            1.8724842487370772,
+            0.15629081372393486
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.687557998953224,
+          "message": "Optimization terminated successfully",
+          "iterations": 10
+        },
+        {
+          "origin": "multistart",
+          "start": [
+            1.0,
+            0.6,
+            0.1
+          ],
+          "point": [
+            1.0,
+            1.8724819013732483,
+            0.15629088285659695
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.687557998890945,
+          "message": "Optimization terminated successfully",
+          "iterations": 7
+        },
+        {
+          "origin": "global_polish",
+          "start": [
+            0.9999999397979168,
+            1.8727171756842784,
+            0.15628395797031613
+          ],
+          "point": [
+            0.9999999999999546,
+            1.8724896624707001,
+            0.156290654302027
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.687557998959678,
+          "message": "Optimization terminated successfully",
+          "iterations": 3
+        }
+      ],
+      "global_search": {
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "point": [
+          0.9999999397979168,
+          1.8727171756842784,
+          0.15628395797031613
+        ],
+        "loss": 9.687558147914427,
+        "iterations": 110
+      },
+      "invalid_evaluations": 43,
+      "seconds": 1.569177082972601,
+      "gain_percent": 13.77721804916333,
+      "cap_multiplier": 1.0
+    },
+    {
+      "rho": 1.0,
+      "phi_pi": null,
+      "phi_x": null,
+      "kind": "accumulator",
+      "window": 1,
+      "decay": 0.9909734501887723,
+      "k_pi": 0.18798577375086328,
+      "k_x": 0.16603418301879538,
+      "inflation_sd": 2.001351159266297,
+      "output_gap_sd": 2.2669226898052055,
+      "rate_sd": 3.132691728960856,
+      "rate_change_sd": 1.2824084481935563,
+      "loss": 9.340620093624214,
+      "rate_sd_cap": 3.132691728848797,
+      "constraint_residual": 1.120588066783057e-10,
+      "feasible": true,
+      "equilibrium_residual": 1.5543122344752192e-15,
+      "spectral_radius": 0.95,
+      "signal_mean_age": 109.78429975051398,
+      "gain_parameterization": "accumulated_inflation",
+      "selection": "free_memory",
+      "free_decay": true,
+      "bounds": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0001,
+          8.0
+        ],
+        [
+          0.0,
+          1.2
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "grid_feasible_count": 39,
+      "converged_starts": 11,
+      "converged_loss_spread": 2.9247892996409064e-10,
+      "rho_at_upper_bound": true,
+      "impact_at_boundary": false,
+      "decay_at_boundary": false,
+      "optimizer_outcomes": [
+        {
+          "origin": "multistart",
+          "start": [
+            1.0,
+            0.1,
+            0.1,
+            0.95
+          ],
+          "point": [
+            0.999999999999999,
+            0.1879856544264572,
+            0.16603420347168035,
+            0.9909737054900665
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.340620093772824,
+          "message": "Optimization terminated successfully",
+          "iterations": 10
+        },
+        {
+          "origin": "multistart",
+          "start": [
+            1.0,
+            0.35,
+            0.1,
+            0.8
+          ],
+          "point": [
+            0.9999999999999345,
+            0.18798586041796794,
+            0.16603417109390775,
+            0.9909731601327719
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.340620093916693,
+          "message": "Optimization terminated successfully",
+          "iterations": 9
+        },
+        {
+          "origin": "multistart",
+          "start": [
+            1.0,
+            0.35,
+            0.1,
+            0.95
+          ],
+          "point": [
+            0.9999999999998751,
+            0.1879856091582829,
+            0.166034212356119,
+            0.990973763018176
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.34062009377363,
+          "message": "Optimization terminated successfully",
+          "iterations": 11
+        },
+        {
+          "origin": "multistart",
+          "start": [
+            0.85,
+            0.35,
+            0.1,
+            0.95
+          ],
+          "point": [
+            1.0,
+            0.18798569938064133,
+            0.16603419137925413,
+            0.9909737632573621
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.34062009378237,
+          "message": "Optimization terminated successfully",
+          "iterations": 8
+        },
+        {
+          "origin": "multistart",
+          "start": [
+            0.0,
+            0.8,
+            0.1,
+            0.95
+          ],
+          "point": [
+            1.0,
+            0.18798577375086328,
+            0.16603418301879538,
+            0.9909734501887723
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.340620093624214,
+          "message": "Optimization terminated successfully",
+          "iterations": 18
+        },
+        {
+          "origin": "multistart",
+          "start": [
+            0.5,
+            0.35,
+            0.1,
+            0.95
+          ],
+          "point": [
+            0.999999999999989,
+            0.18798559102280066,
+            0.1660342152712653,
+            0.9909738087398312
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.340620093766724,
+          "message": "Optimization terminated successfully",
+          "iterations": 9
+        },
+        {
+          "origin": "multistart",
+          "start": [
+            1.0,
+            0.35,
+            0.1,
+            0.3
+          ],
+          "point": [
+            1.0,
+            0.18798566665047056,
+            0.1660341940837495,
+            0.9909739360357347
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.340620093675515,
+          "message": "Optimization terminated successfully",
+          "iterations": 10
+        },
+        {
+          "origin": "multistart",
+          "start": [
+            1.0,
+            0.18798577375086328,
+            0.16603418301879538,
+            0.9909734501887723
+          ],
+          "point": [
+            1.0,
+            0.18798577375086328,
+            0.16603418301879538,
+            0.9909734501887723
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.340620093624214,
+          "message": "Optimization terminated successfully",
+          "iterations": 1
+        },
+        {
+          "origin": "multistart",
+          "start": [
+            0.7,
+            0.6,
+            0.1,
+            0.85
+          ],
+          "point": [
+            1.0,
+            0.18798563888290523,
+            0.16603420785634684,
+            0.990973678412174
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.340620093757153,
+          "message": "Optimization terminated successfully",
+          "iterations": 9
+        },
+        {
+          "origin": "multistart",
+          "start": [
+            1.0,
+            0.6,
+            0.1,
+            0.85
+          ],
+          "point": [
+            0.9999999999999665,
+            0.18798553930539394,
+            0.16603422936077616,
+            0.9909737359319798
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.34062009378049,
+          "message": "Optimization terminated successfully",
+          "iterations": 10
+        },
+        {
+          "origin": "global_polish",
+          "start": [
+            0.9999999132426979,
+            0.18798065955894394,
+            0.16603427886199867,
+            0.9910120832712586
+          ],
+          "point": [
+            0.9999999999999388,
+            0.18798563935269225,
+            0.1660342061973771,
+            0.9909737331607358
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.34062009369119,
+          "message": "Optimization terminated successfully",
+          "iterations": 4
+        }
+      ],
+      "global_search": {
+        "success": false,
+        "message": "Maximum number of iterations has been exceeded.",
+        "point": [
+          0.9999999132426979,
+          0.18798065955894394,
+          0.16603427886199867,
+          0.9910120832712586
+        ],
+        "loss": 9.340620245518046,
+        "iterations": 150
+      },
+      "invalid_evaluations": 124,
+      "seconds": 1.026931875036098,
+      "gain_percent": 16.86509131502848,
+      "cap_multiplier": 1.0
+    }
+  ],
+  "grid": {
+    "depths": [
+      6.0,
+      8.0
+    ],
+    "persistences": [
+      0.95
+    ]
+  },
+  "equilibria": 12,
+  "failures": 0,
+  "maximum_direct_residual": 2.7755575615628914e-15,
+  "maximum_horizon_difference_pp": 0.0,
+  "extreme_response_screen": "Hatch a cell if any compared rule reaches absolute output gap above 10 log percent or inflation above 10 annualized log pp within 80 quarters. This is a transparency screen, not a certified approximation-error bound.",
+  "representative": [
+    {
+      "kind": "current",
+      "signal": "current",
+      "depth": 6.0,
+      "persistence": 0.95,
+      "inheritance": "actual",
+      "status": "converged",
+      "iterations": 2,
+      "private_equation_residual": 1.734723475976807e-18,
+      "rule_residual": 3.469446951953614e-18,
+      "notional_residual": 1.734723475976807e-18,
+      "inheritance_residual": 0.0,
+      "state_transition_residual": 0.0,
+      "initial_state_residual": 0.0,
+      "stable_graph_residual": 1.5543122344752192e-15,
+      "tail_minimum_rate": -3.8174598840223134e-06,
+      "last_binding_quarter": 5.0,
+      "loss": 17.590109138748062,
+      "floor_quarters": 2.0,
+      "inflation_trough": -1.5238683972008389,
+      "gap_trough": -2.3029134356434953,
+      "max_abs_inflation": 1.5238683972008389,
+      "max_abs_gap": 2.3029134356434953,
+      "cumulative_gap": -4.908475209236306,
+      "price_level_endpoint": 0.8385079477228552,
+      "unconstrained_loss": 17.441347547129798,
+      "amplification": 1.0085292487416058
+    },
+    {
+      "kind": "current",
+      "signal": "current",
+      "depth": 8.0,
+      "persistence": 0.95,
+      "inheritance": "actual",
+      "status": "converged",
+      "iterations": 5,
+      "private_equation_residual": 1.734723475976807e-17,
+      "rule_residual": 1.734723475976807e-18,
+      "notional_residual": 1.734723475976807e-18,
+      "inheritance_residual": 0.0,
+      "state_transition_residual": 0.0,
+      "initial_state_residual": 0.0,
+      "stable_graph_residual": 1.5543122344752192e-15,
+      "tail_minimum_rate": -5.089946512029745e-06,
+      "last_binding_quarter": 10.0,
+      "loss": 356.57747425117213,
+      "floor_quarters": 11.0,
+      "inflation_trough": -9.366911883664226,
+      "gap_trough": -8.321985549700283,
+      "max_abs_inflation": 9.366911883664226,
+      "max_abs_gap": 8.321985549700283,
+      "cumulative_gap": -31.520011369321164,
+      "price_level_endpoint": -6.196995330927521,
+      "unconstrained_loss": 31.006840083786308,
+      "amplification": 11.49996172740056
+    },
+    {
+      "kind": "current",
+      "signal": "current",
+      "depth": 6.0,
+      "persistence": 0.95,
+      "inheritance": "shadow",
+      "status": "converged",
+      "iterations": 2,
+      "private_equation_residual": 3.469446951953614e-18,
+      "rule_residual": 1.734723475976807e-18,
+      "notional_residual": 1.734723475976807e-18,
+      "inheritance_residual": 1.734723475976807e-18,
+      "state_transition_residual": 1.734723475976807e-18,
+      "initial_state_residual": 0.0,
+      "stable_graph_residual": 6.661338147750939e-16,
+      "tail_minimum_rate": -3.817459884022303e-06,
+      "last_binding_quarter": 5.0,
+      "loss": 17.463990543406574,
+      "floor_quarters": 2.0,
+      "inflation_trough": -1.5083635285856225,
+      "gap_trough": -2.3000164390521327,
+      "max_abs_inflation": 1.5083635285856225,
+      "max_abs_gap": 2.3000164390521327,
+      "cumulative_gap": -4.854571001500094,
+      "price_level_endpoint": 0.8625774419352583,
+      "unconstrained_loss": 17.4413475471298,
+      "amplification": 1.001298236630833
+    },
+    {
+      "kind": "current",
+      "signal": "current",
+      "depth": 8.0,
+      "persistence": 0.95,
+      "inheritance": "shadow",
+      "status": "converged",
+      "iterations": 3,
+      "private_equation_residual": 1.3877787807814457e-17,
+      "rule_residual": 4.336808689942018e-19,
+      "notional_residual": 3.469446951953614e-18,
+      "inheritance_residual": 3.469446951953614e-18,
+      "state_transition_residual": 3.469446951953614e-18,
+      "initial_state_residual": 0.0,
+      "stable_graph_residual": 6.661338147750939e-16,
+      "tail_minimum_rate": -5.089946512029741e-06,
+      "last_binding_quarter": 13.0,
+      "loss": 54.72974320476536,
+      "floor_quarters": 13.0,
+      "inflation_trough": -2.841166410681931,
+      "gap_trough": -3.9040535886036754,
+      "max_abs_inflation": 2.841166410681931,
+      "max_abs_gap": 3.9040535886036754,
+      "cumulative_gap": -9.128084990165252,
+      "price_level_endpoint": 1.645190783524402,
+      "unconstrained_loss": 31.00684008378631,
+      "amplification": 1.765086124767158
+    },
+    {
+      "kind": "rolling",
+      "signal": "rolling",
+      "depth": 6.0,
+      "persistence": 0.95,
+      "inheritance": "actual",
+      "status": "converged",
+      "iterations": 2,
+      "private_equation_residual": 3.469446951953614e-18,
+      "rule_residual": 2.6020852139652106e-18,
+      "notional_residual": 1.734723475976807e-18,
+      "inheritance_residual": 0.0,
+      "state_transition_residual": 2.1141942363467336e-18,
+      "initial_state_residual": 0.0,
+      "stable_graph_residual": 2.6645352591003757e-15,
+      "tail_minimum_rate": -4.021770813726709e-06,
+      "last_binding_quarter": 6.0,
+      "loss": 13.780725098404597,
+      "floor_quarters": 2.0,
+      "inflation_trough": -1.0947073841891215,
+      "gap_trough": -2.1251286734367536,
+      "max_abs_inflation": 1.0947073841891215,
+      "max_abs_gap": 2.1251286734367536,
+      "cumulative_gap": -3.557053159411558,
+      "price_level_endpoint": 0.2753069983482012,
+      "unconstrained_loss": 13.729696938223018,
+      "amplification": 1.0037166268426156
+    },
+    {
+      "kind": "rolling",
+      "signal": "rolling",
+      "depth": 8.0,
+      "persistence": 0.95,
+      "inheritance": "actual",
+      "status": "converged",
+      "iterations": 4,
+      "private_equation_residual": 1.3877787807814457e-17,
+      "rule_residual": 1.734723475976807e-18,
+      "notional_residual": 3.469446951953614e-18,
+      "inheritance_residual": 0.0,
+      "state_transition_residual": 1.8973538018496328e-18,
+      "initial_state_residual": 0.0,
+      "stable_graph_residual": 2.6645352591003757e-15,
+      "tail_minimum_rate": -5.362361163546875e-06,
+      "last_binding_quarter": 15.0,
+      "loss": 170.22518948368676,
+      "floor_quarters": 16.0,
+      "inflation_trough": -6.297097553408899,
+      "gap_trough": -6.193538254334298,
+      "max_abs_inflation": 6.297097553408899,
+      "max_abs_gap": 6.193538254334298,
+      "cumulative_gap": -21.12558445622736,
+      "price_level_endpoint": -3.7725325578760343,
+      "unconstrained_loss": 24.408350112396477,
+      "amplification": 6.97405554655794
+    },
+    {
+      "kind": "rolling",
+      "signal": "rolling",
+      "depth": 6.0,
+      "persistence": 0.95,
+      "inheritance": "shadow",
+      "status": "converged",
+      "iterations": 3,
+      "private_equation_residual": 3.3068166260807885e-18,
+      "rule_residual": 6.938893903907228e-18,
+      "notional_residual": 1.734723475976807e-18,
+      "inheritance_residual": 3.469446951953614e-18,
+      "state_transition_residual": 6.938893903907228e-18,
+      "initial_state_residual": 0.0,
+      "stable_graph_residual": 2.7755575615628914e-15,
+      "tail_minimum_rate": -4.0217708133924525e-06,
+      "last_binding_quarter": 7.0,
+      "loss": 13.743146499827315,
+      "floor_quarters": 3.0,
+      "inflation_trough": -1.085927943730602,
+      "gap_trough": -2.122370126425769,
+      "max_abs_inflation": 1.085927943730602,
+      "max_abs_gap": 2.122370126425769,
+      "cumulative_gap": -3.527123189386475,
+      "price_level_endpoint": 0.28434718432726164,
+      "unconstrained_loss": 13.729696938223018,
+      "amplification": 1.0009795963934829
+    },
+    {
+      "kind": "rolling",
+      "signal": "rolling",
+      "depth": 8.0,
+      "persistence": 0.95,
+      "inheritance": "shadow",
+      "status": "converged",
+      "iterations": 4,
+      "private_equation_residual": 3.469446951953614e-18,
+      "rule_residual": 3.469446951953614e-18,
+      "notional_residual": 6.938893903907228e-18,
+      "inheritance_residual": 6.938893903907228e-18,
+      "state_transition_residual": 6.938893903907228e-18,
+      "initial_state_residual": 0.0,
+      "stable_graph_residual": 2.7755575615628914e-15,
+      "tail_minimum_rate": -5.362361241786511e-06,
+      "last_binding_quarter": 18.0,
+      "loss": 49.257784074148084,
+      "floor_quarters": 18.0,
+      "inflation_trough": -2.5675167226372553,
+      "gap_trough": -3.7826045044811676,
+      "max_abs_inflation": 2.5675167226372553,
+      "max_abs_gap": 3.7826045044811676,
+      "cumulative_gap": -8.331727905909093,
+      "price_level_endpoint": 0.682029346756821,
+      "unconstrained_loss": 24.408350112396477,
+      "amplification": 2.018071022716571
+    },
+    {
+      "kind": "geometric",
+      "signal": "accumulator",
+      "depth": 6.0,
+      "persistence": 0.95,
+      "inheritance": "actual",
+      "status": "converged",
+      "iterations": 3,
+      "private_equation_residual": 1.734723475976807e-18,
+      "rule_residual": 3.469446951953614e-18,
+      "notional_residual": 1.734723475976807e-18,
+      "inheritance_residual": 0.0,
+      "state_transition_residual": 1.734723475976807e-18,
+      "initial_state_residual": 0.0,
+      "stable_graph_residual": 1.5543122344752192e-15,
+      "tail_minimum_rate": -4.1373678759643775e-06,
+      "last_binding_quarter": 6.0,
+      "loss": 13.071613984280534,
+      "floor_quarters": 3.0,
+      "inflation_trough": -1.0313806489168984,
+      "gap_trough": -2.037749318298805,
+      "max_abs_inflation": 1.0313806489168984,
+      "max_abs_gap": 2.037749318298805,
+      "cumulative_gap": -3.371117198016558,
+      "price_level_endpoint": 0.029054720019511426,
+      "unconstrained_loss": 12.846281752350874,
+      "amplification": 1.01754065777737
+    },
+    {
+      "kind": "geometric",
+      "signal": "accumulator",
+      "depth": 8.0,
+      "persistence": 0.95,
+      "inheritance": "actual",
+      "status": "converged",
+      "iterations": 4,
+      "private_equation_residual": 6.938893903907228e-18,
+      "rule_residual": 5.204170427930421e-18,
+      "notional_residual": 3.469446951953614e-18,
+      "inheritance_residual": 0.0,
+      "state_transition_residual": 3.469446951953614e-18,
+      "initial_state_residual": 0.0,
+      "stable_graph_residual": 1.5543122344752192e-15,
+      "tail_minimum_rate": -5.516490501285841e-06,
+      "last_binding_quarter": 12.0,
+      "loss": 61.75891001411927,
+      "floor_quarters": 12.0,
+      "inflation_trough": -3.2001026342248107,
+      "gap_trough": -4.140328853201352,
+      "max_abs_inflation": 3.2001026342248107,
+      "max_abs_gap": 4.140328853201352,
+      "cumulative_gap": -10.489343056706069,
+      "price_level_endpoint": -0.08350833314994022,
+      "unconstrained_loss": 22.837834226401554,
+      "amplification": 2.7042367241077185
+    },
+    {
+      "kind": "geometric",
+      "signal": "accumulator",
+      "depth": 6.0,
+      "persistence": 0.95,
+      "inheritance": "shadow",
+      "status": "converged",
+      "iterations": 3,
+      "private_equation_residual": 1.734723475976807e-18,
+      "rule_residual": 2.6020852139652106e-18,
+      "notional_residual": 1.734723475976807e-18,
+      "inheritance_residual": 3.469446951953614e-18,
+      "state_transition_residual": 3.469446951953614e-18,
+      "initial_state_residual": 0.0,
+      "stable_graph_residual": 1.7763568394002505e-15,
+      "tail_minimum_rate": -4.137367875964375e-06,
+      "last_binding_quarter": 7.0,
+      "loss": 12.93199083383694,
+      "floor_quarters": 4.0,
+      "inflation_trough": -1.0017053144895516,
+      "gap_trough": -2.0273367869428163,
+      "max_abs_inflation": 1.0017053144895516,
+      "max_abs_gap": 2.0273367869428163,
+      "cumulative_gap": -3.2734679252439807,
+      "price_level_endpoint": 0.03237319592432231,
+      "unconstrained_loss": 12.846281752350874,
+      "amplification": 1.0066718979965064
+    },
+    {
+      "kind": "geometric",
+      "signal": "accumulator",
+      "depth": 8.0,
+      "persistence": 0.95,
+      "inheritance": "shadow",
+      "status": "converged",
+      "iterations": 4,
+      "private_equation_residual": 3.469446951953614e-18,
+      "rule_residual": 2.168404344971009e-18,
+      "notional_residual": 3.469446951953614e-18,
+      "inheritance_residual": 3.469446951953614e-18,
+      "state_transition_residual": 5.204170427930421e-18,
+      "initial_state_residual": 0.0,
+      "stable_graph_residual": 1.7763568394002505e-15,
+      "tail_minimum_rate": -5.516490501285831e-06,
+      "last_binding_quarter": 18.0,
+      "loss": 45.583226026179055,
+      "floor_quarters": 18.0,
+      "inflation_trough": -2.30344178703496,
+      "gap_trough": -3.5871415203382764,
+      "max_abs_inflation": 2.30344178703496,
+      "max_abs_gap": 3.5871415203382764,
+      "cumulative_gap": -7.532132453543805,
+      "price_level_endpoint": 0.06841720596185885,
+      "unconstrained_loss": 22.837834226401554,
+      "amplification": 1.995952224466312
+    }
+  ],
+  "horizon_checks": [
+    {
+      "kind": "current",
+      "inheritance": "actual",
+      "depth": 6.0,
+      "persistence": 0.95,
+      "status160": "converged",
+      "status320": "converged",
+      "first80_max_difference_pp": 0.0
+    },
+    {
+      "kind": "current",
+      "inheritance": "actual",
+      "depth": 8.0,
+      "persistence": 0.95,
+      "status160": "converged",
+      "status320": "converged",
+      "first80_max_difference_pp": 0.0
+    },
+    {
+      "kind": "current",
+      "inheritance": "shadow",
+      "depth": 6.0,
+      "persistence": 0.95,
+      "status160": "converged",
+      "status320": "converged",
+      "first80_max_difference_pp": 0.0
+    },
+    {
+      "kind": "current",
+      "inheritance": "shadow",
+      "depth": 8.0,
+      "persistence": 0.95,
+      "status160": "converged",
+      "status320": "converged",
+      "first80_max_difference_pp": 0.0
+    },
+    {
+      "kind": "rolling",
+      "inheritance": "actual",
+      "depth": 6.0,
+      "persistence": 0.95,
+      "status160": "converged",
+      "status320": "converged",
+      "first80_max_difference_pp": 0.0
+    },
+    {
+      "kind": "rolling",
+      "inheritance": "actual",
+      "depth": 8.0,
+      "persistence": 0.95,
+      "status160": "converged",
+      "status320": "converged",
+      "first80_max_difference_pp": 0.0
+    },
+    {
+      "kind": "rolling",
+      "inheritance": "shadow",
+      "depth": 6.0,
+      "persistence": 0.95,
+      "status160": "converged",
+      "status320": "converged",
+      "first80_max_difference_pp": 0.0
+    },
+    {
+      "kind": "rolling",
+      "inheritance": "shadow",
+      "depth": 8.0,
+      "persistence": 0.95,
+      "status160": "converged",
+      "status320": "converged",
+      "first80_max_difference_pp": 0.0
+    },
+    {
+      "kind": "accumulator",
+      "inheritance": "actual",
+      "depth": 6.0,
+      "persistence": 0.95,
+      "status160": "converged",
+      "status320": "converged",
+      "first80_max_difference_pp": 0.0
+    },
+    {
+      "kind": "accumulator",
+      "inheritance": "actual",
+      "depth": 8.0,
+      "persistence": 0.95,
+      "status160": "converged",
+      "status320": "converged",
+      "first80_max_difference_pp": 0.0
+    },
+    {
+      "kind": "accumulator",
+      "inheritance": "shadow",
+      "depth": 6.0,
+      "persistence": 0.95,
+      "status160": "converged",
+      "status320": "converged",
+      "first80_max_difference_pp": 0.0
+    },
+    {
+      "kind": "accumulator",
+      "inheritance": "shadow",
+      "depth": 8.0,
+      "persistence": 0.95,
+      "status160": "converged",
+      "status320": "converged",
+      "first80_max_difference_pp": 0.0
+    }
+  ],
+  "interpretation": "Same frozen policies and shock paths; actual versus shadow inheritance changes makeup commitment. Conditional 80-quarter episode loss, not stochastic welfare."
+}

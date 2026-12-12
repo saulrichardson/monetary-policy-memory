@@ -1,0 +1,15 @@
+model,variant,messages,exact_extractions,correct,n
+gemini38f,missing_duration,8,8,96,96
+gemini38f,no_message,8,8,96,96
+gemini38f,plain,8,8,96,96
+gemini38f,summary35,8,8,96,96
+gemini38f,summary65,8,8,96,96
+gemini38f,technical,8,8,96,96
+gemini38f,worked_example,8,8,96,96
+gpt54,missing_duration,8,8,96,96
+gpt54,no_message,8,8,96,96
+gpt54,plain,8,8,96,96
+gpt54,summary35,8,8,96,96
+gpt54,summary65,8,8,96,96
+gpt54,technical,8,8,96,96
+gpt54,worked_example,8,8,96,96

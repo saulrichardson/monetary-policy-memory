@@ -1,0 +1,2495 @@
+{
+  "rate_sd_cap": 3.132691728848797,
+  "selected": [
+    {
+      "rho": 0.8,
+      "phi_pi": 2.455550099048333,
+      "phi_x": 0.26396494661991343,
+      "kind": "current",
+      "window": 1,
+      "decay": 0.0,
+      "k_pi": 0.4911100198096665,
+      "k_x": 0.05279298932398268,
+      "inflation_sd": 2.6022947782826464,
+      "output_gap_sd": 2.801172441343124,
+      "rate_sd": 3.132691728862383,
+      "rate_change_sd": 1.4088047021266554,
+      "loss": 14.81478030857898,
+      "output_weight": 1.0,
+      "rate_weight": 0.02,
+      "rate_sd_cap": 3.132691728848797,
+      "feasible": true,
+      "constraint_residual": 1.3585577107733116e-11,
+      "equilibrium_residual": 4.440892098500626e-16,
+      "spectral_radius": 0.95,
+      "stable_graph_condition": 1.8057083508742333,
+      "signal_mean_age": 0.0,
+      "total_inflation_filter_mean_age": 4.000000000000001,
+      "rho_max": 0.995,
+      "fixed_rho": 0.8,
+      "impact_bounds": [
+        [
+          0.001,
+          4.0
+        ],
+        [
+          0.0,
+          0.6
+        ]
+      ],
+      "rho_at_upper_bound": false,
+      "impact_at_boundary": false,
+      "grid_feasible_count": 4,
+      "grid_best_loss": 16.93898496698378,
+      "converged_feasible_starts": 7,
+      "converged_loss_spread": 5.717737394661526e-11,
+      "invalid_evaluations": 68,
+      "optimizer_outcomes": [
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            0.43088693800637673,
+            0.015
+          ],
+          "point": [
+            0.8,
+            0.49111001275802696,
+            0.052792991454478716
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 14.814780308613123,
+          "message": "Optimization terminated successfully",
+          "iterations": 7
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            0.43088693800637673,
+            0.0
+          ],
+          "point": [
+            0.8,
+            0.49111001600972715,
+            0.05279299047096081
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 14.814780308625323,
+          "message": "Optimization terminated successfully",
+          "iterations": 8
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            0.2468534284910851,
+            0.015
+          ],
+          "point": [
+            0.8,
+            0.4911100198296972,
+            0.05279298931569858
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 14.814780308636045,
+          "message": "Optimization terminated successfully",
+          "iterations": 13
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            0.2468534284910851,
+            0.0
+          ],
+          "point": [
+            0.8,
+            0.49111002641812873,
+            0.052792987325179896
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 14.814780308603442,
+          "message": "Optimization terminated successfully",
+          "iterations": 8
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            0.3,
+            0.1
+          ],
+          "point": [
+            0.8,
+            0.49111007403117074,
+            0.05279297292968414
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 14.814780308636157,
+          "message": "Optimization terminated successfully",
+          "iterations": 7
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            0.5,
+            0.05
+          ],
+          "point": [
+            0.8,
+            0.4911096257787888,
+            0.052793108445231385
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 14.814780308608645,
+          "message": "Optimization terminated successfully",
+          "iterations": 4
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            2.0,
+            0.16
+          ],
+          "point": [
+            0.8,
+            0.4911100198096665,
+            0.05279298932398268
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 14.81478030857898,
+          "message": "Optimization terminated successfully",
+          "iterations": 14
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            0.1,
+            0.05
+          ],
+          "point": [
+            0.8,
+            0.1,
+            0.05
+          ],
+          "success": false,
+          "feasible": false,
+          "loss": null,
+          "message": "Positive directional derivative for linesearch",
+          "iterations": 5
+        }
+      ],
+      "global_search": null,
+      "seconds": 0.03576512495055795,
+      "selection": "fixed_rho"
+    },
+    {
+      "rho": 0.8,
+      "phi_pi": 10.392450165173967,
+      "phi_x": 0.804726540590091,
+      "kind": "rolling",
+      "window": 12,
+      "decay": 0.0,
+      "k_pi": 2.078490033034793,
+      "k_x": 0.16094530811801816,
+      "inflation_sd": 2.0344934346485206,
+      "output_gap_sd": 2.447333624474786,
+      "rate_sd": 3.1326917288648906,
+      "rate_change_sd": 1.4321680188111787,
+      "loss": 10.324880554474797,
+      "output_weight": 1.0,
+      "rate_weight": 0.02,
+      "rate_sd_cap": 3.132691728848797,
+      "feasible": true,
+      "constraint_residual": 1.609334887575642e-11,
+      "equilibrium_residual": 1.9984014443252818e-15,
+      "spectral_radius": 0.95,
+      "stable_graph_condition": 2.5193285178708904,
+      "signal_mean_age": 5.5,
+      "total_inflation_filter_mean_age": 9.5,
+      "rho_max": 0.995,
+      "fixed_rho": 0.8,
+      "impact_bounds": [
+        [
+          0.001,
+          4.0
+        ],
+        [
+          0.0,
+          0.6
+        ]
+      ],
+      "rho_at_upper_bound": false,
+      "impact_at_boundary": false,
+      "grid_feasible_count": 17,
+      "grid_best_loss": 11.031671610712047,
+      "converged_feasible_starts": 11,
+      "converged_loss_spread": 4.0106584719978855e-11,
+      "invalid_evaluations": 60,
+      "optimizer_outcomes": [
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            2.291584234446502,
+            0.11249999999999999
+          ],
+          "point": [
+            0.8,
+            2.078497632158907,
+            0.16094510540963297
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.324880554498366,
+          "message": "Optimization terminated successfully",
+          "iterations": 7
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            1.3128395758909412,
+            0.11249999999999999
+          ],
+          "point": [
+            0.8,
+            2.0784931080211937,
+            0.1609452260902389
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.324880554499337,
+          "message": "Optimization terminated successfully",
+          "iterations": 9
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            0.7521206186172789,
+            0.11249999999999999
+          ],
+          "point": [
+            0.8,
+            2.0784938723054367,
+            0.16094520570252585
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.324880554504517,
+          "message": "Optimization terminated successfully",
+          "iterations": 9
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            0.43088693800637673,
+            0.11249999999999999
+          ],
+          "point": [
+            0.8,
+            2.078490033034793,
+            0.16094530811801816
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.324880554474797,
+          "message": "Optimization terminated successfully",
+          "iterations": 9
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            2.291584234446502,
+            0.015
+          ],
+          "point": [
+            0.8,
+            2.078493303242989,
+            0.16094522088432012
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.324880554480831,
+          "message": "Optimization terminated successfully",
+          "iterations": 11
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            4.0,
+            0.015
+          ],
+          "point": [
+            0.8,
+            2.078492854934751,
+            0.16094523284287687
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.324880554481645,
+          "message": "Optimization terminated successfully",
+          "iterations": 12
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            1.3128395758909412,
+            0.015
+          ],
+          "point": [
+            0.8,
+            2.0784933112184096,
+            0.16094522066858838
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.324880554514904,
+          "message": "Optimization terminated successfully",
+          "iterations": 13
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            4.0,
+            0.0
+          ],
+          "point": [
+            0.8,
+            2.078493154348087,
+            0.1609452248544768
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.32488055449927,
+          "message": "Optimization terminated successfully",
+          "iterations": 18
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            0.3,
+            0.1
+          ],
+          "point": [
+            0.8,
+            2.078492264684561,
+            0.1609452485863974
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.324880554497994,
+          "message": "Optimization terminated successfully",
+          "iterations": 10
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            0.5,
+            0.05
+          ],
+          "point": [
+            0.8,
+            2.078493055581503,
+            0.16094522748909987
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.324880554498977,
+          "message": "Optimization terminated successfully",
+          "iterations": 9
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            2.0,
+            0.16
+          ],
+          "point": [
+            0.8,
+            2.0784952453641683,
+            0.16094516907715198
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.324880554494868,
+          "message": "Optimization terminated successfully",
+          "iterations": 6
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            0.1,
+            0.05
+          ],
+          "point": [
+            0.8,
+            0.1,
+            0.05
+          ],
+          "success": false,
+          "feasible": false,
+          "loss": null,
+          "message": "Positive directional derivative for linesearch",
+          "iterations": 5
+        }
+      ],
+      "global_search": null,
+      "seconds": 0.16270937502849847,
+      "selection": "fixed_rho"
+    },
+    {
+      "rho": 0.8,
+      "phi_pi": 8.461005336149489,
+      "phi_x": 0.7217690111482575,
+      "kind": "geometric",
+      "window": 12,
+      "decay": 0.8461538461538461,
+      "k_pi": 1.6922010672298975,
+      "k_x": 0.14435380222965147,
+      "inflation_sd": 2.0648538031763137,
+      "output_gap_sd": 2.4643447380117514,
+      "rate_sd": 3.132691728916701,
+      "rate_change_sd": 1.38675447018317,
+      "loss": 10.532891365626357,
+      "output_weight": 1.0,
+      "rate_weight": 0.02,
+      "rate_sd_cap": 3.132691728848797,
+      "feasible": true,
+      "constraint_residual": 6.790390472133367e-11,
+      "equilibrium_residual": 3.552713678800501e-15,
+      "spectral_radius": 0.95,
+      "stable_graph_condition": 4.74370662432457,
+      "signal_mean_age": 5.5,
+      "total_inflation_filter_mean_age": 9.5,
+      "rho_max": 0.995,
+      "fixed_rho": 0.8,
+      "impact_bounds": [
+        [
+          0.001,
+          4.0
+        ],
+        [
+          0.0,
+          0.6
+        ]
+      ],
+      "rho_at_upper_bound": false,
+      "impact_at_boundary": false,
+      "grid_feasible_count": 14,
+      "grid_best_loss": 11.248826138958377,
+      "converged_feasible_starts": 11,
+      "converged_loss_spread": 1.3795187214782345e-10,
+      "invalid_evaluations": 62,
+      "optimizer_outcomes": [
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            1.3128395758909412,
+            0.11249999999999999
+          ],
+          "point": [
+            0.8,
+            1.6922015983269554,
+            0.1443537771418285
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.532891365760563,
+          "message": "Optimization terminated successfully",
+          "iterations": 7
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            0.7521206186172789,
+            0.11249999999999999
+          ],
+          "point": [
+            0.8,
+            1.6922007144600908,
+            0.1443538188749328
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.532891365761488,
+          "message": "Optimization terminated successfully",
+          "iterations": 9
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            0.43088693800637673,
+            0.11249999999999999
+          ],
+          "point": [
+            0.8,
+            1.692202335131943,
+            0.14435374235409854
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.532891365741449,
+          "message": "Optimization terminated successfully",
+          "iterations": 8
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            2.291584234446502,
+            0.015
+          ],
+          "point": [
+            0.8,
+            1.6921999058461898,
+            0.14435385705497095
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.532891365762262,
+          "message": "Optimization terminated successfully",
+          "iterations": 13
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            1.3128395758909412,
+            0.015
+          ],
+          "point": [
+            0.8,
+            1.6921993770536279,
+            0.14435388202296542
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.532891365761227,
+          "message": "Optimization terminated successfully",
+          "iterations": 9
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            2.291584234446502,
+            0.0
+          ],
+          "point": [
+            0.8,
+            1.692199223133836,
+            0.14435388929108994
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.532891365755162,
+          "message": "Optimization terminated successfully",
+          "iterations": 13
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            0.7521206186172789,
+            0.015
+          ],
+          "point": [
+            0.8,
+            1.6922010672298975,
+            0.14435380222965147
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.532891365626357,
+          "message": "Optimization terminated successfully",
+          "iterations": 10
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            1.3128395758909412,
+            0.0
+          ],
+          "point": [
+            0.8,
+            1.6922013342635915,
+            0.14435378961017908
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.532891365758312,
+          "message": "Optimization terminated successfully",
+          "iterations": 14
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            0.3,
+            0.1
+          ],
+          "point": [
+            0.8,
+            1.6921990381306389,
+            0.14435389802559886
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.532891365764309,
+          "message": "Optimization terminated successfully",
+          "iterations": 10
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            0.5,
+            0.05
+          ],
+          "point": [
+            0.8,
+            1.6922008955033332,
+            0.1443538103266361
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.532891365761994,
+          "message": "Optimization terminated successfully",
+          "iterations": 9
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            2.0,
+            0.16
+          ],
+          "point": [
+            0.8,
+            1.692200850879275,
+            0.1443538124338923
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.53289136575895,
+          "message": "Optimization terminated successfully",
+          "iterations": 10
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            0.1,
+            0.05
+          ],
+          "point": [
+            0.8,
+            0.1,
+            0.05
+          ],
+          "success": false,
+          "feasible": false,
+          "loss": null,
+          "message": "Positive directional derivative for linesearch",
+          "iterations": 5
+        }
+      ],
+      "global_search": null,
+      "seconds": 0.060052957967855036,
+      "selection": "fixed_rho"
+    },
+    {
+      "rho": 0.995,
+      "phi_pi": 113.83426440856653,
+      "phi_x": 21.088421657973587,
+      "kind": "current",
+      "window": 1,
+      "decay": 0.0,
+      "k_pi": 0.5691713220428332,
+      "k_x": 0.10544210828986803,
+      "inflation_sd": 2.235971115498183,
+      "output_gap_sd": 2.4659713031635566,
+      "rate_sd": 3.132691728873506,
+      "rate_change_sd": 1.411464416406234,
+      "loss": 11.276856446731408,
+      "output_weight": 1.0,
+      "rate_weight": 0.02,
+      "rate_sd_cap": 3.132691728848797,
+      "feasible": true,
+      "constraint_residual": 2.4708679546847634e-11,
+      "equilibrium_residual": 8.881784197001252e-16,
+      "spectral_radius": 0.95,
+      "stable_graph_condition": 2.0369988313834653,
+      "signal_mean_age": 0.0,
+      "total_inflation_filter_mean_age": 198.99999999999983,
+      "rho_max": 0.995,
+      "fixed_rho": null,
+      "impact_bounds": [
+        [
+          0.001,
+          4.0
+        ],
+        [
+          0.0,
+          0.6
+        ]
+      ],
+      "rho_at_upper_bound": true,
+      "impact_at_boundary": false,
+      "grid_feasible_count": 56,
+      "grid_best_loss": 11.664482536234399,
+      "converged_feasible_starts": 14,
+      "converged_loss_spread": 4.847873213975618e-10,
+      "invalid_evaluations": 1477,
+      "optimizer_outcomes": [
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.995,
+            0.43088693800637673,
+            0.11249999999999999
+          ],
+          "point": [
+            0.995,
+            0.5691713220428332,
+            0.10544210828986803
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 11.276856446731408,
+          "message": "Optimization terminated successfully",
+          "iterations": 6
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.95,
+            0.43088693800637673,
+            0.11249999999999999
+          ],
+          "point": [
+            0.995,
+            0.5691712459592724,
+            0.1054421288757017
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 11.27685644680741,
+          "message": "Optimization terminated successfully",
+          "iterations": 6
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.995,
+            0.2468534284910851,
+            0.11249999999999999
+          ],
+          "point": [
+            0.9949999999999992,
+            0.5691712263066846,
+            0.10544213420324149
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 11.276856446758076,
+          "message": "Optimization terminated successfully",
+          "iterations": 7
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.95,
+            0.2468534284910851,
+            0.11249999999999999
+          ],
+          "point": [
+            0.995,
+            0.5691712866519786,
+            0.10544211786679204
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 11.276856446758142,
+          "message": "Optimization terminated successfully",
+          "iterations": 7
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.995,
+            0.7521206186172789,
+            0.015
+          ],
+          "point": [
+            0.9949999999999946,
+            0.5691712925873694,
+            0.10544211625999074
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 11.27685644675813,
+          "message": "Optimization terminated successfully",
+          "iterations": 6
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.95,
+            0.7521206186172789,
+            0.015
+          ],
+          "point": [
+            0.995,
+            0.5691713227585272,
+            0.10544210809215179
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 11.276856446758341,
+          "message": "Optimization terminated successfully",
+          "iterations": 6
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.995,
+            0.43088693800637673,
+            0.015
+          ],
+          "point": [
+            0.9949999999999812,
+            0.5691712706491815,
+            0.10544212219909266
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 11.276856446757643,
+          "message": "Optimization terminated successfully",
+          "iterations": 7
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.95,
+            0.43088693800637673,
+            0.015
+          ],
+          "point": [
+            0.995,
+            0.5691712885010527,
+            0.10544211736622701
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 11.276856446758076,
+          "message": "Optimization terminated successfully",
+          "iterations": 7
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            0.43088693800637673,
+            0.015
+          ],
+          "point": [
+            0.995,
+            0.5691712307977757,
+            0.10544213298742011
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 11.27685644675815,
+          "message": "Optimization terminated successfully",
+          "iterations": 8
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            0.3,
+            0.1
+          ],
+          "point": [
+            0.9949999999999959,
+            0.5691711612077643,
+            0.10544215182108474
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 11.276856446795533,
+          "message": "Optimization terminated successfully",
+          "iterations": 7
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            0.5,
+            0.05
+          ],
+          "point": [
+            0.995,
+            0.569171233816821,
+            0.10544213217013107
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 11.276856446758039,
+          "message": "Optimization terminated successfully",
+          "iterations": 7
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            2.0,
+            0.16
+          ],
+          "point": [
+            0.99499999999995,
+            0.5691712716425789,
+            0.10544212193008684
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 11.276856446758373,
+          "message": "Optimization terminated successfully",
+          "iterations": 8
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.995,
+            0.1,
+            0.05
+          ],
+          "point": [
+            0.9949999999999998,
+            0.5691712933751286,
+            0.10544211604672919
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 11.276856446758126,
+          "message": "Optimization terminated successfully",
+          "iterations": 8
+        },
+        {
+          "origin": "differential_evolution_polish",
+          "start": [
+            0.9949999999813401,
+            0.5691723044437818,
+            0.1054418422811845
+          ],
+          "point": [
+            0.9949999999818656,
+            0.5691710133953084,
+            0.10544219179040118
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 11.276856447216195,
+          "message": "Optimization terminated successfully",
+          "iterations": 1
+        }
+      ],
+      "global_search": {
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 161,
+        "evaluations": 3252,
+        "point": [
+          0.9949999999813401,
+          0.5691723044437818,
+          0.1054418422811845
+        ],
+        "loss": 11.27685644725414
+      },
+      "seconds": 1.2451582080684602,
+      "selection": "joint"
+    },
+    {
+      "rho": 0.995,
+      "phi_pi": 347.5931789764937,
+      "phi_x": 31.156111948252608,
+      "kind": "rolling",
+      "window": 12,
+      "decay": 0.0,
+      "k_pi": 1.7379658948824699,
+      "k_x": 0.15578055974126317,
+      "inflation_sd": 2.0671875491490894,
+      "output_gap_sd": 2.2877127405135345,
+      "rate_sd": 3.132691728858176,
+      "rate_change_sd": 1.2560790381314881,
+      "loss": 9.703169095826095,
+      "output_weight": 1.0,
+      "rate_weight": 0.02,
+      "rate_sd_cap": 3.132691728848797,
+      "feasible": true,
+      "constraint_residual": 9.378720022823472e-12,
+      "equilibrium_residual": 2.1094237467877974e-15,
+      "spectral_radius": 0.95,
+      "stable_graph_condition": 2.7503154014543316,
+      "signal_mean_age": 5.5,
+      "total_inflation_filter_mean_age": 204.49999999999983,
+      "rho_max": 0.995,
+      "fixed_rho": null,
+      "impact_bounds": [
+        [
+          0.001,
+          4.0
+        ],
+        [
+          0.0,
+          0.6
+        ]
+      ],
+      "rho_at_upper_bound": true,
+      "impact_at_boundary": false,
+      "grid_feasible_count": 113,
+      "grid_best_loss": 10.273334383657417,
+      "converged_feasible_starts": 15,
+      "converged_loss_spread": 4.929567865019635e-11,
+      "invalid_evaluations": 262,
+      "optimizer_outcomes": [
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.995,
+            2.291584234446502,
+            0.11249999999999999
+          ],
+          "point": [
+            0.9949999999999803,
+            1.7379682827890774,
+            0.15578048067309402
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.703169095850788,
+          "message": "Optimization terminated successfully",
+          "iterations": 7
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.995,
+            1.3128395758909412,
+            0.11249999999999999
+          ],
+          "point": [
+            0.9949999999999962,
+            1.7379663251757764,
+            0.15578054549022097
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.703169095856854,
+          "message": "Optimization terminated successfully",
+          "iterations": 7
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.95,
+            2.291584234446502,
+            0.11249999999999999
+          ],
+          "point": [
+            0.9949999999999949,
+            1.7379650690416368,
+            0.1557805870840067
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.703169095839625,
+          "message": "Optimization terminated successfully",
+          "iterations": 7
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.95,
+            1.3128395758909412,
+            0.11249999999999999
+          ],
+          "point": [
+            0.9949999999999999,
+            1.7379646450835544,
+            0.15578060112252012
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.70316909583256,
+          "message": "Optimization terminated successfully",
+          "iterations": 7
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.995,
+            0.7521206186172789,
+            0.11249999999999999
+          ],
+          "point": [
+            0.995,
+            1.7379600014937968,
+            0.1557807548760794
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.703169095850821,
+          "message": "Optimization terminated successfully",
+          "iterations": 8
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            2.291584234446502,
+            0.11249999999999999
+          ],
+          "point": [
+            0.9949999999999833,
+            1.737961737402548,
+            0.15578069739880543
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.70316909583866,
+          "message": "Optimization terminated successfully",
+          "iterations": 6
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.95,
+            0.7521206186172789,
+            0.11249999999999999
+          ],
+          "point": [
+            0.995,
+            1.7379645199762375,
+            0.155780605263848
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.703169095841831,
+          "message": "Optimization terminated successfully",
+          "iterations": 8
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            1.3128395758909412,
+            0.11249999999999999
+          ],
+          "point": [
+            0.9949999999999817,
+            1.7379611984172123,
+            0.1557807152431167
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.703169095857968,
+          "message": "Optimization terminated successfully",
+          "iterations": 7
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.0,
+            4.0,
+            0.11249999999999999
+          ],
+          "point": [
+            0.995,
+            1.7379658948824699,
+            0.15578055974126317
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.703169095826095,
+          "message": "Optimization terminated successfully",
+          "iterations": 9
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.4,
+            4.0,
+            0.11249999999999999
+          ],
+          "point": [
+            0.9949999999960225,
+            1.7379686507557819,
+            0.15578046848992172
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.703169095858195,
+          "message": "Optimization terminated successfully",
+          "iterations": 9
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            0.3,
+            0.1
+          ],
+          "point": [
+            0.995,
+            1.7379642695644792,
+            0.15578061355125575
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.70316909587539,
+          "message": "Optimization terminated successfully",
+          "iterations": 9
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            0.5,
+            0.05
+          ],
+          "point": [
+            0.9949999999999893,
+            1.737964950141858,
+            0.15578059102117442
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.703169095837268,
+          "message": "Optimization terminated successfully",
+          "iterations": 9
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            2.0,
+            0.16
+          ],
+          "point": [
+            0.9949999999999601,
+            1.7379667901887947,
+            0.15578053009507642
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.703169095841917,
+          "message": "Optimization terminated successfully",
+          "iterations": 7
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.995,
+            0.1,
+            0.05
+          ],
+          "point": [
+            0.9949999999999998,
+            1.7379626071237313,
+            0.15578066860095055
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.703169095839836,
+          "message": "Optimization terminated successfully",
+          "iterations": 10
+        },
+        {
+          "origin": "differential_evolution_polish",
+          "start": [
+            0.994999998631606,
+            1.7379344701384727,
+            0.15578160023251517
+          ],
+          "point": [
+            0.995,
+            1.7379635607336426,
+            0.1557806370258894
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.703169095838275,
+          "message": "Optimization terminated successfully",
+          "iterations": 2
+        }
+      ],
+      "global_search": {
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 119,
+        "evaluations": 4788,
+        "point": [
+          0.994999998631606,
+          1.7379344701384727,
+          0.15578160023251517
+        ],
+        "loss": 9.703169100175083
+      },
+      "seconds": 2.659860832965933,
+      "selection": "joint"
+    },
+    {
+      "rho": 0.995,
+      "phi_pi": 304.7574764173106,
+      "phi_x": 30.806908103776227,
+      "kind": "geometric",
+      "window": 12,
+      "decay": 0.8461538461538461,
+      "k_pi": 1.5237873820865544,
+      "k_x": 0.15403454051888127,
+      "inflation_sd": 2.0445685455125986,
+      "output_gap_sd": 2.3009017502147926,
+      "rate_sd": 3.132691728933981,
+      "rate_change_sd": 1.2754912915946393,
+      "loss": 9.670684550811627,
+      "output_weight": 1.0,
+      "rate_weight": 0.02,
+      "rate_sd_cap": 3.132691728848797,
+      "feasible": true,
+      "constraint_residual": 8.518385996580946e-11,
+      "equilibrium_residual": 3.552713678800501e-15,
+      "spectral_radius": 0.95,
+      "stable_graph_condition": 4.742931555599746,
+      "signal_mean_age": 5.5,
+      "total_inflation_filter_mean_age": 204.49999999999983,
+      "rho_max": 0.995,
+      "fixed_rho": null,
+      "impact_bounds": [
+        [
+          0.001,
+          4.0
+        ],
+        [
+          0.0,
+          0.6
+        ]
+      ],
+      "rho_at_upper_bound": true,
+      "impact_at_boundary": false,
+      "grid_feasible_count": 99,
+      "grid_best_loss": 10.192380964664764,
+      "converged_feasible_starts": 15,
+      "converged_loss_spread": 1.2014389483283594e-10,
+      "invalid_evaluations": 257,
+      "optimizer_outcomes": [
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.995,
+            1.3128395758909412,
+            0.11249999999999999
+          ],
+          "point": [
+            0.995,
+            1.5237868762547628,
+            0.15403456542550167
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.670684550921727,
+          "message": "Optimization terminated successfully",
+          "iterations": 6
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.95,
+            1.3128395758909412,
+            0.11249999999999999
+          ],
+          "point": [
+            0.995,
+            1.5237868683367155,
+            0.15403456581484282
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.670684550927751,
+          "message": "Optimization terminated successfully",
+          "iterations": 6
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.995,
+            0.7521206186172789,
+            0.11249999999999999
+          ],
+          "point": [
+            0.9949999999999962,
+            1.5237871335100182,
+            0.15403455275320987
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.67068455090857,
+          "message": "Optimization terminated successfully",
+          "iterations": 6
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.95,
+            0.7521206186172789,
+            0.11249999999999999
+          ],
+          "point": [
+            0.995,
+            1.5237880451572048,
+            0.15403450783784445
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.67068455092762,
+          "message": "Optimization terminated successfully",
+          "iterations": 7
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            1.3128395758909412,
+            0.11249999999999999
+          ],
+          "point": [
+            0.995,
+            1.5237858264375146,
+            0.1540346171446796
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.670684550931771,
+          "message": "Optimization terminated successfully",
+          "iterations": 7
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.995,
+            0.43088693800637673,
+            0.11249999999999999
+          ],
+          "point": [
+            0.995,
+            1.5237864462153417,
+            0.15403458661114505
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.67068455092732,
+          "message": "Optimization terminated successfully",
+          "iterations": 6
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.95,
+            0.43088693800637673,
+            0.11249999999999999
+          ],
+          "point": [
+            0.9949999999999994,
+            1.523788850590041,
+            0.1540344681575913
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.670684550929005,
+          "message": "Optimization terminated successfully",
+          "iterations": 7
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            0.7521206186172789,
+            0.11249999999999999
+          ],
+          "point": [
+            0.995,
+            1.5237878307426571,
+            0.1540345184011584
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.670684550927367,
+          "message": "Optimization terminated successfully",
+          "iterations": 8
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.0,
+            4.0,
+            0.015
+          ],
+          "point": [
+            0.9949999999997835,
+            1.5237863340747788,
+            0.1540345921389202
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.670684550903378,
+          "message": "Optimization terminated successfully",
+          "iterations": 9
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.4,
+            2.291584234446502,
+            0.11249999999999999
+          ],
+          "point": [
+            0.995,
+            1.523787801512764,
+            0.15403451984103303
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.670684550928616,
+          "message": "Optimization terminated successfully",
+          "iterations": 7
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            0.3,
+            0.1
+          ],
+          "point": [
+            0.9949999999999991,
+            1.523788328757249,
+            0.1540344938661624
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.670684550927248,
+          "message": "Optimization terminated successfully",
+          "iterations": 10
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            0.5,
+            0.05
+          ],
+          "point": [
+            0.9949999999999969,
+            1.523788061059867,
+            0.1540345070578999
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.670684550899278,
+          "message": "Optimization terminated successfully",
+          "iterations": 9
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            2.0,
+            0.16
+          ],
+          "point": [
+            0.995,
+            1.5237870841973458,
+            0.15403455518031725
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.67068455092738,
+          "message": "Optimization terminated successfully",
+          "iterations": 7
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.995,
+            0.1,
+            0.05
+          ],
+          "point": [
+            0.9949999999999997,
+            1.523788638526066,
+            0.15403447861080913
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.67068455088227,
+          "message": "Optimization terminated successfully",
+          "iterations": 9
+        },
+        {
+          "origin": "differential_evolution_polish",
+          "start": [
+            0.9949999970140757,
+            1.523824260312734,
+            0.15403272321302064
+          ],
+          "point": [
+            0.995,
+            1.5237873820865544,
+            0.15403454051888127
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 9.670684550811627,
+          "message": "Optimization terminated successfully",
+          "iterations": 3
+        }
+      ],
+      "global_search": {
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 121,
+        "evaluations": 4195,
+        "point": [
+          0.9949999970140757,
+          1.523824260312734,
+          0.15403272321302064
+        ],
+        "loss": 9.670684564517178
+      },
+      "seconds": 1.001347167068161,
+      "selection": "joint"
+    },
+    {
+      "rho": 0.9047619047619048,
+      "phi_pi": 5.543992775465153,
+      "phi_x": 0.8786548462161322,
+      "kind": "current",
+      "window": 1,
+      "decay": 0.0,
+      "k_pi": 0.5279993119490621,
+      "k_x": 0.08368141392534592,
+      "inflation_sd": 2.356181381660251,
+      "output_gap_sd": 2.5676504011063535,
+      "rate_sd": 3.132691728876056,
+      "rate_change_sd": 1.4189711562838643,
+      "loss": 12.340694434947395,
+      "output_weight": 1.0,
+      "rate_weight": 0.02,
+      "rate_sd_cap": 3.132691728848797,
+      "feasible": true,
+      "constraint_residual": 2.7258639789806693e-11,
+      "equilibrium_residual": 3.3306690738754696e-16,
+      "spectral_radius": 0.95,
+      "stable_graph_condition": 1.9318526705862122,
+      "signal_mean_age": 0.0,
+      "total_inflation_filter_mean_age": 9.5,
+      "rho_max": 0.995,
+      "fixed_rho": 0.9047619047619048,
+      "impact_bounds": [
+        [
+          0.001,
+          4.0
+        ],
+        [
+          0.0,
+          0.6
+        ]
+      ],
+      "rho_at_upper_bound": false,
+      "impact_at_boundary": false,
+      "grid_feasible_count": 10,
+      "grid_best_loss": 14.372008321018724,
+      "converged_feasible_starts": 12,
+      "converged_loss_spread": 4.766675942846632e-11,
+      "invalid_evaluations": 50,
+      "optimizer_outcomes": [
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.9047619047619048,
+            0.2468534284910851,
+            0.11249999999999999
+          ],
+          "point": [
+            0.9047619047619048,
+            0.5279993150839675,
+            0.08368141302292884
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 12.34069443499382,
+          "message": "Optimization terminated successfully",
+          "iterations": 6
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.9047619047619048,
+            0.43088693800637673,
+            0.015
+          ],
+          "point": [
+            0.9047619047619048,
+            0.5279993076236476,
+            0.08368141516065088
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 12.340694434995061,
+          "message": "Optimization terminated successfully",
+          "iterations": 8
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.9047619047619048,
+            0.7521206186172789,
+            0.0
+          ],
+          "point": [
+            0.9047619047619048,
+            0.5279992882987814,
+            0.08368142069924586
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 12.340694434985373,
+          "message": "Optimization terminated successfully",
+          "iterations": 7
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.9047619047619048,
+            0.43088693800637673,
+            0.0
+          ],
+          "point": [
+            0.9047619047619048,
+            0.5279992949594023,
+            0.08368141878975964
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 12.340694434994669,
+          "message": "Optimization terminated successfully",
+          "iterations": 8
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.9047619047619048,
+            0.2468534284910851,
+            0.015
+          ],
+          "point": [
+            0.9047619047619048,
+            0.5279992782905764,
+            0.08368142356639073
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 12.340694434994598,
+          "message": "Optimization terminated successfully",
+          "iterations": 8
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.9047619047619048,
+            0.1414213562373095,
+            0.11249999999999999
+          ],
+          "point": [
+            0.9047619047619048,
+            0.5279992690832831,
+            0.08368142620509397
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 12.340694434991734,
+          "message": "Optimization terminated successfully",
+          "iterations": 6
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.9047619047619048,
+            0.2468534284910851,
+            0.0
+          ],
+          "point": [
+            0.9047619047619048,
+            0.5279993119490621,
+            0.08368141392534592
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 12.340694434947395,
+          "message": "Optimization terminated successfully",
+          "iterations": 9
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.9047619047619048,
+            0.08101973759186526,
+            0.11249999999999999
+          ],
+          "point": [
+            0.9047619047619048,
+            0.5279992726592004,
+            0.08368142518012336
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 12.340694434994615,
+          "message": "Optimization terminated successfully",
+          "iterations": 6
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.9047619047619048,
+            0.3,
+            0.1
+          ],
+          "point": [
+            0.9047619047619048,
+            0.5279992962243938,
+            0.08368141842826424
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 12.340694434983273,
+          "message": "Optimization terminated successfully",
+          "iterations": 6
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.9047619047619048,
+            0.5,
+            0.05
+          ],
+          "point": [
+            0.9047619047619048,
+            0.5279992759060875,
+            0.08368142424965501
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 12.340694434995022,
+          "message": "Optimization terminated successfully",
+          "iterations": 7
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.9047619047619048,
+            2.0,
+            0.16
+          ],
+          "point": [
+            0.9047619047619048,
+            0.5279995329971178,
+            0.083681350578308
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 12.340694434987633,
+          "message": "Optimization terminated successfully",
+          "iterations": 14
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.9047619047619048,
+            0.1,
+            0.05
+          ],
+          "point": [
+            0.9047619047619048,
+            0.5279993029966147,
+            0.08368141648676049
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 12.340694434992946,
+          "message": "Optimization terminated successfully",
+          "iterations": 7
+        }
+      ],
+      "global_search": null,
+      "seconds": 0.04645779193378985,
+      "selection": "matched_total_age"
+    },
+    {
+      "rho": 0.8,
+      "phi_pi": 10.392450165173967,
+      "phi_x": 0.804726540590091,
+      "kind": "rolling",
+      "window": 12,
+      "decay": 0.0,
+      "k_pi": 2.078490033034793,
+      "k_x": 0.16094530811801816,
+      "inflation_sd": 2.0344934346485206,
+      "output_gap_sd": 2.447333624474786,
+      "rate_sd": 3.1326917288648906,
+      "rate_change_sd": 1.4321680188111787,
+      "loss": 10.324880554474797,
+      "output_weight": 1.0,
+      "rate_weight": 0.02,
+      "rate_sd_cap": 3.132691728848797,
+      "feasible": true,
+      "constraint_residual": 1.609334887575642e-11,
+      "equilibrium_residual": 1.9984014443252818e-15,
+      "spectral_radius": 0.95,
+      "stable_graph_condition": 2.5193285178708904,
+      "signal_mean_age": 5.5,
+      "total_inflation_filter_mean_age": 9.5,
+      "rho_max": 0.995,
+      "fixed_rho": 0.8,
+      "impact_bounds": [
+        [
+          0.001,
+          4.0
+        ],
+        [
+          0.0,
+          0.6
+        ]
+      ],
+      "rho_at_upper_bound": false,
+      "impact_at_boundary": false,
+      "grid_feasible_count": 17,
+      "grid_best_loss": 11.031671610712047,
+      "converged_feasible_starts": 11,
+      "converged_loss_spread": 4.0106584719978855e-11,
+      "invalid_evaluations": 60,
+      "optimizer_outcomes": [
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            2.291584234446502,
+            0.11249999999999999
+          ],
+          "point": [
+            0.8,
+            2.078497632158907,
+            0.16094510540963297
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.324880554498366,
+          "message": "Optimization terminated successfully",
+          "iterations": 7
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            1.3128395758909412,
+            0.11249999999999999
+          ],
+          "point": [
+            0.8,
+            2.0784931080211937,
+            0.1609452260902389
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.324880554499337,
+          "message": "Optimization terminated successfully",
+          "iterations": 9
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            0.7521206186172789,
+            0.11249999999999999
+          ],
+          "point": [
+            0.8,
+            2.0784938723054367,
+            0.16094520570252585
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.324880554504517,
+          "message": "Optimization terminated successfully",
+          "iterations": 9
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            0.43088693800637673,
+            0.11249999999999999
+          ],
+          "point": [
+            0.8,
+            2.078490033034793,
+            0.16094530811801816
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.324880554474797,
+          "message": "Optimization terminated successfully",
+          "iterations": 9
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            2.291584234446502,
+            0.015
+          ],
+          "point": [
+            0.8,
+            2.078493303242989,
+            0.16094522088432012
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.324880554480831,
+          "message": "Optimization terminated successfully",
+          "iterations": 11
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            4.0,
+            0.015
+          ],
+          "point": [
+            0.8,
+            2.078492854934751,
+            0.16094523284287687
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.324880554481645,
+          "message": "Optimization terminated successfully",
+          "iterations": 12
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            1.3128395758909412,
+            0.015
+          ],
+          "point": [
+            0.8,
+            2.0784933112184096,
+            0.16094522066858838
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.324880554514904,
+          "message": "Optimization terminated successfully",
+          "iterations": 13
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            4.0,
+            0.0
+          ],
+          "point": [
+            0.8,
+            2.078493154348087,
+            0.1609452248544768
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.32488055449927,
+          "message": "Optimization terminated successfully",
+          "iterations": 18
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            0.3,
+            0.1
+          ],
+          "point": [
+            0.8,
+            2.078492264684561,
+            0.1609452485863974
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.324880554497994,
+          "message": "Optimization terminated successfully",
+          "iterations": 10
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            0.5,
+            0.05
+          ],
+          "point": [
+            0.8,
+            2.078493055581503,
+            0.16094522748909987
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.324880554498977,
+          "message": "Optimization terminated successfully",
+          "iterations": 9
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            2.0,
+            0.16
+          ],
+          "point": [
+            0.8,
+            2.0784952453641683,
+            0.16094516907715198
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.324880554494868,
+          "message": "Optimization terminated successfully",
+          "iterations": 6
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            0.1,
+            0.05
+          ],
+          "point": [
+            0.8,
+            0.1,
+            0.05
+          ],
+          "success": false,
+          "feasible": false,
+          "loss": null,
+          "message": "Positive directional derivative for linesearch",
+          "iterations": 5
+        }
+      ],
+      "global_search": null,
+      "seconds": 0.16212141700088978,
+      "selection": "matched_total_age"
+    },
+    {
+      "rho": 0.8,
+      "phi_pi": 8.461005336149489,
+      "phi_x": 0.7217690111482575,
+      "kind": "geometric",
+      "window": 12,
+      "decay": 0.8461538461538461,
+      "k_pi": 1.6922010672298975,
+      "k_x": 0.14435380222965147,
+      "inflation_sd": 2.0648538031763137,
+      "output_gap_sd": 2.4643447380117514,
+      "rate_sd": 3.132691728916701,
+      "rate_change_sd": 1.38675447018317,
+      "loss": 10.532891365626357,
+      "output_weight": 1.0,
+      "rate_weight": 0.02,
+      "rate_sd_cap": 3.132691728848797,
+      "feasible": true,
+      "constraint_residual": 6.790390472133367e-11,
+      "equilibrium_residual": 3.552713678800501e-15,
+      "spectral_radius": 0.95,
+      "stable_graph_condition": 4.74370662432457,
+      "signal_mean_age": 5.5,
+      "total_inflation_filter_mean_age": 9.5,
+      "rho_max": 0.995,
+      "fixed_rho": 0.8,
+      "impact_bounds": [
+        [
+          0.001,
+          4.0
+        ],
+        [
+          0.0,
+          0.6
+        ]
+      ],
+      "rho_at_upper_bound": false,
+      "impact_at_boundary": false,
+      "grid_feasible_count": 14,
+      "grid_best_loss": 11.248826138958377,
+      "converged_feasible_starts": 11,
+      "converged_loss_spread": 1.3795187214782345e-10,
+      "invalid_evaluations": 62,
+      "optimizer_outcomes": [
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            1.3128395758909412,
+            0.11249999999999999
+          ],
+          "point": [
+            0.8,
+            1.6922015983269554,
+            0.1443537771418285
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.532891365760563,
+          "message": "Optimization terminated successfully",
+          "iterations": 7
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            0.7521206186172789,
+            0.11249999999999999
+          ],
+          "point": [
+            0.8,
+            1.6922007144600908,
+            0.1443538188749328
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.532891365761488,
+          "message": "Optimization terminated successfully",
+          "iterations": 9
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            0.43088693800637673,
+            0.11249999999999999
+          ],
+          "point": [
+            0.8,
+            1.692202335131943,
+            0.14435374235409854
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.532891365741449,
+          "message": "Optimization terminated successfully",
+          "iterations": 8
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            2.291584234446502,
+            0.015
+          ],
+          "point": [
+            0.8,
+            1.6921999058461898,
+            0.14435385705497095
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.532891365762262,
+          "message": "Optimization terminated successfully",
+          "iterations": 13
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            1.3128395758909412,
+            0.015
+          ],
+          "point": [
+            0.8,
+            1.6921993770536279,
+            0.14435388202296542
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.532891365761227,
+          "message": "Optimization terminated successfully",
+          "iterations": 9
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            2.291584234446502,
+            0.0
+          ],
+          "point": [
+            0.8,
+            1.692199223133836,
+            0.14435388929108994
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.532891365755162,
+          "message": "Optimization terminated successfully",
+          "iterations": 13
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            0.7521206186172789,
+            0.015
+          ],
+          "point": [
+            0.8,
+            1.6922010672298975,
+            0.14435380222965147
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.532891365626357,
+          "message": "Optimization terminated successfully",
+          "iterations": 10
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            1.3128395758909412,
+            0.0
+          ],
+          "point": [
+            0.8,
+            1.6922013342635915,
+            0.14435378961017908
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.532891365758312,
+          "message": "Optimization terminated successfully",
+          "iterations": 14
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            0.3,
+            0.1
+          ],
+          "point": [
+            0.8,
+            1.6921990381306389,
+            0.14435389802559886
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.532891365764309,
+          "message": "Optimization terminated successfully",
+          "iterations": 10
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            0.5,
+            0.05
+          ],
+          "point": [
+            0.8,
+            1.6922008955033332,
+            0.1443538103266361
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.532891365761994,
+          "message": "Optimization terminated successfully",
+          "iterations": 9
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            2.0,
+            0.16
+          ],
+          "point": [
+            0.8,
+            1.692200850879275,
+            0.1443538124338923
+          ],
+          "success": true,
+          "feasible": true,
+          "loss": 10.53289136575895,
+          "message": "Optimization terminated successfully",
+          "iterations": 10
+        },
+        {
+          "origin": "deterministic_multistart",
+          "start": [
+            0.8,
+            0.1,
+            0.05
+          ],
+          "point": [
+            0.8,
+            0.1,
+            0.05
+          ],
+          "success": false,
+          "feasible": false,
+          "loss": null,
+          "message": "Positive directional derivative for linesearch",
+          "iterations": 5
+        }
+      ],
+      "global_search": null,
+      "seconds": 0.062320707947947085,
+      "selection": "matched_total_age"
+    }
+  ]
+}

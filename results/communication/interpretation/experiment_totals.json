@@ -1,0 +1,10 @@
+{
+  "direct_judgments": 2400,
+  "unique_direct_messages": 100,
+  "extraction_messages": 112,
+  "symbolic_judgments": 1344,
+  "exact_extractions": 112,
+  "api_calls": 336,
+  "api_recorded_or_estimated_cost_usd": 2.01759025,
+  "warning": "OpenAI cost uses configured per-token estimates; OpenRouter reports provider cost. Questions within a message are clustered, not independent respondents."
+}

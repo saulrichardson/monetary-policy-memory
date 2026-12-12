@@ -1,0 +1,37 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.toc
+tmp/
+
+# Raw FOMC HTML cache (rebuildable: uv run python -m communication_beliefs.corpus)
+data/communication/raw/
+
+# Re-downloadable historical source files; curated text/provenance are tracked.
+data/communication/history/raw/*.html
+data/communication/history/raw/*.pdf
+data/communication/history/raw/*.part
+data/communication/history/raw/*.bin
+data/communication/history/raw/metadata.csv
+results/communication/history/*.log
+
+# Generated final release and environment-independent run logs.
+deliverables/communication/repository/
+deliverables/communication/final_repository.zip
+results/communication/release/*.log
+results/communication/release/*.pstats
+deliverables/communication/release_manifest.json
+
+paper/communication/graded_commit.tex
+
+.env*
+.DS_Store
+data/communication/surveys/*.csv
+paper/*_table.tex

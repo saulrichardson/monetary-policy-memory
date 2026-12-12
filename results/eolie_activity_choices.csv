@@ -1,0 +1,4 @@
+selection,policy_id,rho,phi_pi,phi_x,kind,window,decay,central_loss,max_rate_sd,budget_violations,worst_feasible_comparator_excess_percent,mean_feasible_comparator_excess_percent,central_cost_vs_central_choice_percent
+central_calibration,172,0.8,12.0,0.75,rolling,12,0.0,10.394253180603835,3.317609284966344,2,11.958428176865187,2.257513781580467,0.0
+minimax_regret,156,0.8,8.0,0.75,rolling,12,0.0,10.665088241100388,3.0937460985136553,0,10.606844356961753,4.559395764393903,2.605623086052433
+current_only_minimax,8,0.8,1.5,0.0,current,1,0.0,21.14012811273624,3.115248144467992,0,164.6894697709422,116.377135874341,103.38284766994815

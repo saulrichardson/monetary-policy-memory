@@ -1,0 +1,24 @@
+[
+  {
+    "date": "20130320",
+    "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20130320.pdf",
+    "pdf_sha256": "c2ffda9e5d0cfa0b966c6289accdc6db9344ed4f2f895d7cbc0a7aa53381507d",
+    "matches": [
+      {
+        "page": 4,
+        "passage": "e, as I have on other occasions, that the economic conditions provided in this forward guidance are thresholds, not triggers. Crossing one or more of these thresholds will not lead automatically to an increase in rates. Rather, the Committee will assess at that time whether the outlook justifies raising its target for the federal funds rate. This guidance will help market participants assess how the Federal Reserve\u2019s interest rate policy is likely to respond to economic developments, but its broader purpose is to assure households and businesses that monetary policy will continue to support th"
+      }
+    ]
+  },
+  {
+    "date": "20210127",
+    "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20210127.pdf",
+    "pdf_sha256": "b18b32b8b8f2499d40fc1f44158e6c8b7cde831b05c7b82bd0ebcb9e0d27c237",
+    "matches": [
+      {
+        "page": 11,
+        "passage": "ing persistently below 2 percent, we\u2019d like to see it run moderately above 2 percent for some time. We have not adopted a formula. We\u2019re not going to adopt a formula. We\u2019re going to\u2014we, we use policy rules and formulas in everything we do, consult them constantly, but we don\u2019t set policy by them. We don\u2019t do that. And so we\u2019re going to preserve an element of judgment. And, again, we\u2019ll seek inflation moderately above 2 percent for some time. And we\u2019ll, we\u2019ll show what that means when we get inflation above 2 percent. The, the way to achieve credibility on that is to actually do it. And so that"
+      }
+    ]
+  }
+]

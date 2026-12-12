@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "max_reconstruction_error": 3.552713678800501e-15,
+  "nominal_rule_cap_breaches": [
+    {
+      "scenario": "profile_productivity_lower",
+      "rate_sd": 3.2533347613260877
+    },
+    {
+      "scenario": "profile_spending_upper",
+      "rate_sd": 3.162038150416769
+    }
+  ],
+  "selected_policy_rows": 39,
+  "robust_scenarios": 8
+}

@@ -1,0 +1,13 @@
+{
+  "full_test_suite": "267 passed",
+  "targeted_history_tests": "4 passed",
+  "lint": "passed",
+  "type_check": "passed",
+  "offline_replay": "passed; no network or API calls",
+  "pdf_pages": 15,
+  "main_text_pages": 8,
+  "pdf_sha256": "9d82330879328b913d4ab2ffb630113b0891220cf106099a208ba64f8ff93cb2",
+  "focused_report_comparisons": 90,
+  "focused_response_count": 90,
+  "focused_years": 45
+}

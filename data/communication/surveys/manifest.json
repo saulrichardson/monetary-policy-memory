@@ -1,0 +1,20 @@
+[
+  {
+    "series": "MICH",
+    "description": "University of Michigan median expected inflation, next 12 months, monthly",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MICH",
+    "file": "MICH.csv",
+    "sha256": "d203c6be3f402002ad297560dcb55f0b90f5988b2f524a7c22d3138942e18810",
+    "bytes": 8817,
+    "acquired_date": "2026-12-10"
+  },
+  {
+    "series": "SPF median CPI",
+    "description": "Survey of Professional Forecasters median quarterly CPI inflation forecasts (CPI3-CPI6 are the next four quarters); converted from the first sheet of median_cpi_level.xlsx to CSV without changes",
+    "url": "https://www.philadelphiafed.org/-/media/frbp/assets/surveys-and-data/survey-of-professional-forecasters/data-files/files/median_cpi_level.xlsx",
+    "file": "spf_median_cpi_level.csv",
+    "sha256": "4de3003a0722ffed4ee28d53ef9232cbc62d8ce03f055aaefb23e88c45295c2f",
+    "bytes": 12920,
+    "acquired_date": "2026-12-10"
+  }
+]

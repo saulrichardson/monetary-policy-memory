@@ -1,0 +1,10 @@
+feature,n,full,first1500
+quantified_objective,47,38,35
+qualitative_objective,47,47,47
+economic_outlook,47,39,39
+state_contingent_action,47,43,40
+numerical_action_threshold,47,8,8
+calendar_guidance,47,14,12
+past_miss_compensation,47,7,6
+explicit_discretion,47,44,41
+fully_numerical_rule,47,1,0

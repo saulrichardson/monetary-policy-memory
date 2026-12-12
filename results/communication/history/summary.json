@@ -1,0 +1,156 @@
+{
+  "scored_documents": 315,
+  "coverage_by_channel": {
+    "fomc_statements": 242,
+    "longer_run_goals": 13,
+    "monetary_policy_reports": 45,
+    "press_conferences": 15
+  },
+  "controls_correct": 32,
+  "controls_n": 32,
+  "pair_results": [
+    {
+      "feature": "new_action_condition",
+      "n": 15,
+      "both_positive": 0,
+      "either_positive": 13,
+      "both_positive_verbatim": 0,
+      "agreement": 0.13333333333333333
+    },
+    {
+      "feature": "clarifies_threshold_not_trigger",
+      "n": 15,
+      "both_positive": 1,
+      "either_positive": 5,
+      "both_positive_verbatim": 1,
+      "agreement": 0.7333333333333333
+    },
+    {
+      "feature": "reserves_discretion",
+      "n": 15,
+      "both_positive": 0,
+      "either_positive": 15,
+      "both_positive_verbatim": 0,
+      "agreement": 0.0
+    },
+    {
+      "feature": "specifies_memory_horizon",
+      "n": 15,
+      "both_positive": 0,
+      "either_positive": 0,
+      "both_positive_verbatim": 0,
+      "agreement": 1.0
+    },
+    {
+      "feature": "commits_to_numerical_rule",
+      "n": 15,
+      "both_positive": 0,
+      "either_positive": 0,
+      "both_positive_verbatim": 0,
+      "agreement": 1.0
+    }
+  ],
+  "agreement": [
+    {
+      "feature": "quantified_objective",
+      "n": 47,
+      "raw_agreement": 1.0
+    },
+    {
+      "feature": "qualitative_objective",
+      "n": 47,
+      "raw_agreement": 1.0
+    },
+    {
+      "feature": "economic_outlook",
+      "n": 47,
+      "raw_agreement": 0.9787234042553191
+    },
+    {
+      "feature": "state_contingent_action",
+      "n": 47,
+      "raw_agreement": 0.851063829787234
+    },
+    {
+      "feature": "numerical_action_threshold",
+      "n": 47,
+      "raw_agreement": 0.8936170212765957
+    },
+    {
+      "feature": "calendar_guidance",
+      "n": 47,
+      "raw_agreement": 0.8297872340425532
+    },
+    {
+      "feature": "past_miss_compensation",
+      "n": 47,
+      "raw_agreement": 0.9787234042553191
+    },
+    {
+      "feature": "explicit_discretion",
+      "n": 47,
+      "raw_agreement": 0.9148936170212766
+    },
+    {
+      "feature": "fully_numerical_rule",
+      "n": 47,
+      "raw_agreement": 0.9787234042553191
+    }
+  ],
+  "word_budget": [
+    {
+      "feature": "quantified_objective",
+      "n": 47,
+      "full": 38,
+      "first1500": 35
+    },
+    {
+      "feature": "qualitative_objective",
+      "n": 47,
+      "full": 47,
+      "first1500": 47
+    },
+    {
+      "feature": "economic_outlook",
+      "n": 47,
+      "full": 39,
+      "first1500": 39
+    },
+    {
+      "feature": "state_contingent_action",
+      "n": 47,
+      "full": 43,
+      "first1500": 40
+    },
+    {
+      "feature": "numerical_action_threshold",
+      "n": 47,
+      "full": 8,
+      "first1500": 8
+    },
+    {
+      "feature": "calendar_guidance",
+      "n": 47,
+      "full": 14,
+      "first1500": 12
+    },
+    {
+      "feature": "past_miss_compensation",
+      "n": 47,
+      "full": 7,
+      "first1500": 6
+    },
+    {
+      "feature": "explicit_discretion",
+      "n": 47,
+      "full": 44,
+      "first1500": 41
+    },
+    {
+      "feature": "fully_numerical_rule",
+      "n": 47,
+      "full": 1,
+      "first1500": 0
+    }
+  ]
+}

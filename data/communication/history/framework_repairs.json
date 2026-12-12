@@ -1,0 +1,51 @@
+[
+  {
+    "doc_id": "longer_run_goals_20180131",
+    "announcement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180131b.htm",
+    "pdf_url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC_LongerRunGoals_201701.pdf",
+    "original_words": 131,
+    "replacement_words": 575,
+    "pdf_sha256": "480694b20cafbc06bc3e360e349a992d8951f0512f4cac2794918bff5323e037"
+  },
+  {
+    "doc_id": "longer_run_goals_20210127",
+    "announcement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210127b.htm",
+    "pdf_url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC_LongerRunGoals_202101.pdf",
+    "original_words": 104,
+    "replacement_words": 723,
+    "pdf_sha256": "4f036d80eeb851b62a20e90c4d220e1b83aa8a7422ee988123825bbeaefd7996"
+  },
+  {
+    "doc_id": "longer_run_goals_20220126",
+    "announcement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220126b.htm",
+    "pdf_url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC_LongerRunGoals_202201.pdf",
+    "original_words": 93,
+    "replacement_words": 718,
+    "pdf_sha256": "713ccc1cb86e7db350a14693cb2945fb6bb9636650e734d4cdebfcf879d5cc0c"
+  },
+  {
+    "doc_id": "longer_run_goals_20230201",
+    "announcement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230201b.htm",
+    "pdf_url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC_LongerRunGoals_202301.pdf",
+    "original_words": 106,
+    "replacement_words": 709,
+    "pdf_sha256": "625f9cf4a995c92470f71b715a11490a8b4079477eb31245a9f0d840dda2e069"
+  },
+  {
+    "doc_id": "longer_run_goals_20240131",
+    "announcement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240131b.htm",
+    "pdf_url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC_LongerRunGoals_202401.pdf",
+    "original_words": 105,
+    "replacement_words": 692,
+    "pdf_sha256": "23ea31c9e84ce7b219f5bfe896a76cee05e13fe4571c72744377a2569cf2b208"
+  },
+  {
+    "doc_id": "longer_run_goals_20250822",
+    "announcement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250822a.htm",
+    "pdf_url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC_LongerRunGoals_202508.pdf",
+    "original_words": 223,
+    "replacement_words": 658,
+    "pdf_sha256": "c35d1c70bddf072862b618d71b8ad9844a4521648a810bc004c1d41cb2aef116",
+    "note": "Use dated August 2025 archive, not mutable current framework PDF."
+  }
+]

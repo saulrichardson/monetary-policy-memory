@@ -1,0 +1,11 @@
+model,variant,mean,sum,count
+gemini38f,missing_duration,1.0,48,48
+gemini38f,no_message,1.0,48,48
+gemini38f,plain,1.0,48,48
+gemini38f,technical,1.0,48,48
+gemini38f,worked_example,1.0,48,48
+gpt54,missing_duration,1.0,48,48
+gpt54,no_message,1.0,48,48
+gpt54,plain,0.9791666666666666,47,48
+gpt54,technical,1.0,48,48
+gpt54,worked_example,1.0,48,48

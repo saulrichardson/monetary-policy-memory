@@ -1,0 +1,18 @@
+{
+  "classifications": 90,
+  "valid_classifications": 90,
+  "years_scored_by_both": 45,
+  "counts": {
+    "inflation_target": {
+      "both_absent": 32,
+      "both_present": 13,
+      "unscored": 2
+    },
+    "money_target": {
+      "both_absent": 23,
+      "both_present": 22,
+      "unscored": 2
+    }
+  },
+  "positive_quote_failures": 11
+}

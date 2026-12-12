@@ -1,0 +1,5 @@
+region,lam,lam_i,points,feasible_points,fading_vs_current_min_pct,median_pct,max_pct,current_loss_median
+"households (surveys, lab without projections)",0.0-0.3,0.0-0.3,1,1,1.7612578062653483e-10,1.7612578062653483e-10,1.7612578062653483e-10,25.386366288008674
+told directly / lab with outcome projections,0.3-0.6,0.0-0.3,9,4,-24.65686449829133,-21.83819678815656,-21.101137014370174,28.88067795212529
+professional forecasters and markets,0.8-1.0,0.8-1.0,9,9,-16.8650913149772,-9.80814580510655,-1.0381458783896957,13.065729984964532
+baseline rational-expectations benchmark,1.0-1.0,1.0-1.0,1,1,-16.8650913149772,-16.8650913149772,-16.8650913149772,11.235496906623434

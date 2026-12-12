@@ -1,0 +1,6 @@
+feature,n,both_positive,either_positive,both_positive_verbatim,agreement
+new_action_condition,15,0,13,0,0.13333333333333333
+clarifies_threshold_not_trigger,15,1,5,1,0.7333333333333333
+reserves_discretion,15,0,15,0,0.0
+specifies_memory_horizon,15,0,0,0,1.0
+commits_to_numerical_rule,15,0,0,0,1.0

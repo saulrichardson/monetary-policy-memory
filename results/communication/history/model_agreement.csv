@@ -1,0 +1,10 @@
+feature,n,raw_agreement
+quantified_objective,47,1.0
+qualitative_objective,47,1.0
+economic_outlook,47,0.9787234042553191
+state_contingent_action,47,0.851063829787234
+numerical_action_threshold,47,0.8936170212765957
+calendar_guidance,47,0.8297872340425532
+past_miss_compensation,47,0.9787234042553191
+explicit_discretion,47,0.9148936170212766
+fully_numerical_rule,47,0.9787234042553191

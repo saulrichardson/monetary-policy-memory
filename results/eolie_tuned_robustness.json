@@ -1,0 +1,141 @@
+{
+  "rate_sd_cap": 3.132691728848797,
+  "calvo_scenarios": [
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9
+  ],
+  "meaning": "Exact finite-menu minimax-regret selection; rho=1 is the increment-rule closure. The same rate-SD cap must hold in every scenario.",
+  "impact_bounds": [
+    [
+      0.001,
+      4.0
+    ],
+    [
+      0.0,
+      0.6
+    ]
+  ],
+  "rhos": [
+    0.0,
+    0.4,
+    0.8,
+    0.9,
+    0.95,
+    0.98,
+    0.995,
+    1.0
+  ],
+  "menus": [
+    {
+      "menu": "coarse",
+      "menu_count": 2914,
+      "all_scenario_feasible_count": 790,
+      "oracle_losses": [
+        14.061296771732632,
+        11.850690091665655,
+        9.655107041455734,
+        7.7557101599301195,
+        5.726817423333269
+      ]
+    },
+    {
+      "menu": "finer",
+      "menu_count": 56314,
+      "all_scenario_feasible_count": 20125,
+      "oracle_losses": [
+        13.590783633358493,
+        11.631731217271865,
+        9.655107041455734,
+        7.471729054706974,
+        5.354368701422455
+      ]
+    }
+  ],
+  "input_sha256": {
+    "eolie_tuned_selected.json": "83bb2db9c1216c49f698bf7957c685e604fb4eca5466382d43126b958e818f7f",
+    "eolie_mechanism_closure.json": "9d2c9f87263e2b8b340b45a90909b5821c5de9a7d633d5a06c73d39aeda2b71e"
+  },
+  "selected": [
+    {
+      "menu": "coarse",
+      "selection": "nominal",
+      "policy_id": 36760,
+      "kind": "geometric",
+      "rho": 1.0,
+      "k_pi": 1.5229999711552025,
+      "k_x": 0.15428922677321685,
+      "window": 12,
+      "decay": 0.8461538461538461,
+      "phi_pi": null,
+      "phi_x": null,
+      "rate_sd_cap": 3.132691728848797,
+      "central_loss": 9.655107041455734,
+      "central_cost_percent": 0.0,
+      "worst_excess_loss_percent": 6.449933640773731,
+      "max_rate_sd": 3.293660567341958,
+      "budget_violations": 2
+    },
+    {
+      "menu": "coarse",
+      "selection": "minimax_regret",
+      "policy_id": 55466,
+      "kind": "rolling",
+      "rho": 1.0,
+      "k_pi": 1.5,
+      "k_x": 0.15,
+      "window": 12,
+      "decay": 0.0,
+      "phi_pi": null,
+      "phi_x": null,
+      "rate_sd_cap": 3.132691728848797,
+      "central_loss": 9.820959853214532,
+      "central_cost_percent": 1.7177728951805804,
+      "worst_excess_loss_percent": 10.753812707050159,
+      "max_rate_sd": 3.1299554030951207,
+      "budget_violations": 0
+    },
+    {
+      "menu": "finer",
+      "selection": "nominal",
+      "policy_id": 36760,
+      "kind": "geometric",
+      "rho": 1.0,
+      "k_pi": 1.5229999711552025,
+      "k_x": 0.15428922677321685,
+      "window": 12,
+      "decay": 0.8461538461538461,
+      "phi_pi": null,
+      "phi_x": null,
+      "rate_sd_cap": 3.132691728848797,
+      "central_loss": 9.655107041455734,
+      "central_cost_percent": 0.0,
+      "worst_excess_loss_percent": 13.854567864312429,
+      "max_rate_sd": 3.293660567341958,
+      "budget_violations": 2
+    },
+    {
+      "menu": "finer",
+      "selection": "minimax_regret",
+      "policy_id": 36419,
+      "kind": "geometric",
+      "rho": 1.0,
+      "k_pi": 1.2000000000000002,
+      "k_x": 0.15,
+      "window": 12,
+      "decay": 0.8461538461538461,
+      "phi_pi": null,
+      "phi_x": null,
+      "rate_sd_cap": 3.132691728848797,
+      "central_loss": 9.881429195510467,
+      "central_cost_percent": 2.3440667522688585,
+      "worst_excess_loss_percent": 12.881061133144023,
+      "max_rate_sd": 3.1155401944835006,
+      "budget_violations": 0
+    }
+  ],
+  "invalid_cases": 30469,
+  "seconds": 47.67352887499146
+}

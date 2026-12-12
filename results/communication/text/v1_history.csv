@@ -1,0 +1,51 @@
+model,episode,expected,instances,recall_instances,groups,groups_all_hit,recall_groups,ci_lo,ci_hi,first_ref,last_ref,first_model,last_model,positives_not_phrase_matched,statements_positive_outside_window
+gpt54,considerable_period,"{""b_type"": [""qualitative_duration""]}",4,1.0,2,2.0,1.0,0.34237195288961925,1.0,2003-08-12,2003-12-09,,,,
+gpt54,extended_period,"{""b_type"": [""qualitative_duration""]}",19,1.0,5,5.0,1.0,0.5655085052479191,1.0000000000000002,2009-03-18,2011-06-22,,,,
+gpt54,calendar,"{""b_type"": [""calendar""]}",11,1.0,4,4.0,1.0,0.5100999795960008,1.0,2011-08-09,2012-10-24,,,,
+gpt54,unemployment_threshold,"{""b_type"": [""threshold""]}",19,0.631578947368421,7,4.0,0.5714285714285714,0.2504542304090258,0.8417830777373732,2000-05-16,2014-03-19,,,,
+gpt54,unemployment_threshold_corrected,"{""b_type"": [""threshold""]}",12,1.0,4,4.0,1.0,0.5100999795960008,1.0,2012-12-12,2014-01-29,,,,
+gpt54,patient,"{""b_type"": [""qualitative_direction"", ""qualitative_duration""]}",7,1.0,3,3.0,1.0,0.43849391955098227,1.0,2004-01-28,2019-05-01,,,,
+gpt54,average_inflation_makeup,"{""c_memory"": [""yes""], ""c_direction"": [""makeup_of_shortfall""]}",10,1.0,2,2.0,1.0,0.34237195288961925,1.0,2020-09-16,2021-11-03,,,,
+gpt54,firming,"{""b_type"": [""qualitative_direction""], ""b_direction"": [""tighter""]}",15,1.0,7,7.0,1.0,0.6456611570247934,1.0,2022-03-16,2023-12-13,,,,
+gpt54,timing:c_memory,,15,,4,,,,,2020-09-16,2021-11-03,2020-09-16,2021-11-03,5.0,0.0
+gpt54,timing:calendar_or_threshold,,59,,18,,,,,2011-08-09,2014-01-29,2001-04-18,2024-07-31,36.0,27.0
+sonnet55,considerable_period,"{""b_type"": [""qualitative_duration""]}",4,1.0,2,2.0,1.0,0.34237195288961925,1.0,2003-08-12,2003-12-09,,,,
+sonnet55,extended_period,"{""b_type"": [""qualitative_duration""]}",19,1.0,5,5.0,1.0,0.5655085052479191,1.0000000000000002,2009-03-18,2011-06-22,,,,
+sonnet55,calendar,"{""b_type"": [""calendar""]}",11,1.0,4,4.0,1.0,0.5100999795960008,1.0,2011-08-09,2012-10-24,,,,
+sonnet55,unemployment_threshold,"{""b_type"": [""threshold""]}",19,0.5789473684210527,7,3.0,0.42857142857142855,0.15821692226262685,0.7495457695909742,2000-05-16,2014-03-19,,,,
+sonnet55,unemployment_threshold_corrected,"{""b_type"": [""threshold""]}",12,0.9166666666666666,4,3.0,0.75,0.3006360524426366,0.9544139373553637,2012-12-12,2014-01-29,,,,
+sonnet55,patient,"{""b_type"": [""qualitative_direction"", ""qualitative_duration""]}",7,1.0,3,3.0,1.0,0.43849391955098227,1.0,2004-01-28,2019-05-01,,,,
+sonnet55,average_inflation_makeup,"{""c_memory"": [""yes""], ""c_direction"": [""makeup_of_shortfall""]}",10,1.0,2,2.0,1.0,0.34237195288961925,1.0,2020-09-16,2021-11-03,,,,
+sonnet55,firming,"{""b_type"": [""qualitative_direction""], ""b_direction"": [""tighter""]}",15,1.0,7,7.0,1.0,0.6456611570247934,1.0,2022-03-16,2023-12-13,,,,
+sonnet55,timing:c_memory,,14,,4,,,,,2020-09-16,2021-11-03,2020-09-16,2021-11-03,4.0,0.0
+sonnet55,timing:calendar_or_threshold,,45,,14,,,,,2011-08-09,2014-01-29,2011-08-09,2024-07-31,23.0,22.0
+gemini38f,considerable_period,"{""b_type"": [""qualitative_duration""]}",4,1.0,2,2.0,1.0,0.34237195288961925,1.0,2003-08-12,2003-12-09,,,,
+gemini38f,extended_period,"{""b_type"": [""qualitative_duration""]}",19,1.0,5,5.0,1.0,0.5655085052479191,1.0000000000000002,2009-03-18,2011-06-22,,,,
+gemini38f,calendar,"{""b_type"": [""calendar""]}",11,1.0,4,4.0,1.0,0.5100999795960008,1.0,2011-08-09,2012-10-24,,,,
+gemini38f,unemployment_threshold,"{""b_type"": [""threshold""]}",19,0.5789473684210527,7,3.0,0.42857142857142855,0.15821692226262685,0.7495457695909742,2000-05-16,2014-03-19,,,,
+gemini38f,unemployment_threshold_corrected,"{""b_type"": [""threshold""]}",12,0.9166666666666666,4,3.0,0.75,0.3006360524426366,0.9544139373553637,2012-12-12,2014-01-29,,,,
+gemini38f,patient,"{""b_type"": [""qualitative_direction"", ""qualitative_duration""]}",7,1.0,3,3.0,1.0,0.43849391955098227,1.0,2004-01-28,2019-05-01,,,,
+gemini38f,average_inflation_makeup,"{""c_memory"": [""yes""], ""c_direction"": [""makeup_of_shortfall""]}",10,1.0,2,2.0,1.0,0.34237195288961925,1.0,2020-09-16,2021-11-03,,,,
+gemini38f,firming,"{""b_type"": [""qualitative_direction""], ""b_direction"": [""tighter""]}",15,1.0,7,7.0,1.0,0.6456611570247934,1.0,2022-03-16,2023-12-13,,,,
+gemini38f,timing:c_memory,,11,,3,,,,,2020-09-16,2021-11-03,2020-09-16,2021-11-03,1.0,0.0
+gemini38f,timing:calendar_or_threshold,,58,,16,,,,,2011-08-09,2014-01-29,2011-08-09,2024-07-31,36.0,24.0
+dsv41f,considerable_period,"{""b_type"": [""qualitative_duration""]}",4,1.0,2,2.0,1.0,0.34237195288961925,1.0,2003-08-12,2003-12-09,,,,
+dsv41f,extended_period,"{""b_type"": [""qualitative_duration""]}",19,1.0,5,5.0,1.0,0.5655085052479191,1.0000000000000002,2009-03-18,2011-06-22,,,,
+dsv41f,calendar,"{""b_type"": [""calendar""]}",11,1.0,4,4.0,1.0,0.5100999795960008,1.0,2011-08-09,2012-10-24,,,,
+dsv41f,unemployment_threshold,"{""b_type"": [""threshold""]}",19,0.631578947368421,7,4.0,0.5714285714285714,0.2504542304090258,0.8417830777373732,2000-05-16,2014-03-19,,,,
+dsv41f,unemployment_threshold_corrected,"{""b_type"": [""threshold""]}",12,1.0,4,4.0,1.0,0.5100999795960008,1.0,2012-12-12,2014-01-29,,,,
+dsv41f,patient,"{""b_type"": [""qualitative_direction"", ""qualitative_duration""]}",7,1.0,3,3.0,1.0,0.43849391955098227,1.0,2004-01-28,2019-05-01,,,,
+dsv41f,average_inflation_makeup,"{""c_memory"": [""yes""], ""c_direction"": [""makeup_of_shortfall""]}",10,1.0,2,2.0,1.0,0.34237195288961925,1.0,2020-09-16,2021-11-03,,,,
+dsv41f,firming,"{""b_type"": [""qualitative_direction""], ""b_direction"": [""tighter""]}",15,1.0,7,7.0,1.0,0.6456611570247934,1.0,2022-03-16,2023-12-13,,,,
+dsv41f,timing:c_memory,,20,,4,,,,,2020-09-16,2021-11-03,2020-09-16,2021-11-03,10.0,0.0
+dsv41f,timing:calendar_or_threshold,,66,,20,,,,,2011-08-09,2014-01-29,2001-04-18,2024-07-31,43.0,29.0
+keyword,considerable_period,"{""b_type"": [""qualitative_duration""]}",4,0.0,2,0.0,0.0,0.0,0.6576280471103807,2003-08-12,2003-12-09,,,,
+keyword,extended_period,"{""b_type"": [""qualitative_duration""]}",19,1.0,5,5.0,1.0,0.5655085052479191,1.0000000000000002,2009-03-18,2011-06-22,,,,
+keyword,calendar,"{""b_type"": [""calendar""]}",11,1.0,4,4.0,1.0,0.5100999795960008,1.0,2011-08-09,2012-10-24,,,,
+keyword,unemployment_threshold,"{""b_type"": [""threshold""]}",19,0.631578947368421,7,4.0,0.5714285714285714,0.2504542304090258,0.8417830777373732,2000-05-16,2014-03-19,,,,
+keyword,unemployment_threshold_corrected,"{""b_type"": [""threshold""]}",12,1.0,4,4.0,1.0,0.5100999795960008,1.0,2012-12-12,2014-01-29,,,,
+keyword,patient,"{""b_type"": [""qualitative_direction"", ""qualitative_duration""]}",7,0.42857142857142855,3,1.0,0.3333333333333333,0.0614903152761605,0.7923450448735121,2004-01-28,2019-05-01,,,,
+keyword,average_inflation_makeup,"{""c_memory"": [""yes""], ""c_direction"": [""makeup_of_shortfall""]}",10,0.0,2,0.0,0.0,0.0,0.6576280471103807,2020-09-16,2021-11-03,,,,
+keyword,firming,"{""b_type"": [""qualitative_direction""], ""b_direction"": [""tighter""]}",15,0.0,7,0.0,0.0,0.0,0.35433884297520657,2022-03-16,2023-12-13,,,,
+keyword,timing:c_memory,,10,,2,,,,,2020-09-16,2021-11-03,2020-09-16,2021-11-03,0.0,0.0
+keyword,timing:calendar_or_threshold,,23,,8,,,,,2011-08-09,2014-01-29,2011-08-09,2014-01-29,0.0,0.0

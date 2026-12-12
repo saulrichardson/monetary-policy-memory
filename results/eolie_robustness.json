@@ -1,0 +1,114 @@
+{
+  "scenarios": [
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9
+  ],
+  "scenario_interpretation": "Design sensitivity over Calvo price nonadjustment; not a confidence interval or an estimated distribution.",
+  "menu_count": 440,
+  "invalid_cases": 0,
+  "benchmark": "Best rule in the same finite menu, re-optimized with knowledge of each scenario.",
+  "selected": [
+    {
+      "selection": "central_calibration",
+      "policy_id": 399,
+      "rho": 0.8,
+      "phi_pi": 20.0,
+      "phi_x": 2.0,
+      "kind": "geometric",
+      "window": 12,
+      "decay": 0.8461538461538461,
+      "loss_at_central": 8.541790857002226,
+      "worst_relative_regret_percent": 11.217814261839143,
+      "mean_relative_regret_percent": 5.707019426364974,
+      "worst_calvo": 0.9
+    },
+    {
+      "selection": "minimax_regret",
+      "policy_id": 399,
+      "rho": 0.8,
+      "phi_pi": 20.0,
+      "phi_x": 2.0,
+      "kind": "geometric",
+      "window": 12,
+      "decay": 0.8461538461538461,
+      "loss_at_central": 8.541790857002226,
+      "worst_relative_regret_percent": 11.217814261839143,
+      "mean_relative_regret_percent": 5.707019426364974,
+      "worst_calvo": 0.9
+    },
+    {
+      "selection": "current_only_minimax",
+      "policy_id": 34,
+      "rho": 0.8,
+      "phi_pi": 12.0,
+      "phi_x": 2.0,
+      "kind": "current",
+      "window": 1,
+      "decay": 0.0,
+      "loss_at_central": 10.61849246819957,
+      "worst_relative_regret_percent": 29.06431187455929,
+      "mean_relative_regret_percent": 24.1392135282756,
+      "worst_calvo": 0.85
+    }
+  ],
+  "oracle": [
+    {
+      "calvo": 0.7,
+      "loss": 11.236378611184463,
+      "policy_id": 119,
+      "rho": 0.8,
+      "phi_pi": 20.0,
+      "phi_x": 2.0,
+      "kind": "rolling",
+      "window": 4,
+      "decay": 0.0
+    },
+    {
+      "calvo": 0.75,
+      "loss": 10.19736157657377,
+      "policy_id": 359,
+      "rho": 0.8,
+      "phi_pi": 20.0,
+      "phi_x": 2.0,
+      "kind": "geometric",
+      "window": 8,
+      "decay": 0.7777777777777778
+    },
+    {
+      "calvo": 0.8,
+      "loss": 8.541790857002226,
+      "policy_id": 399,
+      "rho": 0.8,
+      "phi_pi": 20.0,
+      "phi_x": 2.0,
+      "kind": "geometric",
+      "window": 12,
+      "decay": 0.8461538461538461
+    },
+    {
+      "calvo": 0.85,
+      "loss": 6.484879955270007,
+      "policy_id": 439,
+      "rho": 0.8,
+      "phi_pi": 20.0,
+      "phi_x": 2.0,
+      "kind": "geometric",
+      "window": 20,
+      "decay": 0.9047619047619048
+    },
+    {
+      "calvo": 0.9,
+      "loss": 4.470468493385116,
+      "policy_id": 434,
+      "rho": 0.8,
+      "phi_pi": 12.0,
+      "phi_x": 2.0,
+      "kind": "geometric",
+      "window": 20,
+      "decay": 0.9047619047619048
+    }
+  ]
+}

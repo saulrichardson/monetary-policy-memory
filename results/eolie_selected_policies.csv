@@ -1,0 +1,4 @@
+selection,policy_id,rho,phi_pi,phi_x,kind,window,decay,loss_at_central,worst_relative_regret_percent,mean_relative_regret_percent,worst_calvo
+central_calibration,399,0.8,20.0,2.0,geometric,12,0.8461538461538461,8.541790857002226,11.217814261839143,5.707019426364974,0.9
+minimax_regret,399,0.8,20.0,2.0,geometric,12,0.8461538461538461,8.541790857002226,11.217814261839143,5.707019426364974,0.9
+current_only_minimax,34,0.8,12.0,2.0,current,1,0.0,10.61849246819957,29.06431187455929,24.1392135282756,0.85

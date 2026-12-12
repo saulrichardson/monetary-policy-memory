@@ -1,0 +1,3 @@
+group,n_test,rmse_anchored,rmse_latest,rmse_learner_slow,rmse_learner_fast,rmse_fitted_learner_slow,rmse_fitted_learner_fast
+households,75,0.8957,1.6790,0.8690,1.0724,0.8156,0.7778
+professionals,75,1.0357,1.5954,0.7269,0.9833,0.7741,0.9848

@@ -1,0 +1,122 @@
+{
+  "offline": true,
+  "survey_inputs": "archived summary",
+  "random_seeds": {
+    "interpretation_development": 1209,
+    "interpretation_confirmation": 1210,
+    "sentence_sampling": 20261208,
+    "market_permutation": 20261208,
+    "equation_checks": 0,
+    "market_bootstrap": 20261210,
+    "heldout_bootstrap": 20261210,
+    "survey_bootstrap": 20261210,
+    "structural_uncertainty": 20261210
+  },
+  "reoptimized_belief_grid": false,
+  "stages": [
+    {
+      "stage": "tests",
+      "seconds": 27.593,
+      "exit_code": 0
+    },
+    {
+      "stage": "lint",
+      "seconds": 0.461,
+      "exit_code": 0
+    },
+    {
+      "stage": "types",
+      "seconds": 0.471,
+      "exit_code": 0
+    },
+    {
+      "stage": "policy_audit",
+      "seconds": 0.711,
+      "exit_code": 0
+    },
+    {
+      "stage": "model_profile",
+      "seconds": 0.461,
+      "exit_code": 0
+    },
+    {
+      "stage": "interpretation_replay",
+      "seconds": 2.55,
+      "exit_code": 0
+    },
+    {
+      "stage": "history_replay",
+      "seconds": 2.777,
+      "exit_code": 0
+    },
+    {
+      "stage": "market_validation",
+      "seconds": 2.932,
+      "exit_code": 0
+    },
+    {
+      "stage": "grid_summaries",
+      "seconds": 0.377,
+      "exit_code": 0
+    },
+    {
+      "stage": "communication_impulse_example",
+      "seconds": 0.355,
+      "exit_code": 0
+    },
+    {
+      "stage": "communication_impulse_figure",
+      "seconds": 0.575,
+      "exit_code": 0
+    },
+    {
+      "stage": "communication_understanding_check",
+      "seconds": 0.337,
+      "exit_code": 0
+    },
+    {
+      "stage": "communication_heldout_validation",
+      "seconds": 0.246,
+      "exit_code": 0
+    },
+    {
+      "stage": "communication_range_sensitivity",
+      "seconds": 0.183,
+      "exit_code": 0
+    },
+    {
+      "stage": "communication_e6_figure",
+      "seconds": 0.629,
+      "exit_code": 0
+    },
+    {
+      "stage": "communication_threshold_figure",
+      "seconds": 0.613,
+      "exit_code": 0
+    },
+    {
+      "stage": "communication_e7_figure",
+      "seconds": 0.595,
+      "exit_code": 0
+    },
+    {
+      "stage": "communication_text_figure",
+      "seconds": 0.679,
+      "exit_code": 0
+    },
+    {
+      "stage": "api_docs",
+      "seconds": 0.645,
+      "exit_code": 0
+    }
+  ],
+  "input_sha256": {
+    "uv.lock": "82a49d3c1045cf5ddf0345fcc910955f1710f9042be1d4eac3dbfdb4a1d1bb1a",
+    "data/communication/history/documents.jsonl": "edf74059b926f273d49fcfe151e5a9e52caeb8e461306560be3a41c090cc6909",
+    "data/communication/history/primary_reports.jsonl": "b8e51985962e79aa3a13e0e6b76d03579033bdcd1b6cd5c5812adba0f31d1537",
+    "results/communication/e6_belief_surface_gain0.08.csv": "ea16f67863de03538c29ea09c014483311ab3be85cd7c73f969ab2845c4d1187",
+    "results/communication/e6_belief_surface_gain0.25.csv": "42496864f27d7d7b6213dca3597cbc0373a29821230a4b82b2ee10614a1afc4a",
+    "results/communication/structural_uncertainty.csv": "9a063343b6f75c71aa66d153c73d416a98afb9840729f15c0b0aeb723196912f",
+    "results/communication/survey_validation.csv": "8906a3f94deea1c5d13d9c185d09113fc7c7083adb058f5d3ada6ba4a5d0f15b"
+  }
+}

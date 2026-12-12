@@ -1,0 +1,7 @@
+source,url,intended_use,status
+Survey of Professional Forecasters,https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/survey-of-professional-forecasters,Inflation expectations and forecast disagreement,Source identified; data not downloaded
+Survey of Consumer Expectations,https://www.newyorkfed.org/microeconomics/databank.html,Household expectations and heterogeneity,Source identified; data not downloaded
+Survey of Consumer Finances,https://www.federalreserve.gov/econres/scfindex.htm,Household income wealth and debt distributions,Source identified; data not downloaded
+BEA input-output accounts,https://www.bea.gov/industry/input-output-accounts-data,Industry production linkages,Source identified; data not downloaded
+Federal Reserve Financial Accounts,https://www.federalreserve.gov/releases/z1/,Aggregate sector balance sheets,Candidate source; data not downloaded
+FRED,https://fred.stlouisfed.org/,Inflation output employment and policy-rate series,Candidate source; series selection is research work

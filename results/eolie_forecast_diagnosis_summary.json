@@ -1,0 +1,1365 @@
+{
+  "question": "Which single, training-selected change helps historical rate projections?",
+  "scope": "Retrospective current-vintage diagnostic; post-2007 scores were already known.",
+  "selection_target": "Four-quarter rate MSE, targets 1996Q4\u20132007Q4 only",
+  "development_mean_sample": "1984Q1\u20131995Q4",
+  "assessment_mean_sample": "1984Q1\u20132007Q4",
+  "assessment_mean": {
+    "inflation": 3.055526818423193,
+    "rate": 5.270232183732121
+  },
+  "selected": {
+    "source": {
+      "name": "source",
+      "policy": {
+        "rho": 0.8,
+        "phi_pi": 1.5,
+        "phi_x": 0.5,
+        "kind": "current",
+        "window": 1,
+        "decay": 0.0
+      },
+      "center": "fixed",
+      "history": 80
+    },
+    "policy": {
+      "name": "policy",
+      "policy": {
+        "rho": 0.98,
+        "phi_pi": 1.25,
+        "phi_x": 0.25,
+        "kind": "current",
+        "window": 1,
+        "decay": 0.0
+      },
+      "center": "fixed",
+      "history": 80
+    },
+    "means": {
+      "name": "means",
+      "policy": {
+        "rho": 0.8,
+        "phi_pi": 1.5,
+        "phi_x": 0.5,
+        "kind": "current",
+        "window": 1,
+        "decay": 0.0
+      },
+      "center": "trailing_40",
+      "history": 80
+    },
+    "state": {
+      "name": "state",
+      "policy": {
+        "rho": 0.8,
+        "phi_pi": 1.5,
+        "phi_x": 0.5,
+        "kind": "current",
+        "window": 1,
+        "decay": 0.0
+      },
+      "center": "fixed",
+      "history": "expanding"
+    }
+  },
+  "candidate_count": 53,
+  "failed_candidates": 0,
+  "primary_uncertainty": {
+    "draws": 1000,
+    "block_quarters": 4,
+    "seed": 20261203,
+    "contrasts": {
+      "source_minus_source": {
+        "mse_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "source_minus_persistence": {
+        "mse_difference": 3.3375975164178544,
+        "ci95": [
+          0.7614406730108814,
+          5.276946922273103
+        ]
+      },
+      "policy_minus_source": {
+        "mse_difference": -3.2711115106354427,
+        "ci95": [
+          -4.537237773969735,
+          -1.6941014863567996
+        ]
+      },
+      "policy_minus_persistence": {
+        "mse_difference": 0.06648600578241178,
+        "ci95": [
+          -1.0374356396338111,
+          0.8240986292512639
+        ]
+      },
+      "means_minus_source": {
+        "mse_difference": -2.534268186476451,
+        "ci95": [
+          -4.409603314088764,
+          -0.18585243289815367
+        ]
+      },
+      "means_minus_persistence": {
+        "mse_difference": 0.8033293299414033,
+        "ci95": [
+          -0.1254344463996674,
+          1.7694652206496215
+        ]
+      },
+      "state_minus_source": {
+        "mse_difference": 0.0009045425547193429,
+        "ci95": [
+          0.0002968273914308822,
+          0.0015394620419837942
+        ]
+      },
+      "state_minus_persistence": {
+        "mse_difference": 3.3385020589725745,
+        "ci95": [
+          0.7619584251283703,
+          5.2782732373724075
+        ]
+      }
+    }
+  },
+  "metrics": [
+    {
+      "period": "All 2008\u201326",
+      "variable": "inflation",
+      "horizon": 1,
+      "method": "source",
+      "n": 73,
+      "rmse": 2.5131316505,
+      "mae": 1.6034132931,
+      "bias": 0.3035336023
+    },
+    {
+      "period": "All 2008\u201326",
+      "variable": "inflation",
+      "horizon": 1,
+      "method": "policy",
+      "n": 73,
+      "rmse": 4.6713073603,
+      "mae": 3.877195676,
+      "bias": 3.2329450182
+    },
+    {
+      "period": "All 2008\u201326",
+      "variable": "inflation",
+      "horizon": 1,
+      "method": "means",
+      "n": 73,
+      "rmse": 2.5105753086,
+      "mae": 1.6158153776,
+      "bias": -0.0263569427
+    },
+    {
+      "period": "All 2008\u201326",
+      "variable": "inflation",
+      "horizon": 1,
+      "method": "state",
+      "n": 73,
+      "rmse": 2.5131429157,
+      "mae": 1.6034034473,
+      "bias": 0.3035985306
+    },
+    {
+      "period": "All 2008\u201326",
+      "variable": "inflation",
+      "horizon": 1,
+      "method": "persistence",
+      "n": 73,
+      "rmse": 2.8598694729,
+      "mae": 1.8186735103,
+      "bias": 0.0433342
+    },
+    {
+      "period": "All 2008\u201326",
+      "variable": "inflation",
+      "horizon": 1,
+      "method": "training_mean",
+      "n": 73,
+      "rmse": 2.7639259984,
+      "mae": 1.8569015537,
+      "bias": 0.6009366611
+    },
+    {
+      "period": "All 2008\u201326",
+      "variable": "inflation",
+      "horizon": 4,
+      "method": "source",
+      "n": 70,
+      "rmse": 2.7392055895,
+      "mae": 1.7568217922,
+      "bias": 0.3858128158
+    },
+    {
+      "period": "All 2008\u201326",
+      "variable": "inflation",
+      "horizon": 4,
+      "method": "policy",
+      "n": 70,
+      "rmse": 6.7737127656,
+      "mae": 5.9885011035,
+      "bias": 5.5003857419
+    },
+    {
+      "period": "All 2008\u201326",
+      "variable": "inflation",
+      "horizon": 4,
+      "method": "means",
+      "n": 70,
+      "rmse": 2.7920059824,
+      "mae": 1.7964075237,
+      "bias": -0.0851454771
+    },
+    {
+      "period": "All 2008\u201326",
+      "variable": "inflation",
+      "horizon": 4,
+      "method": "state",
+      "n": 70,
+      "rmse": 2.7392520121,
+      "mae": 1.7568898263,
+      "bias": 0.3859323154
+    },
+    {
+      "period": "All 2008\u201326",
+      "variable": "inflation",
+      "horizon": 4,
+      "method": "persistence",
+      "n": 70,
+      "rmse": 3.7040723279,
+      "mae": 2.4848154834,
+      "bias": 0.0872665306
+    },
+    {
+      "period": "All 2008\u201326",
+      "variable": "inflation",
+      "horizon": 4,
+      "method": "training_mean",
+      "n": 70,
+      "rmse": 2.7831893342,
+      "mae": 1.8445755545,
+      "bias": 0.7185985839
+    },
+    {
+      "period": "All 2008\u201326",
+      "variable": "rate",
+      "horizon": 1,
+      "method": "source",
+      "n": 75,
+      "rmse": 0.6064211443,
+      "mae": 0.5151601975,
+      "bias": 0.4534961765
+    },
+    {
+      "period": "All 2008\u201326",
+      "variable": "rate",
+      "horizon": 1,
+      "method": "policy",
+      "n": 75,
+      "rmse": 0.3586366577,
+      "mae": 0.2402879925,
+      "bias": 0.1417156098
+    },
+    {
+      "period": "All 2008\u201326",
+      "variable": "rate",
+      "horizon": 1,
+      "method": "means",
+      "n": 75,
+      "rmse": 0.455590933,
+      "mae": 0.3436250578,
+      "bias": 0.0252568862
+    },
+    {
+      "period": "All 2008\u201326",
+      "variable": "rate",
+      "horizon": 1,
+      "method": "state",
+      "n": 75,
+      "rmse": 0.6064703956,
+      "mae": 0.515199874,
+      "bias": 0.4535306111
+    },
+    {
+      "period": "All 2008\u201326",
+      "variable": "rate",
+      "horizon": 1,
+      "method": "persistence",
+      "n": 75,
+      "rmse": 0.4281938395,
+      "mae": 0.2190145811,
+      "bias": 0.0109108445
+    },
+    {
+      "period": "All 2008\u201326",
+      "variable": "rate",
+      "horizon": 1,
+      "method": "training_mean",
+      "n": 75,
+      "rmse": 4.1971481677,
+      "mae": 3.8134088241,
+      "bias": 3.8114433018
+    },
+    {
+      "period": "All 2008\u201326",
+      "variable": "rate",
+      "horizon": 4,
+      "method": "source",
+      "n": 72,
+      "rmse": 2.2525942413,
+      "mae": 2.0349606618,
+      "bias": 1.8282782035
+    },
+    {
+      "period": "All 2008\u201326",
+      "variable": "rate",
+      "horizon": 4,
+      "method": "policy",
+      "n": 72,
+      "rmse": 1.3427841619,
+      "mae": 1.1017311475,
+      "bias": 0.750235281
+    },
+    {
+      "period": "All 2008\u201326",
+      "variable": "rate",
+      "horizon": 4,
+      "method": "means",
+      "n": 72,
+      "rmse": 1.5937103343,
+      "mae": 1.3015811462,
+      "bias": 0.0568426408
+    },
+    {
+      "period": "All 2008\u201326",
+      "variable": "rate",
+      "horizon": 4,
+      "method": "state",
+      "n": 72,
+      "rmse": 2.2527950104,
+      "mae": 2.0350910363,
+      "bias": 1.828432867
+    },
+    {
+      "period": "All 2008\u201326",
+      "variable": "rate",
+      "horizon": 4,
+      "method": "persistence",
+      "n": 72,
+      "rmse": 1.3177948625,
+      "mae": 0.790849527,
+      "bias": -0.0433235024
+    },
+    {
+      "period": "All 2008\u201326",
+      "variable": "rate",
+      "horizon": 4,
+      "method": "training_mean",
+      "n": 72,
+      "rmse": 4.2417843601,
+      "mae": 3.8524394133,
+      "bias": 3.8503919942
+    },
+    {
+      "period": "2008Q4\u201315",
+      "variable": "inflation",
+      "horizon": 1,
+      "method": "source",
+      "n": 29,
+      "rmse": 3.1811375294,
+      "mae": 1.8677738264,
+      "bias": 0.9867762161
+    },
+    {
+      "period": "2008Q4\u201315",
+      "variable": "inflation",
+      "horizon": 1,
+      "method": "policy",
+      "n": 29,
+      "rmse": 5.959365638,
+      "mae": 5.2271242257,
+      "bias": 5.2271242257
+    },
+    {
+      "period": "2008Q4\u201315",
+      "variable": "inflation",
+      "horizon": 1,
+      "method": "means",
+      "n": 29,
+      "rmse": 3.1315971997,
+      "mae": 1.8200943215,
+      "bias": 0.7013094385
+    },
+    {
+      "period": "2008Q4\u201315",
+      "variable": "inflation",
+      "horizon": 1,
+      "method": "state",
+      "n": 29,
+      "rmse": 3.1811790188,
+      "mae": 1.8677806419,
+      "bias": 0.9869328255
+    },
+    {
+      "period": "2008Q4\u201315",
+      "variable": "inflation",
+      "horizon": 1,
+      "method": "persistence",
+      "n": 29,
+      "rmse": 3.6213231094,
+      "mae": 2.1802859827,
+      "bias": 0.2120941068
+    },
+    {
+      "period": "2008Q4\u201315",
+      "variable": "inflation",
+      "horizon": 1,
+      "method": "training_mean",
+      "n": 29,
+      "rmse": 3.2290055429,
+      "mae": 2.133699657,
+      "bias": 1.9086476463
+    },
+    {
+      "period": "2008Q4\u201315",
+      "variable": "inflation",
+      "horizon": 4,
+      "method": "source",
+      "n": 29,
+      "rmse": 3.1889078651,
+      "mae": 2.0006108227,
+      "bias": 1.5824887387
+    },
+    {
+      "period": "2008Q4\u201315",
+      "variable": "inflation",
+      "horizon": 4,
+      "method": "policy",
+      "n": 29,
+      "rmse": 8.7764155364,
+      "mae": 8.4637815248,
+      "bias": 8.4637815248
+    },
+    {
+      "period": "2008Q4\u201315",
+      "variable": "inflation",
+      "horizon": 4,
+      "method": "means",
+      "n": 29,
+      "rmse": 3.0535778077,
+      "mae": 1.8722969844,
+      "bias": 1.2558891241
+    },
+    {
+      "period": "2008Q4\u201315",
+      "variable": "inflation",
+      "horizon": 4,
+      "method": "state",
+      "n": 29,
+      "rmse": 3.1890252071,
+      "mae": 2.0007985326,
+      "bias": 1.5827673772
+    },
+    {
+      "period": "2008Q4\u201315",
+      "variable": "inflation",
+      "horizon": 4,
+      "method": "persistence",
+      "n": 29,
+      "rmse": 4.3358542076,
+      "mae": 2.8781532156,
+      "bias": 0.6509704179
+    },
+    {
+      "period": "2008Q4\u201315",
+      "variable": "inflation",
+      "horizon": 4,
+      "method": "training_mean",
+      "n": 29,
+      "rmse": 3.2290055429,
+      "mae": 2.133699657,
+      "bias": 1.9086476463
+    },
+    {
+      "period": "2008Q4\u201315",
+      "variable": "rate",
+      "horizon": 1,
+      "method": "source",
+      "n": 29,
+      "rmse": 0.7160335773,
+      "mae": 0.6658924198,
+      "bias": 0.6658924198
+    },
+    {
+      "period": "2008Q4\u201315",
+      "variable": "rate",
+      "horizon": 1,
+      "method": "policy",
+      "n": 29,
+      "rmse": 0.3405652117,
+      "mae": 0.2361395341,
+      "bias": 0.2282732048
+    },
+    {
+      "period": "2008Q4\u201315",
+      "variable": "rate",
+      "horizon": 1,
+      "method": "means",
+      "n": 29,
+      "rmse": 0.4276596553,
+      "mae": 0.3103211991,
+      "bias": 0.3101343894
+    },
+    {
+      "period": "2008Q4\u201315",
+      "variable": "rate",
+      "horizon": 1,
+      "method": "state",
+      "n": 29,
+      "rmse": 0.7161251471,
+      "mae": 0.6659865143,
+      "bias": 0.6659865143
+    },
+    {
+      "period": "2008Q4\u201315",
+      "variable": "rate",
+      "horizon": 1,
+      "method": "persistence",
+      "n": 29,
+      "rmse": 0.2732122439,
+      "mae": 0.0793738088,
+      "bias": 0.061218712
+    },
+    {
+      "period": "2008Q4\u201315",
+      "variable": "rate",
+      "horizon": 1,
+      "method": "training_mean",
+      "n": 29,
+      "rmse": 5.1284444151,
+      "mae": 5.1278513418,
+      "bias": 5.1278513418
+    },
+    {
+      "period": "2008Q4\u201315",
+      "variable": "rate",
+      "horizon": 4,
+      "method": "source",
+      "n": 29,
+      "rmse": 2.8363779243,
+      "mae": 2.7963137448,
+      "bias": 2.7963137448
+    },
+    {
+      "period": "2008Q4\u201315",
+      "variable": "rate",
+      "horizon": 4,
+      "method": "policy",
+      "n": 29,
+      "rmse": 1.4633167334,
+      "mae": 1.3182878717,
+      "bias": 1.3182878717
+    },
+    {
+      "period": "2008Q4\u201315",
+      "variable": "rate",
+      "horizon": 4,
+      "method": "means",
+      "n": 29,
+      "rmse": 1.6272661296,
+      "mae": 1.4434939605,
+      "bias": 1.4434939605
+    },
+    {
+      "period": "2008Q4\u201315",
+      "variable": "rate",
+      "horizon": 4,
+      "method": "state",
+      "n": 29,
+      "rmse": 2.8367806258,
+      "mae": 2.7967163367,
+      "bias": 2.7967163367
+    },
+    {
+      "period": "2008Q4\u201315",
+      "variable": "rate",
+      "horizon": 4,
+      "method": "persistence",
+      "n": 29,
+      "rmse": 1.044219716,
+      "mae": 0.4230568339,
+      "bias": 0.3835290157
+    },
+    {
+      "period": "2008Q4\u201315",
+      "variable": "rate",
+      "horizon": 4,
+      "method": "training_mean",
+      "n": 29,
+      "rmse": 5.1284444151,
+      "mae": 5.1278513418,
+      "bias": 5.1278513418
+    },
+    {
+      "period": "2016\u201319",
+      "variable": "inflation",
+      "horizon": 1,
+      "method": "source",
+      "n": 16,
+      "rmse": 1.2352239959,
+      "mae": 1.03513305,
+      "bias": 0.2395634229
+    },
+    {
+      "period": "2016\u201319",
+      "variable": "inflation",
+      "horizon": 1,
+      "method": "policy",
+      "n": 16,
+      "rmse": 3.083266923,
+      "mae": 2.708749921,
+      "bias": 2.708749921
+    },
+    {
+      "period": "2016\u201319",
+      "variable": "inflation",
+      "horizon": 1,
+      "method": "means",
+      "n": 16,
+      "rmse": 1.250941408,
+      "mae": 1.0557269164,
+      "bias": -0.3081251032
+    },
+    {
+      "period": "2016\u201319",
+      "variable": "inflation",
+      "horizon": 1,
+      "method": "state",
+      "n": 16,
+      "rmse": 1.2352143901,
+      "mae": 1.0351256205,
+      "bias": 0.2395756674
+    },
+    {
+      "period": "2016\u201319",
+      "variable": "inflation",
+      "horizon": 1,
+      "method": "persistence",
+      "n": 16,
+      "rmse": 1.4653563406,
+      "mae": 1.1738582351,
+      "bias": -0.1768679856
+    },
+    {
+      "period": "2016\u201319",
+      "variable": "inflation",
+      "horizon": 1,
+      "method": "training_mean",
+      "n": 16,
+      "rmse": 1.441968267,
+      "mae": 1.1002570741,
+      "bias": 1.0320313921
+    },
+    {
+      "period": "2016\u201319",
+      "variable": "inflation",
+      "horizon": 4,
+      "method": "source",
+      "n": 16,
+      "rmse": 1.0814833803,
+      "mae": 0.881256379,
+      "bias": 0.4693835383
+    },
+    {
+      "period": "2016\u201319",
+      "variable": "inflation",
+      "horizon": 4,
+      "method": "policy",
+      "n": 16,
+      "rmse": 5.913594642,
+      "mae": 5.6670472597,
+      "bias": 5.6670472597
+    },
+    {
+      "period": "2016\u201319",
+      "variable": "inflation",
+      "horizon": 4,
+      "method": "means",
+      "n": 16,
+      "rmse": 1.0375472511,
+      "mae": 0.8813956373,
+      "bias": -0.3658101847
+    },
+    {
+      "period": "2016\u201319",
+      "variable": "inflation",
+      "horizon": 4,
+      "method": "state",
+      "n": 16,
+      "rmse": 1.0814741291,
+      "mae": 0.881251796,
+      "bias": 0.4693784252
+    },
+    {
+      "period": "2016\u201319",
+      "variable": "inflation",
+      "horizon": 4,
+      "method": "persistence",
+      "n": 16,
+      "rmse": 1.6302012957,
+      "mae": 1.3007772188,
+      "bias": -0.4070534115
+    },
+    {
+      "period": "2016\u201319",
+      "variable": "inflation",
+      "horizon": 4,
+      "method": "training_mean",
+      "n": 16,
+      "rmse": 1.441968267,
+      "mae": 1.1002570741,
+      "bias": 1.0320313921
+    },
+    {
+      "period": "2016\u201319",
+      "variable": "rate",
+      "horizon": 1,
+      "method": "source",
+      "n": 16,
+      "rmse": 0.4146414285,
+      "mae": 0.3794127688,
+      "bias": 0.3794127688
+    },
+    {
+      "period": "2016\u201319",
+      "variable": "rate",
+      "horizon": 1,
+      "method": "policy",
+      "n": 16,
+      "rmse": 0.1927271402,
+      "mae": 0.1380021087,
+      "bias": 0.101249021
+    },
+    {
+      "period": "2016\u201319",
+      "variable": "rate",
+      "horizon": 1,
+      "method": "means",
+      "n": 16,
+      "rmse": 0.233924157,
+      "mae": 0.1999284146,
+      "bias": -0.1425128272
+    },
+    {
+      "period": "2016\u201319",
+      "variable": "rate",
+      "horizon": 1,
+      "method": "state",
+      "n": 16,
+      "rmse": 0.4146481524,
+      "mae": 0.3794201256,
+      "bias": 0.3794201256
+    },
+    {
+      "period": "2016\u201319",
+      "variable": "rate",
+      "horizon": 1,
+      "method": "persistence",
+      "n": 16,
+      "rmse": 0.2300910836,
+      "mae": 0.1870218338,
+      "bias": -0.0924999288
+    },
+    {
+      "period": "2016\u201319",
+      "variable": "rate",
+      "horizon": 1,
+      "method": "training_mean",
+      "n": 16,
+      "rmse": 3.9934029081,
+      "mae": 3.9264897661,
+      "bias": 3.9264897661
+    },
+    {
+      "period": "2016\u201319",
+      "variable": "rate",
+      "horizon": 4,
+      "method": "source",
+      "n": 16,
+      "rmse": 1.6268296742,
+      "mae": 1.5566426145,
+      "bias": 1.5566426145
+    },
+    {
+      "period": "2016\u201319",
+      "variable": "rate",
+      "horizon": 4,
+      "method": "policy",
+      "n": 16,
+      "rmse": 0.5922947313,
+      "mae": 0.4869803704,
+      "bias": 0.4568330274
+    },
+    {
+      "period": "2016\u201319",
+      "variable": "rate",
+      "horizon": 4,
+      "method": "means",
+      "n": 16,
+      "rmse": 0.8318405114,
+      "mae": 0.6873354607,
+      "bias": -0.5232639204
+    },
+    {
+      "period": "2016\u201319",
+      "variable": "rate",
+      "horizon": 4,
+      "method": "state",
+      "n": 16,
+      "rmse": 1.6268159253,
+      "mae": 1.5566352268,
+      "bias": 1.5566352268
+    },
+    {
+      "period": "2016\u201319",
+      "variable": "rate",
+      "horizon": 4,
+      "method": "persistence",
+      "n": 16,
+      "rmse": 0.6313848137,
+      "mae": 0.576720686,
+      "bias": -0.5049837699
+    },
+    {
+      "period": "2016\u201319",
+      "variable": "rate",
+      "horizon": 4,
+      "method": "training_mean",
+      "n": 16,
+      "rmse": 3.9934029081,
+      "mae": 3.9264897661,
+      "bias": 3.9264897661
+    },
+    {
+      "period": "2020Q2\u201322Q1",
+      "variable": "inflation",
+      "horizon": 1,
+      "method": "source",
+      "n": 8,
+      "rmse": 3.4856381281,
+      "mae": 2.8512109318,
+      "bias": -1.0042844236
+    },
+    {
+      "period": "2020Q2\u201322Q1",
+      "variable": "inflation",
+      "horizon": 1,
+      "method": "policy",
+      "n": 8,
+      "rmse": 4.7324261522,
+      "mae": 3.702244482,
+      "bias": 3.702244482
+    },
+    {
+      "period": "2020Q2\u201322Q1",
+      "variable": "inflation",
+      "horizon": 1,
+      "method": "means",
+      "n": 8,
+      "rmse": 3.666058671,
+      "mae": 3.0995317655,
+      "bias": -1.5170640804
+    },
+    {
+      "period": "2020Q2\u201322Q1",
+      "variable": "inflation",
+      "horizon": 1,
+      "method": "state",
+      "n": 8,
+      "rmse": 3.4855971582,
+      "mae": 2.8511460141,
+      "bias": -1.0042262874
+    },
+    {
+      "period": "2020Q2\u201322Q1",
+      "variable": "inflation",
+      "horizon": 1,
+      "method": "persistence",
+      "n": 8,
+      "rmse": 3.8868356039,
+      "mae": 2.8923319788,
+      "bias": -0.9083918703
+    },
+    {
+      "period": "2020Q2\u201322Q1",
+      "variable": "inflation",
+      "horizon": 1,
+      "method": "training_mean",
+      "n": 8,
+      "rmse": 4.2259120023,
+      "mae": 3.5357916725,
+      "bias": -1.746188544
+    },
+    {
+      "period": "2020Q2\u201322Q1",
+      "variable": "inflation",
+      "horizon": 4,
+      "method": "source",
+      "n": 8,
+      "rmse": 4.4154517681,
+      "mae": 3.7875575745,
+      "bias": -2.1261409819
+    },
+    {
+      "period": "2020Q2\u201322Q1",
+      "variable": "inflation",
+      "horizon": 4,
+      "method": "policy",
+      "n": 8,
+      "rmse": 5.3276425221,
+      "mae": 4.5018924624,
+      "bias": 4.5018924624
+    },
+    {
+      "period": "2020Q2\u201322Q1",
+      "variable": "inflation",
+      "horizon": 4,
+      "method": "means",
+      "n": 8,
+      "rmse": 4.8815333907,
+      "mae": 4.4151047786,
+      "bias": -2.9450394884
+    },
+    {
+      "period": "2020Q2\u201322Q1",
+      "variable": "inflation",
+      "horizon": 4,
+      "method": "state",
+      "n": 8,
+      "rmse": 4.4154213496,
+      "mae": 3.7875235109,
+      "bias": -2.1260927713
+    },
+    {
+      "period": "2020Q2\u201322Q1",
+      "variable": "inflation",
+      "horizon": 4,
+      "method": "persistence",
+      "n": 8,
+      "rmse": 5.5490352595,
+      "mae": 4.5113908626,
+      "bias": -2.7987196518
+    },
+    {
+      "period": "2020Q2\u201322Q1",
+      "variable": "inflation",
+      "horizon": 4,
+      "method": "training_mean",
+      "n": 8,
+      "rmse": 4.2259120023,
+      "mae": 3.5357916725,
+      "bias": -1.746188544
+    },
+    {
+      "period": "2020Q2\u201322Q1",
+      "variable": "rate",
+      "horizon": 1,
+      "method": "source",
+      "n": 8,
+      "rmse": 0.8337384653,
+      "mae": 0.7493287913,
+      "bias": 0.7493287913
+    },
+    {
+      "period": "2020Q2\u201322Q1",
+      "variable": "rate",
+      "horizon": 1,
+      "method": "policy",
+      "n": 8,
+      "rmse": 0.4723526863,
+      "mae": 0.3479757716,
+      "bias": 0.2587914985
+    },
+    {
+      "period": "2020Q2\u201322Q1",
+      "variable": "rate",
+      "horizon": 1,
+      "method": "means",
+      "n": 8,
+      "rmse": 0.4267524658,
+      "mae": 0.3364730686,
+      "bias": 0.2211273908
+    },
+    {
+      "period": "2020Q2\u201322Q1",
+      "variable": "rate",
+      "horizon": 1,
+      "method": "state",
+      "n": 8,
+      "rmse": 0.8337686138,
+      "mae": 0.7493637209,
+      "bias": 0.7493637209
+    },
+    {
+      "period": "2020Q2\u201322Q1",
+      "variable": "rate",
+      "horizon": 1,
+      "method": "persistence",
+      "n": 8,
+      "rmse": 0.4240699515,
+      "mae": 0.165582944,
+      "bias": 0.1422547068
+    },
+    {
+      "period": "2020Q2\u201322Q1",
+      "variable": "rate",
+      "horizon": 1,
+      "method": "training_mean",
+      "n": 8,
+      "rmse": 5.1848520125,
+      "mae": 5.1848249861,
+      "bias": 5.1848249861
+    },
+    {
+      "period": "2020Q2\u201322Q1",
+      "variable": "rate",
+      "horizon": 4,
+      "method": "source",
+      "n": 8,
+      "rmse": 2.9075622176,
+      "mae": 2.8744509301,
+      "bias": 2.8744509301
+    },
+    {
+      "period": "2020Q2\u201322Q1",
+      "variable": "rate",
+      "horizon": 4,
+      "method": "policy",
+      "n": 8,
+      "rmse": 1.7979760257,
+      "mae": 1.6247583304,
+      "bias": 1.6247583304
+    },
+    {
+      "period": "2020Q2\u201322Q1",
+      "variable": "rate",
+      "horizon": 4,
+      "method": "means",
+      "n": 8,
+      "rmse": 0.8042093585,
+      "mae": 0.7350948061,
+      "bias": 0.6846850627
+    },
+    {
+      "period": "2020Q2\u201322Q1",
+      "variable": "rate",
+      "horizon": 4,
+      "method": "state",
+      "n": 8,
+      "rmse": 2.9076313437,
+      "mae": 2.8745205873,
+      "bias": 2.8745205873
+    },
+    {
+      "period": "2020Q2\u201322Q1",
+      "variable": "rate",
+      "horizon": 4,
+      "method": "persistence",
+      "n": 8,
+      "rmse": 1.3033463788,
+      "mae": 0.9014434248,
+      "bias": 0.8889463304
+    },
+    {
+      "period": "2020Q2\u201322Q1",
+      "variable": "rate",
+      "horizon": 4,
+      "method": "training_mean",
+      "n": 8,
+      "rmse": 5.1848520125,
+      "mae": 5.1848249861,
+      "bias": 5.1848249861
+    },
+    {
+      "period": "2022Q3\u201326",
+      "variable": "inflation",
+      "horizon": 1,
+      "method": "source",
+      "n": 15,
+      "rmse": 1.5340206924,
+      "mae": 1.1527936997,
+      "bias": 0.0476712543
+    },
+    {
+      "period": "2022Q3\u201326",
+      "variable": "inflation",
+      "horizon": 1,
+      "method": "policy",
+      "n": 15,
+      "rmse": 2.8865469283,
+      "mae": 2.4881834351,
+      "bias": -0.6471697664
+    },
+    {
+      "period": "2022Q3\u201326",
+      "variable": "inflation",
+      "horizon": 1,
+      "method": "means",
+      "n": 15,
+      "rmse": 1.4475717548,
+      "mae": 1.1387373208,
+      "bias": -0.0603485634
+    },
+    {
+      "period": "2022Q3\u201326",
+      "variable": "inflation",
+      "horizon": 1,
+      "method": "state",
+      "n": 15,
+      "rmse": 1.5340284399,
+      "mae": 1.1527922196,
+      "bias": 0.047595028
+    },
+    {
+      "period": "2022Q3\u201326",
+      "variable": "inflation",
+      "horizon": 1,
+      "method": "persistence",
+      "n": 15,
+      "rmse": 1.9556706896,
+      "mae": 1.5523487716,
+      "bias": 0.5055961346
+    },
+    {
+      "period": "2022Q3\u201326",
+      "variable": "inflation",
+      "horizon": 1,
+      "method": "training_mean",
+      "n": 15,
+      "rmse": 1.2153446524,
+      "mae": 0.8996443703,
+      "bias": -0.1977525495
+    },
+    {
+      "period": "2022Q3\u201326",
+      "variable": "inflation",
+      "horizon": 4,
+      "method": "source",
+      "n": 15,
+      "rmse": 1.2125119883,
+      "mae": 0.927959548,
+      "bias": -0.3054413313
+    },
+    {
+      "period": "2022Q3\u201326",
+      "variable": "inflation",
+      "horizon": 4,
+      "method": "policy",
+      "n": 15,
+      "rmse": 3.4239368708,
+      "mae": 2.8106801108,
+      "bias": 0.5328084233
+    },
+    {
+      "period": "2022Q3\u201326",
+      "variable": "inflation",
+      "horizon": 4,
+      "method": "means",
+      "n": 15,
+      "rmse": 1.2972965917,
+      "mae": 1.0265498365,
+      "bias": -0.4409867857
+    },
+    {
+      "period": "2022Q3\u201326",
+      "variable": "inflation",
+      "horizon": 4,
+      "method": "state",
+      "n": 15,
+      "rmse": 1.2125154794,
+      "mae": 0.9279412083,
+      "bias": -0.3054587025
+    },
+    {
+      "period": "2022Q3\u201326",
+      "variable": "inflation",
+      "horizon": 4,
+      "method": "persistence",
+      "n": 15,
+      "rmse": 2.8511763657,
+      "mae": 2.0748798677,
+      "bias": 1.2384671329
+    },
+    {
+      "period": "2022Q3\u201326",
+      "variable": "inflation",
+      "horizon": 4,
+      "method": "training_mean",
+      "n": 15,
+      "rmse": 1.2153446524,
+      "mae": 0.8996443703,
+      "bias": -0.1977525495
+    },
+    {
+      "period": "2022Q3\u201326",
+      "variable": "rate",
+      "horizon": 1,
+      "method": "source",
+      "n": 17,
+      "rmse": 0.2852097078,
+      "mae": 0.2313265009,
+      "bias": -0.0407206505
+    },
+    {
+      "period": "2022Q3\u201326",
+      "variable": "rate",
+      "horizon": 1,
+      "method": "policy",
+      "n": 17,
+      "rmse": 0.3471838515,
+      "mae": 0.2117961951,
+      "bias": -0.0629821587
+    },
+    {
+      "period": "2022Q3\u201326",
+      "variable": "rate",
+      "horizon": 1,
+      "method": "means",
+      "n": 17,
+      "rmse": 0.5936818596,
+      "mae": 0.4962638053,
+      "bias": -0.48824115
+    },
+    {
+      "period": "2022Q3\u201326",
+      "variable": "rate",
+      "horizon": 1,
+      "method": "state",
+      "n": 17,
+      "rmse": 0.2851693231,
+      "mae": 0.2312936187,
+      "bias": -0.0407766588
+    },
+    {
+      "period": "2022Q3\u201326",
+      "variable": "rate",
+      "horizon": 1,
+      "method": "persistence",
+      "n": 17,
+      "rmse": 0.5856105864,
+      "mae": 0.3670439039,
+      "bias": -0.169647431
+    },
+    {
+      "period": "2022Q3\u201326",
+      "variable": "rate",
+      "horizon": 1,
+      "method": "training_mean",
+      "n": 17,
+      "rmse": 1.2408529678,
+      "mae": 0.9324898713,
+      "bias": 0.9238184493
+    },
+    {
+      "period": "2022Q3\u201326",
+      "variable": "rate",
+      "horizon": 4,
+      "method": "source",
+      "n": 17,
+      "rmse": 0.8422958489,
+      "mae": 0.7676830467,
+      "bias": -0.1076779535
+    },
+    {
+      "period": "2022Q3\u201326",
+      "variable": "rate",
+      "horizon": 4,
+      "method": "policy",
+      "n": 17,
+      "rmse": 1.3928075273,
+      "mae": 1.0647881994,
+      "bias": -0.3955262066
+    },
+    {
+      "period": "2022Q3\u201326",
+      "variable": "rate",
+      "horizon": 4,
+      "method": "means",
+      "n": 17,
+      "rmse": 2.2987647134,
+      "mae": 2.0529918924,
+      "bias": -2.0529918924
+    },
+    {
+      "period": "2022Q3\u201326",
+      "variable": "rate",
+      "horizon": 4,
+      "method": "state",
+      "n": 17,
+      "rmse": 0.8421148144,
+      "mae": 0.7675021238,
+      "bias": -0.107756005
+    },
+    {
+      "period": "2022Q3\u201326",
+      "variable": "rate",
+      "horizon": 4,
+      "method": "persistence",
+      "n": 17,
+      "rmse": 2.0531211471,
+      "mae": 1.5527088812,
+      "bias": -0.8066070858
+    },
+    {
+      "period": "2022Q3\u201326",
+      "variable": "rate",
+      "horizon": 4,
+      "method": "training_mean",
+      "n": 17,
+      "rmse": 1.2408529678,
+      "mae": 0.9324898713,
+      "bias": 0.9238184493
+    }
+  ],
+  "examples": [
+    {
+      "origin": "2009Q1",
+      "target": "2010Q1",
+      "horizon": 4,
+      "variable": "rate",
+      "observed": 0.133311116,
+      "persistence": 0.1832913323,
+      "training_mean": 5.2702321837,
+      "source": 2.691492279,
+      "policy": 1.177622195,
+      "means": 1.765166037,
+      "state": 2.6918361143
+    },
+    {
+      "origin": "2020Q2",
+      "target": "2021Q2",
+      "horizon": 4,
+      "variable": "rate",
+      "observed": 0.0699938757,
+      "persistence": 0.0599955004,
+      "training_mean": 5.2702321837,
+      "source": 2.041120883,
+      "policy": 0.468870145,
+      "means": -0.1316450981,
+      "state": 2.041153307
+    }
+  ],
+  "sha256": {
+    "docs/eolie_forecast_diagnosis_protocol.md": "2c2f35baf529ecd51d9dfaa5b6e67fade3c910aebdf8c8885cae3ccb72e4dd6e",
+    "results/eolie_validation_observations.csv": "fb56f17e03712a77cd96c1abe69ad0ce431491c449af8d06f409248f4c9334a3",
+    "src/eolie/forecast_diagnosis.py": "ed2bbbd144859e241fcf7d6f5cb0546819b9ac8f90ee8a45c0828a09714ee9a8"
+  }
+}

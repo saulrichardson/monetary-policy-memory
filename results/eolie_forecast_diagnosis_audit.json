@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "method": "Independent scalar Kalman recursion with Joseph covariance updates, separate endpoint and score loops; shared structural model solver only. Actual selector additionally challenged with post-2007 values replaced by one million.",
+  "assessment_rows": 294,
+  "development_candidates": 53,
+  "development_rate_h4_targets_per_candidate": 45,
+  "metric_rows": 120,
+  "max_forecast_error_pp": 2.842170943040401e-14,
+  "max_development_mse_error": 5.684341886080802e-14,
+  "max_metric_error": 0.0,
+  "max_bootstrap_statistic_error": 0.0,
+  "max_observed_target_error": 0.0,
+  "max_persistence_error": 0.0,
+  "max_fixed_mean_error": 0.0,
+  "max_future_invariance_error": 0.0,
+  "actual_selector_post2007_invariance": true,
+  "selected": {
+    "policy": {
+      "family": "policy",
+      "candidate": "rho0.98_pi1.25_x0.25",
+      "policy": {
+        "rho": 0.98,
+        "phi_pi": 1.25,
+        "phi_x": 0.25,
+        "kind": "current",
+        "window": 1,
+        "decay": 0.0
+      },
+      "center": "fixed",
+      "history": "80",
+      "inflation_h1_mse": 15.386010133281161,
+      "inflation_h4_mse": 27.301189287487944,
+      "rate_h1_mse": 0.11446154773082833,
+      "rate_h4_mse": 1.8260563779159558
+    },
+    "means": {
+      "family": "means",
+      "candidate": "trailing_40",
+      "policy": {
+        "rho": 0.8,
+        "phi_pi": 1.5,
+        "phi_x": 0.5,
+        "kind": "current",
+        "window": 1,
+        "decay": 0.0
+      },
+      "center": "trailing_40",
+      "history": "80",
+      "inflation_h1_mse": 2.9291805947424425,
+      "inflation_h4_mse": 2.5936067715314386,
+      "rate_h1_mse": 0.17318307959371432,
+      "rate_h4_mse": 2.203451814819343
+    },
+    "state": {
+      "family": "state",
+      "candidate": "history_expanding",
+      "policy": {
+        "rho": 0.8,
+        "phi_pi": 1.5,
+        "phi_x": 0.5,
+        "kind": "current",
+        "window": 1,
+        "decay": 0.0
+      },
+      "center": "fixed",
+      "history": "expanding",
+      "inflation_h1_mse": 2.974158046037937,
+      "inflation_h4_mse": 2.6450743425127903,
+      "rate_h1_mse": 0.2580638081360576,
+      "rate_h4_mse": 3.5714220165690165
+    }
+  },
+  "policy_selected_development_inflation_mse_ratio_to_source": 10.303208090759314,
+  "missing_target_rows": [
+    {
+      "origin": "2024Q4",
+      "target": "2025Q4",
+      "variable": "inflation",
+      "horizon": 4
+    },
+    {
+      "origin": "2025Q1",
+      "target": "2026Q1",
+      "variable": "inflation",
+      "horizon": 4
+    },
+    {
+      "origin": "2025Q3",
+      "target": "2025Q4",
+      "variable": "inflation",
+      "horizon": 1
+    },
+    {
+      "origin": "2025Q4",
+      "target": "2026Q1",
+      "variable": "inflation",
+      "horizon": 1
+    }
+  ],
+  "one_year_first_target": "2008Q4",
+  "one_year_last_target": "2026Q3",
+  "one_year_rate_target_count": 72,
+  "source_provenance_hashes_match": {
+    "docs/eolie_forecast_diagnosis_protocol.md": true,
+    "results/eolie_validation_observations.csv": true,
+    "src/eolie/forecast_diagnosis.py": true
+  },
+  "hashes": {
+    "scripts/audit_forecast_diagnosis.py": "a8d7da53c848d6bd1d3b490abe49a64141324082f2ea64b2ac3b995423e76949",
+    "src/eolie/model.py": "b26a85df8166a2c50b3e8b6d79f88150291b0d84528b14a02b3dcf441b93aaf6",
+    "src/eolie/forecast_diagnosis.py": "ed2bbbd144859e241fcf7d6f5cb0546819b9ac8f90ee8a45c0828a09714ee9a8",
+    "docs/eolie_forecast_diagnosis_protocol.md": "2c2f35baf529ecd51d9dfaa5b6e67fade3c910aebdf8c8885cae3ccb72e4dd6e",
+    "results/eolie_forecast_diagnosis_predictions.csv": "e405b9f373e35882566e7d275f1138204acff281744116331c8b0922910b5ce5",
+    "results/eolie_forecast_diagnosis_development.csv": "250aa1d8f791db0e74e68f1942b5d024b690b9bbf751ad1f4f6437471500bab9",
+    "results/eolie_forecast_diagnosis_metrics.csv": "120283981c7bcd6648158bc13e79fbbebfe057a81a0b0a110b5992a69d89bb7e"
+  }
+}

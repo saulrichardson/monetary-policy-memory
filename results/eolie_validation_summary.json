@@ -1,0 +1,605 @@
+{
+  "protocol": "docs/eolie_validation.md",
+  "training": [
+    "1984Q1",
+    "2007Q4"
+  ],
+  "training_n": 96,
+  "measurement_units": "Annualized log percentage points",
+  "observation_means": {
+    "inflation": 3.055526818423193,
+    "rate": 5.270232183732121
+  },
+  "common_shock_sd_multiplier": 0.7022358719802851,
+  "parameter_intervals": {
+    "intervals": {
+      "inflation_mean": [
+        2.1483985804714445,
+        4.002494767840183
+      ],
+      "rate_mean": [
+        3.8471270190685263,
+        6.873873445283136
+      ],
+      "shock_scale": [
+        0.6312893605171167,
+        0.7704537523095063
+      ]
+    },
+    "bootstrap_medians": {
+      "inflation_mean": 3.063821226493671,
+      "rate_mean": 5.2942959120911794,
+      "shock_scale": 0.6996091369961346
+    },
+    "draws": 400,
+    "method": "Percentile parametric bootstrap: simulate stationary Gaussian paths of training length from the fitted baseline, refit both sample means and the common innovation multiplier on each path. Conditional on fixed source parameters and measurement assumptions; finite-draw quantiles are approximate."
+  },
+  "training_observation_block_bootstrap_diagnostic": {
+    "block_4": {
+      "inflation_mean": [
+        2.700352782459425,
+        3.4720082509748442
+      ],
+      "rate_mean": [
+        4.420913696666905,
+        6.2007195083493825
+      ],
+      "shock_scale": [
+        1.1962428335348014,
+        1.991445555610532
+      ]
+    },
+    "block_8": {
+      "inflation_mean": [
+        2.604793463173863,
+        3.551003030432997
+      ],
+      "rate_mean": [
+        3.9981588862586315,
+        6.3520712020410155
+      ],
+      "shock_scale": [
+        0.8907493094400866,
+        1.6245177291775932
+      ]
+    },
+    "method": "Percentile circular-block bootstrap of the training observations; 400 resamples per block length, re-estimating both means and the common scale. Conditional on source structure, revised vintage, and the measurement map."
+  },
+  "block_bootstrap_scale_warning": "Joining blocks of observed levels creates artificial changes and inflates innovation-scale estimates. Retained to disclose the failed uncertainty method; these scale quantiles are not used as parameter confidence intervals. The block mean intervals remain descriptive data-based sensitivity checks.",
+  "source_params": {
+    "sigma": 2.0,
+    "gamma": 3.86,
+    "beta": 0.9902427357425654,
+    "markup": 0.25,
+    "gov_share": 0.17,
+    "calvo": 0.8,
+    "rho_z": 0.95,
+    "rho_g": 0.56,
+    "rho_m": 0.64,
+    "sd_z": 0.007,
+    "sd_g": 0.224,
+    "sd_m": 0.115
+  },
+  "source_policy": {
+    "rho": 0.8,
+    "phi_pi": 1.5,
+    "phi_x": 0.5,
+    "kind": "current",
+    "window": 1,
+    "decay": 0.0
+  },
+  "source_model_sha256": "b26a85df8166a2c50b3e8b6d79f88150291b0d84528b14a02b3dcf441b93aaf6",
+  "source_file_changed_during_run": false,
+  "seeds": {
+    "training_parameter_intervals": 20261201,
+    "forecast_error_intervals": 20261202
+  },
+  "metrics": [
+    {
+      "window": "primary_postpublication",
+      "variable": "inflation",
+      "horizon": 1,
+      "n": 15,
+      "calendar_quarters": 17,
+      "model_rmse": 1.5176527384248506,
+      "persistence_rmse": 1.9556706896140397,
+      "training_mean_rmse": 1.2153446524001004,
+      "model_bias": 0.11197858986620256,
+      "model_minus_persistence_mse": -1.521378011767006,
+      "model_minus_training_mean_mse": 0.8262072103309266,
+      "model_rmse_ci_block2": [
+        0.7978092659509416,
+        2.2282108861089784
+      ],
+      "persistence_rmse_ci_block2": [
+        1.0242941191236257,
+        2.8017987704190888
+      ],
+      "mse_difference_ci_block2": [
+        -3.845184918490101,
+        0.011808578048346804
+      ],
+      "training_mean_rmse_ci_block2": [
+        0.6658790086961343,
+        1.6915420613292855
+      ],
+      "mse_difference_vs_training_mean_ci_block2": [
+        -0.17619056016136064,
+        2.3090386988699407
+      ],
+      "model_bias_ci_block2": [
+        -0.6027221009208209,
+        0.7750897231451656
+      ],
+      "model_rmse_ci_block4": [
+        0.7650444578005919,
+        2.3222786191746865
+      ],
+      "persistence_rmse_ci_block4": [
+        0.9815337614026379,
+        2.935938793931699
+      ],
+      "mse_difference_ci_block4": [
+        -3.6431119862393,
+        -0.11127415432825445
+      ],
+      "training_mean_rmse_ci_block4": [
+        0.667058602028202,
+        1.770071358870476
+      ],
+      "mse_difference_vs_training_mean_ci_block4": [
+        -0.12315502978342661,
+        2.3306384743556685
+      ],
+      "model_bias_ci_block4": [
+        -0.44795502144148414,
+        0.6164008966799088
+      ],
+      "conditional_95pct_coverage": 1.0
+    },
+    {
+      "window": "primary_postpublication",
+      "variable": "inflation",
+      "horizon": 4,
+      "n": 12,
+      "calendar_quarters": 14,
+      "model_rmse": 1.2196373723255065,
+      "persistence_rmse": 2.4947007422142566,
+      "training_mean_rmse": 1.1499223880219813,
+      "model_bias": -0.0885595045072229,
+      "model_minus_persistence_mse": -4.736016473231296,
+      "model_minus_training_mean_mse": 0.1651938214988902,
+      "model_rmse_ci_block2": [
+        0.6502162746416187,
+        1.870630335191282
+      ],
+      "persistence_rmse_ci_block2": [
+        1.0542467051053932,
+        3.6511629252182494
+      ],
+      "mse_difference_ci_block2": [
+        -11.478597909422058,
+        -0.49147185092358614
+      ],
+      "training_mean_rmse_ci_block2": [
+        0.5784942330441014,
+        1.7160669581691783
+      ],
+      "mse_difference_vs_training_mean_ci_block2": [
+        -0.17060325197736184,
+        0.6446580677841288
+      ],
+      "model_bias_ci_block2": [
+        -0.8075024948257165,
+        0.4425374224863311
+      ],
+      "model_rmse_ci_block4": [
+        0.680982961216088,
+        1.8958935918997588
+      ],
+      "persistence_rmse_ci_block4": [
+        1.070657250746951,
+        3.6928401484422912
+      ],
+      "mse_difference_ci_block4": [
+        -11.024000979194719,
+        -0.4784890198425951
+      ],
+      "training_mean_rmse_ci_block4": [
+        0.6472046376295704,
+        1.7265910612211544
+      ],
+      "mse_difference_vs_training_mean_ci_block4": [
+        -0.1684483705863835,
+        0.6746117355334073
+      ],
+      "model_bias_ci_block4": [
+        -0.7534176714984914,
+        0.3104480873933553
+      ],
+      "conditional_95pct_coverage": 1.0
+    },
+    {
+      "window": "primary_postpublication",
+      "variable": "rate",
+      "horizon": 1,
+      "n": 17,
+      "calendar_quarters": 17,
+      "model_rmse": 0.25030867453954986,
+      "persistence_rmse": 0.5856105864245466,
+      "training_mean_rmse": 1.240852967815512,
+      "model_bias": 0.038894932923658754,
+      "model_minus_persistence_mse": -0.280285326382755,
+      "model_minus_training_mean_mse": -1.4770616551868176,
+      "model_rmse_ci_block2": [
+        0.1581930300521077,
+        0.3243726122277679
+      ],
+      "persistence_rmse_ci_block2": [
+        0.21271870910721585,
+        0.8951149962607138
+      ],
+      "mse_difference_ci_block2": [
+        -0.7173235365490758,
+        -0.0056384702123550325
+      ],
+      "training_mean_rmse_ci_block2": [
+        0.6732771068828121,
+        1.727709121379791
+      ],
+      "mse_difference_vs_training_mean_ci_block2": [
+        -2.9073147921908693,
+        -0.4133181647531715
+      ],
+      "model_bias_ci_block2": [
+        -0.10230425279017438,
+        0.17047954656537298
+      ],
+      "model_rmse_ci_block4": [
+        0.1777339487330117,
+        0.3035697016316021
+      ],
+      "persistence_rmse_ci_block4": [
+        0.22543797463931087,
+        0.8863681874108447
+      ],
+      "mse_difference_ci_block4": [
+        -0.7066089319633827,
+        0.0003923550652757708
+      ],
+      "training_mean_rmse_ci_block4": [
+        0.5274004920549363,
+        1.746469175284592
+      ],
+      "mse_difference_vs_training_mean_ci_block4": [
+        -2.98289978339103,
+        -0.23377291226191796
+      ],
+      "model_bias_ci_block4": [
+        -0.12216292263194198,
+        0.18793757500795805
+      ],
+      "conditional_95pct_coverage": 1.0
+    },
+    {
+      "window": "primary_postpublication",
+      "variable": "rate",
+      "horizon": 4,
+      "n": 14,
+      "calendar_quarters": 14,
+      "model_rmse": 0.7257630039523572,
+      "persistence_rmse": 1.5927462979232923,
+      "training_mean_rmse": 0.9774456538082364,
+      "model_bias": 0.1853495688203641,
+      "model_minus_persistence_mse": -2.0101088316424045,
+      "model_minus_training_mean_mse": -0.42866806824266185,
+      "model_rmse_ci_block2": [
+        0.5519842473507063,
+        0.8752830219961898
+      ],
+      "persistence_rmse_ci_block2": [
+        0.6976050999842631,
+        2.4450213067542053
+      ],
+      "mse_difference_ci_block2": [
+        -5.329403473959428,
+        0.032565821376660274
+      ],
+      "training_mean_rmse_ci_block2": [
+        0.5253585215015535,
+        1.3105481991330183
+      ],
+      "mse_difference_vs_training_mean_ci_block2": [
+        -1.0163227970514128,
+        0.13630201991245727
+      ],
+      "model_bias_ci_block2": [
+        -0.29987253060624663,
+        0.6425742386442587
+      ],
+      "model_rmse_ci_block4": [
+        0.5081427179504182,
+        0.8935085721057192
+      ],
+      "persistence_rmse_ci_block4": [
+        0.690680134591852,
+        2.397787981465814
+      ],
+      "mse_difference_ci_block4": [
+        -5.100914171871806,
+        0.020493349728298093
+      ],
+      "training_mean_rmse_ci_block4": [
+        0.4125556096237176,
+        1.350754179370725
+      ],
+      "mse_difference_vs_training_mean_ci_block4": [
+        -1.093743209835185,
+        0.1947206548971002
+      ],
+      "model_bias_ci_block4": [
+        -0.3811866625650813,
+        0.7087330304357927
+      ],
+      "conditional_95pct_coverage": 1.0
+    },
+    {
+      "window": "secondary_retrospective",
+      "variable": "inflation",
+      "horizon": 1,
+      "n": 12,
+      "calendar_quarters": 12,
+      "model_rmse": 1.1662855125716394,
+      "persistence_rmse": 1.2774980448130813,
+      "training_mean_rmse": 1.2976638864942374,
+      "model_bias": 0.42850524495821424,
+      "model_minus_persistence_mse": -0.2717793576667538,
+      "model_minus_training_mean_mse": -0.32370966547683794,
+      "model_rmse_ci_block2": [
+        0.7684992872703406,
+        1.521299353914163
+      ],
+      "persistence_rmse_ci_block2": [
+        0.8760409950040373,
+        1.602047664879529
+      ],
+      "mse_difference_ci_block2": [
+        -0.7923637545373644,
+        0.23832604971772764
+      ],
+      "training_mean_rmse_ci_block2": [
+        0.8640872861946354,
+        1.6448624223200203
+      ],
+      "mse_difference_vs_training_mean_ci_block2": [
+        -1.0285233914886347,
+        0.2025137491133176
+      ],
+      "model_bias_ci_block2": [
+        -0.07810046626709793,
+        0.9055321187765825
+      ],
+      "model_rmse_ci_block4": [
+        0.8354738576306799,
+        1.4711161712320242
+      ],
+      "persistence_rmse_ci_block4": [
+        0.8620617469924372,
+        1.5499148706487276
+      ],
+      "mse_difference_ci_block4": [
+        -0.6756032892581251,
+        0.1620537841788036
+      ],
+      "training_mean_rmse_ci_block4": [
+        0.965269277453227,
+        1.5012404602337974
+      ],
+      "mse_difference_vs_training_mean_ci_block4": [
+        -0.9495492412183023,
+        0.16760259081964354
+      ],
+      "model_bias_ci_block4": [
+        0.12052935358177226,
+        0.7581809263131148
+      ],
+      "conditional_95pct_coverage": 1.0
+    },
+    {
+      "window": "secondary_retrospective",
+      "variable": "inflation",
+      "horizon": 4,
+      "n": 9,
+      "calendar_quarters": 9,
+      "model_rmse": 1.0044416019174844,
+      "persistence_rmse": 1.2198450551259843,
+      "training_mean_rmse": 1.1593319818245205,
+      "model_bias": 0.5822761305312874,
+      "model_minus_persistence_mse": -0.47911902685275337,
+      "model_minus_training_mean_mse": -0.33514771241860797,
+      "model_rmse_ci_block2": [
+        0.5191370970609033,
+        1.3588077148548978
+      ],
+      "persistence_rmse_ci_block2": [
+        0.7786428484346435,
+        1.622581022986894
+      ],
+      "mse_difference_ci_block2": [
+        -1.1074688487875917,
+        0.17119549481136045
+      ],
+      "training_mean_rmse_ci_block2": [
+        0.7013091362196902,
+        1.492060332584395
+      ],
+      "mse_difference_vs_training_mean_ci_block2": [
+        -0.5884552043879513,
+        -0.09505920367508726
+      ],
+      "model_bias_ci_block2": [
+        0.046883900989786974,
+        1.1467283819021004
+      ],
+      "model_rmse_ci_block4": [
+        0.49832772042408036,
+        1.3442811405325628
+      ],
+      "persistence_rmse_ci_block4": [
+        0.778508980916808,
+        1.557088440498539
+      ],
+      "mse_difference_ci_block4": [
+        -1.0559259984070706,
+        -0.024558239681023872
+      ],
+      "training_mean_rmse_ci_block4": [
+        0.6734979261853813,
+        1.4976335276683326
+      ],
+      "mse_difference_vs_training_mean_ci_block4": [
+        -0.4806461846472713,
+        -0.20278036738520475
+      ],
+      "model_bias_ci_block4": [
+        0.022388504981170954,
+        1.1612473225435354
+      ],
+      "conditional_95pct_coverage": 1.0
+    },
+    {
+      "window": "secondary_retrospective",
+      "variable": "rate",
+      "horizon": 1,
+      "n": 12,
+      "calendar_quarters": 12,
+      "model_rmse": 0.45924496019661865,
+      "persistence_rmse": 0.25877325539327006,
+      "training_mean_rmse": 3.6523091029873638,
+      "model_bias": 0.42829150619911865,
+      "model_minus_persistence_mse": 0.14394233575916326,
+      "model_minus_training_mean_mse": -13.128455850298367,
+      "model_rmse_ci_block2": [
+        0.3396671702183227,
+        0.5723964790861786
+      ],
+      "persistence_rmse_ci_block2": [
+        0.18381413383810208,
+        0.33550465627399084
+      ],
+      "mse_difference_ci_block2": [
+        0.06198637525280934,
+        0.22731905100748842
+      ],
+      "training_mean_rmse_ci_block2": [
+        3.2265159464053355,
+        4.059287011729254
+      ],
+      "mse_difference_vs_training_mean_ci_block2": [
+        -16.226941926552936,
+        -10.224237576386212
+      ],
+      "model_bias_ci_block2": [
+        0.32230114759994105,
+        0.5455776901929578
+      ],
+      "model_rmse_ci_block4": [
+        0.3177453565105885,
+        0.5775314888174969
+      ],
+      "persistence_rmse_ci_block4": [
+        0.20319445744170475,
+        0.3207904297720384
+      ],
+      "mse_difference_ci_block4": [
+        0.04643089162375539,
+        0.23179151392729738
+      ],
+      "training_mean_rmse_ci_block4": [
+        3.109588186681388,
+        4.117654182816029
+      ],
+      "mse_difference_vs_training_mean_ci_block4": [
+        -16.699596245913927,
+        -9.551416813956191
+      ],
+      "model_bias_ci_block4": [
+        0.29775840992915276,
+        0.5521068128558433
+      ],
+      "conditional_95pct_coverage": 1.0
+    },
+    {
+      "window": "secondary_retrospective",
+      "variable": "rate",
+      "horizon": 4,
+      "n": 9,
+      "calendar_quarters": 9,
+      "model_rmse": 1.6242325460200022,
+      "persistence_rmse": 0.7516606473877877,
+      "training_mean_rmse": 3.3918704138825713,
+      "model_bias": 1.58631372425305,
+      "model_minus_persistence_mse": 2.0731376347191905,
+      "model_minus_training_mean_mse": -8.866653541021305,
+      "model_rmse_ci_block2": [
+        1.3210329457901748,
+        1.9003140303696224
+      ],
+      "persistence_rmse_ci_block2": [
+        0.5909431914775726,
+        0.8792537512141027
+      ],
+      "mse_difference_ci_block2": [
+        1.0681543520138186,
+        3.134316780668517
+      ],
+      "training_mean_rmse_ci_block2": [
+        3.051508835300321,
+        3.7260969252795477
+      ],
+      "mse_difference_vs_training_mean_ci_block2": [
+        -10.316833364774347,
+        -7.49960886182771
+      ],
+      "model_bias_ci_block2": [
+        1.3128470275757547,
+        1.8783760499527105
+      ],
+      "model_rmse_ci_block4": [
+        1.3093589423706904,
+        1.8872842624085926
+      ],
+      "persistence_rmse_ci_block4": [
+        0.6151914923746555,
+        0.8665410654637352
+      ],
+      "mse_difference_ci_block4": [
+        1.0214081241611936,
+        3.097579325336084
+      ],
+      "training_mean_rmse_ci_block4": [
+        3.036553805956416,
+        3.719589598141158
+      ],
+      "mse_difference_vs_training_mean_ci_block4": [
+        -10.31673864903549,
+        -7.416568433007125
+      ],
+      "model_bias_ci_block4": [
+        1.3033654930261704,
+        1.8692619554799295
+      ],
+      "conditional_95pct_coverage": 1.0
+    }
+  ],
+  "checks": {
+    "dense_vs_recursive_loglik_error": 1.4210854715202004e-14,
+    "common_scale_point_prediction_invariance_error": 0.0,
+    "future_perturbation_prefix_prediction_error": 0.0,
+    "missing_inflation_vs_scalar_rate_update_error": 0.0
+  },
+  "interpretation": "External baseline-policy forecasting check; not validation of an unimplemented AIT intervention.",
+  "training_mean_baseline_status": "Diagnostic added after primary persistence scores to distinguish structural predictive value from simple mean reversion; no evaluation refitting.",
+  "forecast_bootstrap_timing": "Resample full quarterly target grids with paired NaNs for missing outcomes, so a missing quarter is not silently compressed out of a calendar block.",
+  "limitations": "Revised-vintage data; fixed source propagation; source-informed training; small post-publication sample; no ELB or changing policy rule; CPI observation bridge; zero observation noise."
+}

@@ -1,0 +1,7639 @@
+[
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "current",
+    "window": 1,
+    "decay": 0,
+    "k_pi": 0.571666567945423,
+    "k_x": 0.10658775521651,
+    "inflation_sd": 2.2311346614570278,
+    "output_gap_sd": 2.4619626072923633,
+    "rate_sd": 3.132691728870582,
+    "rate_change_sd": 1.4109426419996332,
+    "loss": 11.23549690662346,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 2.1784796189194822e-11,
+    "feasible": true,
+    "equilibrium_residual": 1.1102230246251565e-15,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 0.0,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": false,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ]
+    ],
+    "grid_feasible_count": 5,
+    "converged_starts": 6,
+    "converged_loss_spread": 2.312994240583066e-11,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": false,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.1
+        ],
+        "point": [
+          1.0,
+          0.5716665249015599,
+          0.10658776683218193
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 11.23549690664659,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8,
+          0.025
+        ],
+        "point": [
+          1.0,
+          0.5716666091558605,
+          0.10658774408884825
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 11.235496906646068,
+        "message": "Optimization terminated successfully",
+        "iterations": 5
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.025
+        ],
+        "point": [
+          1.0,
+          0.571666567945423,
+          0.10658775521651
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 11.23549690662346,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.1,
+          0.025
+        ],
+        "point": [
+          1.0,
+          0.5716666089452023,
+          0.1065877441477977
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 11.235496906632259,
+        "message": "Optimization terminated successfully",
+        "iterations": 9
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1
+        ],
+        "point": [
+          1.0,
+          0.5716665411085255,
+          0.10658776245994996
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 11.235496906629058,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1
+        ],
+        "point": [
+          1.0,
+          0.571666563901743,
+          0.10658775630456427
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 11.235496906646565,
+        "message": "Optimization terminated successfully",
+        "iterations": 6
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 6,
+    "seconds": 0.02463570807594806,
+    "scenario": "published",
+    "category": "reference"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "rolling",
+    "window": 13,
+    "decay": 0,
+    "k_pi": 1.8724819013732483,
+    "k_x": 0.15629088285659695,
+    "inflation_sd": 2.0720816971027576,
+    "output_gap_sd": 2.2798597084155485,
+    "rate_sd": 3.132691728897629,
+    "rate_change_sd": 1.2539189785100038,
+    "loss": 9.687557998890945,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 4.8831605425903035e-11,
+    "feasible": true,
+    "equilibrium_residual": 6.439293542825908e-15,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 6.0,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": false,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ]
+    ],
+    "grid_feasible_count": 15,
+    "converged_starts": 6,
+    "converged_loss_spread": 9.019984759106592e-11,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": false,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8,
+          0.1
+        ],
+        "point": [
+          0.9999999999999998,
+          1.872487308841159,
+          0.1562907236111427
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.687557998951705,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8,
+          0.1
+        ],
+        "point": [
+          0.9999999999999949,
+          1.8724820337422263,
+          0.15629087894775393
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.687557998981145,
+        "message": "Optimization terminated successfully",
+        "iterations": 6
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.1
+        ],
+        "point": [
+          0.9999999999999989,
+          1.8724892920788567,
+          0.15629066520991583
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.687557998952288,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.5,
+          4.0,
+          0.1
+        ],
+        "point": [
+          0.9999999999997767,
+          1.8724798595781604,
+          0.15629094297655596
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.687557998952508,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1
+        ],
+        "point": [
+          0.9999999999997461,
+          1.8724842487370772,
+          0.15629081372393486
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.687557998953224,
+        "message": "Optimization terminated successfully",
+        "iterations": 10
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1
+        ],
+        "point": [
+          1.0,
+          1.8724819013732483,
+          0.15629088285659695
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.687557998890945,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 6,
+    "seconds": 0.07894799998030066,
+    "scenario": "published",
+    "category": "reference"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "geometric",
+    "window": 1,
+    "decay": 0.9230769230769031,
+    "k_pi": 2.6829017399370345,
+    "k_x": 0.16234112409834628,
+    "inflation_sd": 2.021152630405996,
+    "output_gap_sd": 2.269144781442883,
+    "rate_sd": 3.1326917289272243,
+    "rate_change_sd": 1.282866841804973,
+    "loss": 9.430351143916328,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 7.842704263794076e-11,
+    "feasible": true,
+    "equilibrium_residual": 1.5987211554602254e-14,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 11.999999999996632,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": true,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ],
+      [
+        0.0,
+        0.9230769230769231
+      ]
+    ],
+    "grid_feasible_count": 33,
+    "converged_starts": 8,
+    "converged_loss_spread": 1.0447287479564693e-10,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": true,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          4.0,
+          0.1,
+          0.9230769230769231
+        ],
+        "point": [
+          0.9999999999998817,
+          2.6828961580868063,
+          0.1623412462631158,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.430351144019019,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8,
+          0.1,
+          0.8
+        ],
+        "point": [
+          1.0,
+          2.68289446722049,
+          0.16234128327573905,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.430351144002202,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8,
+          0.1,
+          0.9230769230769231
+        ],
+        "point": [
+          1.0,
+          2.682899852296908,
+          0.16234116540304197,
+          0.9230769230768254
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.430351144017624,
+        "message": "Optimization terminated successfully",
+        "iterations": 9
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8,
+          0.1,
+          0.8
+        ],
+        "point": [
+          0.9999999999999981,
+          2.682901452905997,
+          0.1623411303685388,
+          0.9230769230769225
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.430351144018559,
+        "message": "Optimization terminated successfully",
+        "iterations": 10
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.5,
+          4.0,
+          0.1,
+          0.9230769230769231
+        ],
+        "point": [
+          1.0,
+          2.68290435062968,
+          0.16234106694267603,
+          0.9230769230767419
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.4303511440208,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.1,
+          0.3
+        ],
+        "point": [
+          1.0,
+          2.6828967464738627,
+          0.16234123338434128,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.43035114401808,
+        "message": "Optimization terminated successfully",
+        "iterations": 13
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1,
+          0.85
+        ],
+        "point": [
+          0.999999999999984,
+          2.6828956097399796,
+          0.16234125826566892,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.430351144018443,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1,
+          0.85
+        ],
+        "point": [
+          1.0,
+          2.6829017399370345,
+          0.16234112409834628,
+          0.9230769230769031
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.430351143916328,
+        "message": "Optimization terminated successfully",
+        "iterations": 14
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 18,
+    "seconds": 0.06085770798381418,
+    "scenario": "published",
+    "category": "reference"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "current",
+    "window": 1,
+    "decay": 0,
+    "k_pi": 1.218494170701256,
+    "k_x": 0.2382275230629556,
+    "inflation_sd": 1.5843357879293574,
+    "output_gap_sd": 1.640327436384019,
+    "rate_sd": 3.1326917290802108,
+    "rate_change_sd": 1.5865179394583682,
+    "loss": 5.397069136856857,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 2.3141355498523808e-10,
+    "feasible": true,
+    "equilibrium_residual": 5.551115123125783e-16,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 0.0,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": false,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ]
+    ],
+    "grid_feasible_count": 9,
+    "converged_starts": 7,
+    "converged_loss_spread": 2.9062974249427498e-11,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": false,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8,
+          0.25
+        ],
+        "point": [
+          1.0,
+          1.2184943038369596,
+          0.2382274759638963
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 5.397069136885149,
+        "message": "Optimization terminated successfully",
+        "iterations": 6
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8,
+          0.1
+        ],
+        "point": [
+          0.9999999999999984,
+          1.2184942048526102,
+          0.23822751089311095
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 5.3970691368858885,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.1
+        ],
+        "point": [
+          0.9999999999999989,
+          1.218494175313734,
+          0.23822752133497152
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 5.397069136881594,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.025
+        ],
+        "point": [
+          1.0,
+          1.218494170701256,
+          0.2382275230629556
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 5.397069136856857,
+        "message": "Optimization terminated successfully",
+        "iterations": 9
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.571666567945423,
+          0.10658775521651
+        ],
+        "point": [
+          1.0,
+          1.2184943181587506,
+          0.23822747091424862
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 5.3970691368840376,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1
+        ],
+        "point": [
+          1.0,
+          1.2184942932638834,
+          0.23822747969208957
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 5.39706913688592,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1
+        ],
+        "point": [
+          1.0,
+          1.2184943643189978,
+          0.23822745461663275
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 5.39706913688589,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 6,
+    "seconds": 0.03053216601256281,
+    "scenario": "estimated_absolute",
+    "category": "estimated_scale"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "rolling",
+    "window": 13,
+    "decay": 0,
+    "k_pi": 5.77021162223654,
+    "k_x": 0.457513006094283,
+    "inflation_sd": 1.4942322364728882,
+    "output_gap_sd": 1.3936927911436037,
+    "rate_sd": 3.1326917288770977,
+    "rate_change_sd": 1.6080840412709,
+    "loss": 4.371384721963917,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 2.830047307611494e-11,
+    "feasible": true,
+    "equilibrium_residual": 4.884981308350689e-15,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 6.0,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": false,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ]
+    ],
+    "grid_feasible_count": 24,
+    "converged_starts": 7,
+    "converged_loss_spread": 8.37081515214777e-11,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": false,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          4.0,
+          0.25
+        ],
+        "point": [
+          1.0,
+          5.77021162223654,
+          0.457513006094283
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 4.371384721963917,
+        "message": "Optimization terminated successfully",
+        "iterations": 10
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8,
+          0.25
+        ],
+        "point": [
+          1.0,
+          5.770191180930124,
+          0.457513572093438
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 4.3713847219840645,
+        "message": "Optimization terminated successfully",
+        "iterations": 10
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8,
+          0.1
+        ],
+        "point": [
+          1.0,
+          5.770206938743795,
+          0.4575131357704728
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 4.371384721969057,
+        "message": "Optimization terminated successfully",
+        "iterations": 11
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.5,
+          4.0,
+          0.25
+        ],
+        "point": [
+          1.0,
+          5.770190125452546,
+          0.4575136012968172
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 4.3713847219979245,
+        "message": "Optimization terminated successfully",
+        "iterations": 9
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8724819013732483,
+          0.15629088285659695
+        ],
+        "point": [
+          1.0,
+          5.770200509881101,
+          0.4575133137803477
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 4.3713847219738415,
+        "message": "Optimization terminated successfully",
+        "iterations": 11
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1
+        ],
+        "point": [
+          1.0,
+          5.77025997145112,
+          0.4575116672989877
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 4.371384722047625,
+        "message": "Optimization terminated successfully",
+        "iterations": 9
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1
+        ],
+        "point": [
+          0.9999999999999999,
+          5.770196634180837,
+          0.4575134211166311
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 4.371384721966082,
+        "message": "Optimization terminated successfully",
+        "iterations": 12
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 6,
+    "seconds": 0.12218824995215982,
+    "scenario": "estimated_absolute",
+    "category": "estimated_scale"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "geometric",
+    "window": 1,
+    "decay": 0.9230769230769231,
+    "k_pi": 8.0,
+    "k_x": 0.5008389900581228,
+    "inflation_sd": 1.4661028257851034,
+    "output_gap_sd": 1.3574022068012492,
+    "rate_sd": 3.132691728848844,
+    "rate_change_sd": 1.6449394034874947,
+    "loss": 4.188273396163926,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 4.6629367034256575e-14,
+    "feasible": true,
+    "equilibrium_residual": 2.886579864025407e-15,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 12.000000000000009,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": true,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ],
+      [
+        0.0,
+        0.9230769230769231
+      ]
+    ],
+    "grid_feasible_count": 61,
+    "converged_starts": 9,
+    "converged_loss_spread": 4.2861714177888643e-11,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": true,
+    "decay_at_boundary": true,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          4.0,
+          0.25,
+          0.9230769230769231
+        ],
+        "point": [
+          1.0,
+          8.0,
+          0.5008389900493078,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 4.188273396167625,
+        "message": "Optimization terminated successfully",
+        "iterations": 11
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8,
+          0.25,
+          0.8
+        ],
+        "point": [
+          0.9999999999999999,
+          7.999999999999999,
+          0.5008389900580886,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 4.188273396163946,
+        "message": "Optimization terminated successfully",
+        "iterations": 13
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          4.0,
+          0.25,
+          0.8
+        ],
+        "point": [
+          1.0,
+          8.0,
+          0.5008389900580195,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 4.188273396163974,
+        "message": "Optimization terminated successfully",
+        "iterations": 9
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          4.0,
+          0.1,
+          0.9230769230769231
+        ],
+        "point": [
+          1.0,
+          7.999999999999997,
+          0.5008389900376403,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 4.188273396172543,
+        "message": "Optimization terminated successfully",
+        "iterations": 11
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.5,
+          4.0,
+          0.25,
+          0.8
+        ],
+        "point": [
+          1.0,
+          7.999999999999998,
+          0.5008389899561633,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 4.188273396206788,
+        "message": "Optimization terminated successfully",
+        "iterations": 10
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8,
+          0.25,
+          0.3
+        ],
+        "point": [
+          0.9999999999999983,
+          7.9999999999997575,
+          0.5008389900578739,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 4.18827339616404,
+        "message": "Optimization terminated successfully",
+        "iterations": 16
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          2.6829017399370345,
+          0.16234112409834628,
+          0.9230769230769031
+        ],
+        "point": [
+          1.0,
+          8.0,
+          0.5008389900576375,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 4.1882733961641225,
+        "message": "Optimization terminated successfully",
+        "iterations": 12
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1,
+          0.85
+        ],
+        "point": [
+          1.0,
+          8.0,
+          0.5008389900581228,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 4.188273396163926,
+        "message": "Optimization terminated successfully",
+        "iterations": 11
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1,
+          0.85
+        ],
+        "point": [
+          1.0,
+          7.999999999999999,
+          0.5008389900580932,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 4.188273396163949,
+        "message": "Optimization terminated successfully",
+        "iterations": 15
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 18,
+    "seconds": 0.08112824999261647,
+    "scenario": "estimated_absolute",
+    "category": "estimated_scale"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "current",
+    "window": 1,
+    "decay": 0,
+    "k_pi": 0.6236469217568077,
+    "k_x": 0.10758615877057204,
+    "inflation_sd": 2.2389900645947107,
+    "output_gap_sd": 2.3823166480438793,
+    "rate_sd": 3.1326917288574694,
+    "rate_change_sd": 1.3836544583918184,
+    "loss": 10.88478427026189,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 8.672174089952023e-12,
+    "feasible": true,
+    "equilibrium_residual": 6.661338147750939e-16,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 0.0,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": false,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ]
+    ],
+    "grid_feasible_count": 6,
+    "converged_starts": 7,
+    "converged_loss_spread": 6.293632281995087e-12,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": false,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.1
+        ],
+        "point": [
+          0.9999999999999838,
+          0.6236469294691117,
+          0.10758615615178459
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.88478427026815,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.025
+        ],
+        "point": [
+          1.0,
+          0.6236468871955266,
+          0.1075861704964583
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.884784270268138,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8,
+          0.025
+        ],
+        "point": [
+          1.0,
+          0.6236469217568077,
+          0.10758615877057204
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.88478427026189,
+        "message": "Optimization terminated successfully",
+        "iterations": 6
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.1,
+          0.025
+        ],
+        "point": [
+          0.9999999999999895,
+          0.6236469286266714,
+          0.10758615643781264
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.884784270267577,
+        "message": "Optimization terminated successfully",
+        "iterations": 9
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.218494170701256,
+          0.2382275230629556
+        ],
+        "point": [
+          1.0,
+          0.6236469076217093,
+          0.1075861635652334
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.884784270268185,
+        "message": "Optimization terminated successfully",
+        "iterations": 12
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1
+        ],
+        "point": [
+          1.0,
+          0.6236468906279227,
+          0.10758616933200328
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.884784270267263,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1
+        ],
+        "point": [
+          0.9999999999999933,
+          0.6236469464901137,
+          0.10758615037609626
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.884784270268025,
+        "message": "Optimization terminated successfully",
+        "iterations": 6
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 6,
+    "seconds": 0.03253795800264925,
+    "scenario": "estimated_composition",
+    "category": "empirical_composition"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "rolling",
+    "window": 13,
+    "decay": 0,
+    "k_pi": 2.35485988150947,
+    "k_x": 0.1893655732750754,
+    "inflation_sd": 2.1160099018063967,
+    "output_gap_sd": 2.138886179279105,
+    "rate_sd": 3.132691728990837,
+    "rate_change_sd": 1.2826761267807814,
+    "loss": 9.248607141831638,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 1.4203971332449328e-10,
+    "feasible": true,
+    "equilibrium_residual": 2.55351295663786e-15,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 6.0,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": false,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ]
+    ],
+    "grid_feasible_count": 18,
+    "converged_starts": 7,
+    "converged_loss_spread": 1.6403944869125553e-10,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": false,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8,
+          0.1
+        ],
+        "point": [
+          1.0,
+          2.354867747154145,
+          0.18936531006424423
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.248607141958688,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8,
+          0.1
+        ],
+        "point": [
+          0.9999999999999973,
+          2.354861446594445,
+          0.18936552090021674
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.248607141861875,
+        "message": "Optimization terminated successfully",
+        "iterations": 6
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          4.0,
+          0.1
+        ],
+        "point": [
+          1.0,
+          2.354859708571677,
+          0.18936557903211046
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.248607141968627,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.5,
+          4.0,
+          0.1
+        ],
+        "point": [
+          0.9999999999999998,
+          2.35485988150947,
+          0.1893655732750754
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.248607141831638,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          5.77021162223654,
+          0.457513006094283
+        ],
+        "point": [
+          0.9999999999999998,
+          2.354869016207358,
+          0.18936526760282724
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.24860714195876,
+        "message": "Optimization terminated successfully",
+        "iterations": 13
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1
+        ],
+        "point": [
+          0.9999999999999966,
+          2.354859579302269,
+          0.18936558335168102
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.248607141995677,
+        "message": "Optimization terminated successfully",
+        "iterations": 9
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1
+        ],
+        "point": [
+          1.0,
+          2.3548645279520772,
+          0.18936541777542015
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.248607141966435,
+        "message": "Optimization terminated successfully",
+        "iterations": 9
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 6,
+    "seconds": 0.10095137497410178,
+    "scenario": "estimated_composition",
+    "category": "empirical_composition"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "geometric",
+    "window": 1,
+    "decay": 0.9230769230769214,
+    "k_pi": 3.3995359102017764,
+    "k_x": 0.20099997843006864,
+    "inflation_sd": 2.061236561108882,
+    "output_gap_sd": 2.1250003527262407,
+    "rate_sd": 3.132691728956702,
+    "rate_change_sd": 1.3125528406463094,
+    "loss": 8.960597809312093,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 1.0790479620936821e-10,
+    "feasible": true,
+    "equilibrium_residual": 2.3092638912203256e-14,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 11.999999999999709,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": true,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ],
+      [
+        0.0,
+        0.9230769230769231
+      ]
+    ],
+    "grid_feasible_count": 41,
+    "converged_starts": 9,
+    "converged_loss_spread": 1.256061921139917e-10,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": true,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          4.0,
+          0.1,
+          0.9230769230769231
+        ],
+        "point": [
+          0.9999999999999989,
+          3.3995430950432883,
+          0.20099980211830215,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.960597809437699,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8,
+          0.1,
+          0.9230769230769231
+        ],
+        "point": [
+          0.9999999999999957,
+          3.399535443474833,
+          0.20099998985683562,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.960597809425837,
+        "message": "Optimization terminated successfully",
+        "iterations": 19
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8,
+          0.1,
+          0.8
+        ],
+        "point": [
+          1.0,
+          3.3995405298596264,
+          0.2009998650578822,
+          0.9230769230769224
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.960597809429501,
+        "message": "Optimization terminated successfully",
+        "iterations": 10
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8,
+          0.1,
+          0.8
+        ],
+        "point": [
+          0.9999999999999842,
+          3.3995354133058884,
+          0.2009999905995852,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.960597809414262,
+        "message": "Optimization terminated successfully",
+        "iterations": 12
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.5,
+          4.0,
+          0.25,
+          0.9230769230769231
+        ],
+        "point": [
+          1.0,
+          3.3995269880289554,
+          0.20100019732026583,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.96059780943547,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.1,
+          0.3
+        ],
+        "point": [
+          0.9999999999999979,
+          3.399537564481054,
+          0.2009999378203631,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.960597809406428,
+        "message": "Optimization terminated successfully",
+        "iterations": 12
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          8.0,
+          0.5008389900581228,
+          0.9230769230769231
+        ],
+        "point": [
+          0.9999999999999978,
+          3.399539781881226,
+          0.20099988341749958,
+          0.9230769230769228
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.960597809394784,
+        "message": "Optimization terminated successfully",
+        "iterations": 12
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1,
+          0.85
+        ],
+        "point": [
+          1.0,
+          3.399537741457117,
+          0.20099993347282,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.960597809430753,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1,
+          0.85
+        ],
+        "point": [
+          0.9999999999999988,
+          3.3995359102017764,
+          0.20099997843006864,
+          0.9230769230769214
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.960597809312093,
+        "message": "Optimization terminated successfully",
+        "iterations": 14
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 18,
+    "seconds": 0.0802168749505654,
+    "scenario": "estimated_composition",
+    "category": "empirical_composition"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "current",
+    "window": 1,
+    "decay": 0,
+    "k_pi": 0.5070582596643711,
+    "k_x": 0.08664901620881939,
+    "inflation_sd": 2.624115716763976,
+    "output_gap_sd": 2.8380298356568234,
+    "rate_sd": 3.1326917288638727,
+    "rate_change_sd": 1.4079299335102027,
+    "loss": 15.136671792407853,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 1.5075496406780076e-11,
+    "feasible": true,
+    "equilibrium_residual": 6.661338147750939e-16,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 0.0,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": false,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ]
+    ],
+    "grid_feasible_count": 4,
+    "converged_starts": 7,
+    "converged_loss_spread": 1.6767032207098964e-11,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": false,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.1
+        ],
+        "point": [
+          1.0,
+          0.507058273090431,
+          0.08664901202967494
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 15.136671792418822,
+        "message": "Optimization terminated successfully",
+        "iterations": 6
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.025
+        ],
+        "point": [
+          1.0,
+          0.507058229849585,
+          0.08664902548429854
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 15.136671792423712,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.1,
+          0.025
+        ],
+        "point": [
+          1.0,
+          0.5070582788955945,
+          0.08664901022280817
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 15.136671792422668,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.1,
+          0.1
+        ],
+        "point": [
+          0.999999999999921,
+          0.5070582868736037,
+          0.08664900774005774
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 15.13667179242462,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6236469217568077,
+          0.10758615877057204
+        ],
+        "point": [
+          0.9999999999999896,
+          0.5070582667237615,
+          0.08664901401008107
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 15.136671792424469,
+        "message": "Optimization terminated successfully",
+        "iterations": 12
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1
+        ],
+        "point": [
+          1.0,
+          0.5070582596643711,
+          0.08664901620881939
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 15.136671792407853,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1
+        ],
+        "point": [
+          0.9999999999999966,
+          0.507058211510322,
+          0.08664903119269639
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 15.136671792409489,
+        "message": "Optimization terminated successfully",
+        "iterations": 9
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 6,
+    "seconds": 0.03448591602500528,
+    "scenario": "profile_productivity_lower",
+    "category": "empirical_composition"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "rolling",
+    "window": 13,
+    "decay": 0,
+    "k_pi": 1.7255103498672952,
+    "k_x": 0.1413099384822344,
+    "inflation_sd": 2.4655805800953776,
+    "output_gap_sd": 2.605806590064084,
+    "rate_sd": 3.13269172892858,
+    "rate_change_sd": 1.2593361034263564,
+    "loss": 13.06559073113482,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 7.9782846995613e-11,
+    "feasible": true,
+    "equilibrium_residual": 1.7763568394002505e-15,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 6.0,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": false,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ]
+    ],
+    "grid_feasible_count": 14,
+    "converged_starts": 7,
+    "converged_loss_spread": 1.7291235110405978e-10,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": false,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8,
+          0.1
+        ],
+        "point": [
+          1.0,
+          1.7255103498672952,
+          0.1413099384822344
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 13.06559073113482,
+        "message": "Optimization terminated successfully",
+        "iterations": 6
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8,
+          0.1
+        ],
+        "point": [
+          0.9999999999999808,
+          1.725515361710782,
+          0.141309766154451
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 13.065590731247879,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.5,
+          4.0,
+          0.1
+        ],
+        "point": [
+          1.0,
+          1.7255121932909923,
+          0.14130987509614557
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 13.065590731187289,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.1
+        ],
+        "point": [
+          1.0,
+          1.725513136820542,
+          0.1413098426517348
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 13.065590731228356,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          2.35485988150947,
+          0.1893655732750754
+        ],
+        "point": [
+          1.0,
+          1.7255135137742759,
+          0.14130982969027978
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 13.065590731239574,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1
+        ],
+        "point": [
+          0.999999999999993,
+          1.7255136838372558,
+          0.14130982383652058
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 13.065590731307733,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1
+        ],
+        "point": [
+          1.0,
+          1.7255117756286835,
+          0.1413098894521081
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 13.0655907312292,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 6,
+    "seconds": 0.08751066692639142,
+    "scenario": "profile_productivity_lower",
+    "category": "empirical_composition"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "geometric",
+    "window": 1,
+    "decay": 0.9230769230769231,
+    "k_pi": 2.4954290529602976,
+    "k_x": 0.14888305980895775,
+    "inflation_sd": 2.4088970301411785,
+    "output_gap_sd": 2.5903658337460587,
+    "rate_sd": 3.1326917289253235,
+    "rate_change_sd": 1.2931837612303196,
+    "loss": 12.709055203831445,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 7.652634081978249e-11,
+    "feasible": true,
+    "equilibrium_residual": 3.1086244689504383e-15,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 12.000000000000009,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": true,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ],
+      [
+        0.0,
+        0.9230769230769231
+      ]
+    ],
+    "grid_feasible_count": 30,
+    "converged_starts": 9,
+    "converged_loss_spread": 7.975131666171364e-11,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": true,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          4.0,
+          0.1,
+          0.9230769230769231
+        ],
+        "point": [
+          0.9999999999999991,
+          2.4954387735266796,
+          0.14888281371305334,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 12.70905520389769,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8,
+          0.1,
+          0.9230769230769231
+        ],
+        "point": [
+          0.9999999999998674,
+          2.495439899544176,
+          0.14888278521097276,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 12.70905520385762,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8,
+          0.1,
+          0.8
+        ],
+        "point": [
+          0.9999999999999997,
+          2.495442496823817,
+          0.14888271945726822,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 12.709055203876085,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8,
+          0.1,
+          0.9230769230769231
+        ],
+        "point": [
+          1.0,
+          2.4954368577938024,
+          0.14888286221187738,
+          0.9230769230768958
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 12.709055203895883,
+        "message": "Optimization terminated successfully",
+        "iterations": 13
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.5,
+          4.0,
+          0.1,
+          0.9230769230769231
+        ],
+        "point": [
+          1.0,
+          2.4954368838032184,
+          0.14888286154738056,
+          0.9230769230676272
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 12.709055203911197,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.1,
+          0.3
+        ],
+        "point": [
+          0.9999999999999782,
+          2.495437747582891,
+          0.14888283968592167,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 12.709055203896378,
+        "message": "Optimization terminated successfully",
+        "iterations": 12
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          3.3995359102017764,
+          0.20099997843006864,
+          0.9230769230769214
+        ],
+        "point": [
+          0.9999999999994984,
+          2.4954290529602976,
+          0.14888305980895775,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 12.709055203831445,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1,
+          0.85
+        ],
+        "point": [
+          1.0,
+          2.4954394599975442,
+          0.14888279633511847,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 12.709055203891003,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1,
+          0.85
+        ],
+        "point": [
+          1.0,
+          2.4954376550981414,
+          0.14888284202754107,
+          0.9230769230768539
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 12.709055203893252,
+        "message": "Optimization terminated successfully",
+        "iterations": 11
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 18,
+    "seconds": 0.06313154194504023,
+    "scenario": "profile_productivity_lower",
+    "category": "empirical_composition"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "current",
+    "window": 1,
+    "decay": 0,
+    "k_pi": 0.9349390785036162,
+    "k_x": 0.17181394719494744,
+    "inflation_sd": 1.683104136597182,
+    "output_gap_sd": 1.7557851603779293,
+    "rate_sd": 3.1326917289111536,
+    "rate_change_sd": 1.3857965537467727,
+    "loss": 6.111896213401663,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 6.235634231188669e-11,
+    "feasible": true,
+    "equilibrium_residual": 2.220446049250313e-16,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 0.0,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": false,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ]
+    ],
+    "grid_feasible_count": 8,
+    "converged_starts": 7,
+    "converged_loss_spread": 1.7338130930966145e-11,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": false,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8,
+          0.1
+        ],
+        "point": [
+          0.9999999999999984,
+          0.9349390162101946,
+          0.1718139702331225
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 6.1118962134184525,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.1
+        ],
+        "point": [
+          1.0,
+          0.9349391226847569,
+          0.17181393081119228
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 6.1118962134188335,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.025
+        ],
+        "point": [
+          0.9999999999999978,
+          0.9349390370933881,
+          0.17181396250130426
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 6.111896213418424,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8,
+          0.025
+        ],
+        "point": [
+          1.0,
+          0.9349391344231079,
+          0.1718139264817205
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 6.111896213407935,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.5070582596643711,
+          0.08664901620881939
+        ],
+        "point": [
+          0.9999999999999984,
+          0.9349390785036162,
+          0.17181394719494744
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 6.111896213401663,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1
+        ],
+        "point": [
+          1.0,
+          0.9349391455285437,
+          0.17181392235325896
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 6.111896213419001,
+        "message": "Optimization terminated successfully",
+        "iterations": 13
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1
+        ],
+        "point": [
+          1.0,
+          0.9349391184467886,
+          0.17181393238671272
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 6.111896213414587,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 6,
+    "seconds": 0.03227266692556441,
+    "scenario": "profile_productivity_upper",
+    "category": "empirical_composition"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "rolling",
+    "window": 13,
+    "decay": 0,
+    "k_pi": 4.142975200036511,
+    "k_x": 0.3284888765562959,
+    "inflation_sd": 1.5958236093604299,
+    "output_gap_sd": 1.5181370856874987,
+    "rate_sd": 3.132691729042535,
+    "rate_change_sd": 1.3583833492218134,
+    "loss": 5.047668352516112,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 1.9373791459997847e-10,
+    "feasible": true,
+    "equilibrium_residual": 3.1086244689504383e-15,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 6.0,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": false,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ]
+    ],
+    "grid_feasible_count": 24,
+    "converged_starts": 7,
+    "converged_loss_spread": 1.8393464529253833e-10,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": false,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          4.0,
+          0.25
+        ],
+        "point": [
+          1.0,
+          4.142930099386814,
+          0.3284902696508696
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 5.047668352583215,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8,
+          0.25
+        ],
+        "point": [
+          1.0,
+          4.142981235388798,
+          0.3284886900584778
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 5.047668352608294,
+        "message": "Optimization terminated successfully",
+        "iterations": 9
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8,
+          0.1
+        ],
+        "point": [
+          1.0,
+          4.142975200036511,
+          0.3284888765562959
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 5.047668352516112,
+        "message": "Optimization terminated successfully",
+        "iterations": 9
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.5,
+          4.0,
+          0.25
+        ],
+        "point": [
+          1.0,
+          4.142950817295955,
+          0.32848962966925627
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 5.047668352554322,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.7255103498672952,
+          0.1413099384822344
+        ],
+        "point": [
+          0.9999999999999999,
+          4.14296919455965,
+          0.3284890618784315
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 5.047668352699164,
+        "message": "Optimization terminated successfully",
+        "iterations": 9
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1
+        ],
+        "point": [
+          1.0,
+          4.142936431627198,
+          0.328490073922672
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 5.047668352700047,
+        "message": "Optimization terminated successfully",
+        "iterations": 10
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1
+        ],
+        "point": [
+          0.9999999999999999,
+          4.1429411350515,
+          0.3284899287574689
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 5.047668352559069,
+        "message": "Optimization terminated successfully",
+        "iterations": 10
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 6,
+    "seconds": 0.10228062490932643,
+    "scenario": "profile_productivity_upper",
+    "category": "empirical_composition"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "geometric",
+    "window": 1,
+    "decay": 0.9230769230769231,
+    "k_pi": 6.004398945375504,
+    "k_x": 0.3530502910672059,
+    "inflation_sd": 1.5433516373387495,
+    "output_gap_sd": 1.5086903261920148,
+    "rate_sd": 3.132691728969771,
+    "rate_change_sd": 1.3833665184776576,
+    "loss": 4.854355926196679,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 1.209738975660457e-10,
+    "feasible": true,
+    "equilibrium_residual": 5.329070518200751e-15,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 12.000000000000009,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": true,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ],
+      [
+        0.0,
+        0.9230769230769231
+      ]
+    ],
+    "grid_feasible_count": 52,
+    "converged_starts": 9,
+    "converged_loss_spread": 6.368150451407928e-11,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": true,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          4.0,
+          0.25,
+          0.9230769230769231
+        ],
+        "point": [
+          0.9999999999999992,
+          6.004421392826077,
+          0.35304980985146195,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 4.854355926244937,
+        "message": "Optimization terminated successfully",
+        "iterations": 16
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8,
+          0.25,
+          0.8
+        ],
+        "point": [
+          0.9999999999999998,
+          6.004421999805683,
+          0.3530497968748641,
+          0.923076923076923
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 4.854355926208292,
+        "message": "Optimization terminated successfully",
+        "iterations": 10
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          4.0,
+          0.1,
+          0.9230769230769231
+        ],
+        "point": [
+          0.9999999999999997,
+          6.004398945375504,
+          0.3530502910672059,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 4.854355926196679,
+        "message": "Optimization terminated successfully",
+        "iterations": 10
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8,
+          0.1,
+          0.9230769230769231
+        ],
+        "point": [
+          1.0,
+          6.004431168737439,
+          0.3530496003206568,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 4.854355926234734,
+        "message": "Optimization terminated successfully",
+        "iterations": 17
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.5,
+          4.0,
+          0.25,
+          0.9230769230769231
+        ],
+        "point": [
+          1.0,
+          6.004412881480466,
+          0.35304999231979795,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 4.854355926214705,
+        "message": "Optimization terminated successfully",
+        "iterations": 11
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8,
+          0.1,
+          0.3
+        ],
+        "point": [
+          1.0,
+          6.004401966883943,
+          0.35305022624555027,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 4.8543559262533815,
+        "message": "Optimization terminated successfully",
+        "iterations": 16
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          2.4954290529602976,
+          0.14888305980895775,
+          0.9230769230769231
+        ],
+        "point": [
+          1.0,
+          6.004434711956459,
+          0.3530495243739721,
+          0.923076923076923
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 4.854355926236632,
+        "message": "Optimization terminated successfully",
+        "iterations": 13
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1,
+          0.85
+        ],
+        "point": [
+          1.0,
+          6.0044023696967965,
+          0.35305021760439176,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 4.854355926260361,
+        "message": "Optimization terminated successfully",
+        "iterations": 16
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1,
+          0.85
+        ],
+        "point": [
+          1.0,
+          6.004419754623141,
+          0.3530498449662113,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 4.854355926244616,
+        "message": "Optimization terminated successfully",
+        "iterations": 15
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 18,
+    "seconds": 0.09453970799222589,
+    "scenario": "profile_productivity_upper",
+    "category": "empirical_composition"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "current",
+    "window": 1,
+    "decay": 0,
+    "k_pi": 0.7119400584001,
+    "k_x": 0.11695023926987558,
+    "inflation_sd": 2.126225148739478,
+    "output_gap_sd": 2.2174106751293876,
+    "rate_sd": 3.1326917289724534,
+    "rate_change_sd": 1.3596463160383563,
+    "loss": 9.634018634685429,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 1.2365619639354009e-10,
+    "feasible": true,
+    "equilibrium_residual": 2.4424906541753444e-15,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 0.0,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": false,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ]
+    ],
+    "grid_feasible_count": 7,
+    "converged_starts": 7,
+    "converged_loss_spread": 4.502709316511755e-11,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": false,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.1
+        ],
+        "point": [
+          0.9999999999999806,
+          0.7119400873088648,
+          0.11695022683007729
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.634018634730438,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.025
+        ],
+        "point": [
+          0.9999999999999868,
+          0.7119400785975606,
+          0.11695023056771417
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.634018634730394,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8,
+          0.025
+        ],
+        "point": [
+          0.9999999999999818,
+          0.7119400979738463,
+          0.11695022225498279
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.634018634729518,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.25
+        ],
+        "point": [
+          1.0,
+          0.7119401172063983,
+          0.11695021400253933
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.634018634730422,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.9349390785036162,
+          0.17181394719494744
+        ],
+        "point": [
+          0.999999999999998,
+          0.7119400584001,
+          0.11695023926987558
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.634018634685429,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1
+        ],
+        "point": [
+          0.9999999999999983,
+          0.7119401197409555,
+          0.11695021291505457
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.634018634730456,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1
+        ],
+        "point": [
+          1.0,
+          0.7119400879272425,
+          0.11695022656475107
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.634018634730438,
+        "message": "Optimization terminated successfully",
+        "iterations": 6
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 6,
+    "seconds": 0.029970292001962662,
+    "scenario": "profile_spending_lower",
+    "category": "empirical_composition"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "rolling",
+    "window": 13,
+    "decay": 0,
+    "k_pi": 3.2060772137730624,
+    "k_x": 0.25192098410336666,
+    "inflation_sd": 2.046146447940587,
+    "output_gap_sd": 1.9278339687138935,
+    "rate_sd": 3.1326917291441254,
+    "rate_change_sd": 1.3286853128487157,
+    "loss": 8.099534246744003,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 2.9532820633448864e-10,
+    "feasible": true,
+    "equilibrium_residual": 2.7755575615628914e-15,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 6.0,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": false,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ]
+    ],
+    "grid_feasible_count": 23,
+    "converged_starts": 7,
+    "converged_loss_spread": 2.349143102264861e-10,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": false,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8,
+          0.25
+        ],
+        "point": [
+          1.0,
+          3.2060772137730624,
+          0.25192098410336666
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.099534246744003,
+        "message": "Optimization terminated successfully",
+        "iterations": 26
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8,
+          0.1
+        ],
+        "point": [
+          0.9999999999999999,
+          3.2060803805821876,
+          0.25192086247134937
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.099534246940125,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.5,
+          4.0,
+          0.25
+        ],
+        "point": [
+          1.0,
+          3.206071568284362,
+          0.2519212006618206
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.099534246942238,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8,
+          0.1
+        ],
+        "point": [
+          0.9999999999999999,
+          3.2060756397375187,
+          0.25192104443827645
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.099534246884335,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          4.142975200036511,
+          0.3284888765562959
+        ],
+        "point": [
+          1.0,
+          3.2060676286900502,
+          0.25192135183928915
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.099534246978918,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1
+        ],
+        "point": [
+          0.9999999999999999,
+          3.206071022985497,
+          0.25192122158423047
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.099534246952357,
+        "message": "Optimization terminated successfully",
+        "iterations": 10
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1
+        ],
+        "point": [
+          1.0,
+          3.206082080159315,
+          0.25192079725520916
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.099534246926636,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 6,
+    "seconds": 0.14356066705659032,
+    "scenario": "profile_spending_lower",
+    "category": "empirical_composition"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "geometric",
+    "window": 1,
+    "decay": 0.9230769230769231,
+    "k_pi": 4.713881122800217,
+    "k_x": 0.2757214197864976,
+    "inflation_sd": 1.9876546288426622,
+    "output_gap_sd": 1.9126011418572613,
+    "rate_sd": 3.1326917290289096,
+    "rate_change_sd": 1.359788705607521,
+    "loss": 7.8050892007758845,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 1.8011236946335885e-10,
+    "feasible": true,
+    "equilibrium_residual": 1.2434497875801753e-14,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 12.000000000000009,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": true,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ],
+      [
+        0.0,
+        0.9230769230769231
+      ]
+    ],
+    "grid_feasible_count": 48,
+    "converged_starts": 9,
+    "converged_loss_spread": 1.6570744776345236e-10,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": true,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          4.0,
+          0.25,
+          0.9230769230769231
+        ],
+        "point": [
+          0.9999999999999998,
+          4.713876260643452,
+          0.2757215514329722,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 7.8050892009083706,
+        "message": "Optimization terminated successfully",
+        "iterations": 9
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8,
+          0.25,
+          0.8
+        ],
+        "point": [
+          1.0,
+          4.713895494888405,
+          0.2757210303823762,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 7.805089200941592,
+        "message": "Optimization terminated successfully",
+        "iterations": 13
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          4.0,
+          0.1,
+          0.9230769230769231
+        ],
+        "point": [
+          0.9999999999999994,
+          4.713879163615308,
+          0.2757214727928401,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 7.805089200906922,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8,
+          0.1,
+          0.9230769230769231
+        ],
+        "point": [
+          0.9999999999999997,
+          4.713887595974178,
+          0.27572124436266743,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 7.805089200916406,
+        "message": "Optimization terminated successfully",
+        "iterations": 13
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.5,
+          4.0,
+          0.25,
+          0.9230769230769231
+        ],
+        "point": [
+          0.9999999999999998,
+          4.7138857829266625,
+          0.27572129348085184,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 7.805089200906658,
+        "message": "Optimization terminated successfully",
+        "iterations": 9
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8,
+          0.1,
+          0.3
+        ],
+        "point": [
+          1.0,
+          4.713878759267796,
+          0.27572148374646693,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 7.805089200906922,
+        "message": "Optimization terminated successfully",
+        "iterations": 27
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          6.004398945375504,
+          0.3530502910672059,
+          0.9230769230769231
+        ],
+        "point": [
+          1.0,
+          4.7138711167817835,
+          0.2757216907785557,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 7.8050892009139305,
+        "message": "Optimization terminated successfully",
+        "iterations": 9
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1,
+          0.85
+        ],
+        "point": [
+          1.0,
+          4.713886935654039,
+          0.2757212622676406,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 7.805089200881682,
+        "message": "Optimization terminated successfully",
+        "iterations": 10
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1,
+          0.85
+        ],
+        "point": [
+          0.9999999999999973,
+          4.713881122800217,
+          0.2757214197864976,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 7.8050892007758845,
+        "message": "Optimization terminated successfully",
+        "iterations": 14
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 18,
+    "seconds": 0.0987328749615699,
+    "scenario": "profile_spending_lower",
+    "category": "empirical_composition"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "current",
+    "window": 1,
+    "decay": 0,
+    "k_pi": 0.5596242618226547,
+    "k_x": 0.10344807520728726,
+    "inflation_sd": 2.2844391152946852,
+    "output_gap_sd": 2.517621036900246,
+    "rate_sd": 3.1326917288840983,
+    "rate_change_sd": 1.411420067157654,
+    "loss": 11.75335290629541,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 3.530109538019133e-11,
+    "feasible": true,
+    "equilibrium_residual": 5.551115123125783e-16,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 0.0,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": false,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ]
+    ],
+    "grid_feasible_count": 5,
+    "converged_starts": 7,
+    "converged_loss_spread": 3.8321346096381603e-11,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": false,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.1
+        ],
+        "point": [
+          1.0,
+          0.5596242347932197,
+          0.1034480825804474
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 11.753352906333731,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8,
+          0.025
+        ],
+        "point": [
+          1.0,
+          0.5596242668062726,
+          0.1034480738414194
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 11.753352906333266,
+        "message": "Optimization terminated successfully",
+        "iterations": 6
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.025
+        ],
+        "point": [
+          1.0,
+          0.5596242885733322,
+          0.10344806790068435
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 11.753352906323844,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.1,
+          0.025
+        ],
+        "point": [
+          0.9999999999999994,
+          0.5596242169573443,
+          0.10344808744938251
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 11.753352906333697,
+        "message": "Optimization terminated successfully",
+        "iterations": 10
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.7119400584001,
+          0.11695023926987558
+        ],
+        "point": [
+          0.9999999999999986,
+          0.5596242868727226,
+          0.10344806836351703
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 11.753352906333642,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1
+        ],
+        "point": [
+          0.9999999999991058,
+          0.5596242618226547,
+          0.10344807520728726
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 11.75335290629541,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1
+        ],
+        "point": [
+          0.9999999999999972,
+          0.5596242956945313,
+          0.10344806595529807
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 11.75335290633364,
+        "message": "Optimization terminated successfully",
+        "iterations": 6
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 6,
+    "seconds": 0.029102750006131828,
+    "scenario": "profile_spending_upper",
+    "category": "empirical_composition"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "rolling",
+    "window": 13,
+    "decay": 0,
+    "k_pi": 1.8321681132003642,
+    "k_x": 0.15278265605155855,
+    "inflation_sd": 2.1236203839188987,
+    "output_gap_sd": 2.3314003600657047,
+    "rate_sd": 3.132691728848812,
+    "rate_change_sd": 1.2532892761700087,
+    "loss": 10.141466323270304,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 1.4654943925052066e-14,
+    "feasible": true,
+    "equilibrium_residual": 3.9968028886505635e-15,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 6.0,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": false,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ]
+    ],
+    "grid_feasible_count": 15,
+    "converged_starts": 7,
+    "converged_loss_spread": 2.893312256446734e-10,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": false,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8,
+          0.1
+        ],
+        "point": [
+          1.0,
+          1.8321630960477928,
+          0.15278280628011612
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.14146632329014,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8,
+          0.1
+        ],
+        "point": [
+          1.0,
+          1.8321676016157908,
+          0.15278267136920162
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.14146632327747,
+        "message": "Optimization terminated successfully",
+        "iterations": 6
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.1
+        ],
+        "point": [
+          1.0,
+          1.832167117883621,
+          0.15278268585083682
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.14146632330264,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.5,
+          4.0,
+          0.1
+        ],
+        "point": [
+          0.9999999998649498,
+          1.8321704194909454,
+          0.15278258700191075
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.141466323559635,
+        "message": "Optimization terminated successfully",
+        "iterations": 9
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          3.2060772137730624,
+          0.25192098410336666
+        ],
+        "point": [
+          1.0,
+          1.8321756356754817,
+          0.15278243080843054
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.141466323273216,
+        "message": "Optimization terminated successfully",
+        "iterations": 10
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1
+        ],
+        "point": [
+          1.0,
+          1.8321681132003642,
+          0.15278265605155855
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.141466323270304,
+        "message": "Optimization terminated successfully",
+        "iterations": 10
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1
+        ],
+        "point": [
+          0.9999999999999827,
+          1.8321691594281666,
+          0.152782624721213
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.141466323297491,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 6,
+    "seconds": 0.09661958296783268,
+    "scenario": "profile_spending_upper",
+    "category": "empirical_composition"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "geometric",
+    "window": 1,
+    "decay": 0.9230769230769229,
+    "k_pi": 2.6279318541322927,
+    "k_x": 0.15887737922429512,
+    "inflation_sd": 2.0720215679903125,
+    "output_gap_sd": 2.320221466250254,
+    "rate_sd": 3.1326917292867433,
+    "rate_change_sd": 1.2828621681284176,
+    "loss": 9.872976180080343,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 4.379461238102067e-10,
+    "feasible": true,
+    "equilibrium_residual": 5.329070518200751e-15,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 11.999999999999972,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": true,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ],
+      [
+        0.0,
+        0.9230769230769231
+      ]
+    ],
+    "grid_feasible_count": 33,
+    "converged_starts": 9,
+    "converged_loss_spread": 6.178879630169831e-10,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": true,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          4.0,
+          0.1,
+          0.9230769230769231
+        ],
+        "point": [
+          1.0,
+          2.6279273742844267,
+          0.15887747874001426,
+          0.923076923076511
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.872976180690618,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8,
+          0.1,
+          0.8
+        ],
+        "point": [
+          0.9999999999999887,
+          2.6279325620604146,
+          0.15887736342476955,
+          0.923076923076917
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.872976180624864,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8,
+          0.1,
+          0.9230769230769231
+        ],
+        "point": [
+          0.9999999999998919,
+          2.6279311685459072,
+          0.15887739439483048,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.87297618068796,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8,
+          0.1,
+          0.8
+        ],
+        "point": [
+          0.9999999999999708,
+          2.6279321569556826,
+          0.1588773724231238,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.872976180685438,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.5,
+          4.0,
+          0.1,
+          0.9230769230769231
+        ],
+        "point": [
+          1.0,
+          2.627936408679268,
+          0.15887727790812062,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.872976180698231,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.1,
+          0.3
+        ],
+        "point": [
+          1.0,
+          2.6279318541322927,
+          0.15887737922429512,
+          0.9230769230769229
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.872976180080343,
+        "message": "Optimization terminated successfully",
+        "iterations": 17
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          4.713881122800217,
+          0.2757214197864976,
+          0.9230769230769231
+        ],
+        "point": [
+          1.0,
+          2.6279368053396728,
+          0.15887726909128086,
+          0.9230769230767395
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.872976180691875,
+        "message": "Optimization terminated successfully",
+        "iterations": 11
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1,
+          0.85
+        ],
+        "point": [
+          0.9999999999999973,
+          2.6279307657135904,
+          0.15887740335045156,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.872976180681121,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1,
+          0.85
+        ],
+        "point": [
+          1.0,
+          2.6279343528935835,
+          0.15887732361017914,
+          0.9230769230769023
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.872976180670314,
+        "message": "Optimization terminated successfully",
+        "iterations": 14
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 18,
+    "seconds": 0.06708874995820224,
+    "scenario": "profile_spending_upper",
+    "category": "empirical_composition"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "current",
+    "window": 1,
+    "decay": 0,
+    "k_pi": 0.6132592034011422,
+    "k_x": 0.11371690086989394,
+    "inflation_sd": 2.1324877807974154,
+    "output_gap_sd": 2.329781928698816,
+    "rate_sd": 3.132691728848934,
+    "rate_change_sd": 1.403125289988743,
+    "loss": 10.171663119901831,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 1.3677947663381929e-13,
+    "feasible": true,
+    "equilibrium_residual": 1.1102230246251565e-15,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 0.0,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": false,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ]
+    ],
+    "grid_feasible_count": 5,
+    "converged_starts": 7,
+    "converged_loss_spread": 8.334666290465975e-12,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": false,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.1
+        ],
+        "point": [
+          1.0,
+          0.6132592311184281,
+          0.11371689308332457
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.171663119901911,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8,
+          0.025
+        ],
+        "point": [
+          0.999999999999998,
+          0.6132616694368401,
+          0.11371620811408191
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.171663119910166,
+        "message": "Optimization terminated successfully",
+        "iterations": 5
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.025
+        ],
+        "point": [
+          1.0,
+          0.613259226954642,
+          0.1137168942530441
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.17166311990193,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.1,
+          0.025
+        ],
+        "point": [
+          1.0,
+          0.6132592091214336,
+          0.11371689926288936
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.171663119901922,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.5596242618226547,
+          0.10344807520728726
+        ],
+        "point": [
+          0.9999999999999001,
+          0.613259204437826,
+          0.11371690057809448
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.171663119904668,
+        "message": "Optimization terminated successfully",
+        "iterations": 6
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1
+        ],
+        "point": [
+          0.9999999999999388,
+          0.6132592034011422,
+          0.11371690086989394
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.171663119901831,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1
+        ],
+        "point": [
+          1.0,
+          0.6132592510450815,
+          0.1137168874853469
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.171663119902112,
+        "message": "Optimization terminated successfully",
+        "iterations": 6
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 6,
+    "seconds": 0.027372124954126775,
+    "scenario": "profile_markup_lower",
+    "category": "empirical_composition"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "rolling",
+    "window": 13,
+    "decay": 0,
+    "k_pi": 2.0881174252061605,
+    "k_x": 0.1724375856955583,
+    "inflation_sd": 1.9857734654806392,
+    "output_gap_sd": 2.1382854572642533,
+    "rate_sd": 3.1326917288647853,
+    "rate_change_sd": 1.2631481317619315,
+    "loss": 8.711836102316742,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 1.5988099733021954e-11,
+    "feasible": true,
+    "equilibrium_residual": 7.993605777301127e-15,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 6.0,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": false,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ]
+    ],
+    "grid_feasible_count": 17,
+    "converged_starts": 8,
+    "converged_loss_spread": 6.066969149287615e-11,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": false,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8,
+          0.1
+        ],
+        "point": [
+          0.9999999999999951,
+          2.0881174252061605,
+          0.1724375856955583
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.711836102316742,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8,
+          0.1
+        ],
+        "point": [
+          1.0,
+          2.088126932959258,
+          0.1724373063610192
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.711836102330587,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          4.0,
+          0.1
+        ],
+        "point": [
+          0.9999999999999589,
+          2.088123910983556,
+          0.17243739513645764
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.711836102377411,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.1
+        ],
+        "point": [
+          1.0,
+          2.088121671738489,
+          0.17243746093039178
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.711836102336722,
+        "message": "Optimization terminated successfully",
+        "iterations": 9
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.5,
+          4.0,
+          0.1
+        ],
+        "point": [
+          1.0,
+          2.088124492450866,
+          0.17243737805661757
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.711836102356907,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8321681132003642,
+          0.15278265605155855
+        ],
+        "point": [
+          1.0,
+          2.0881226329854203,
+          0.17243743269168005
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.711836102322879,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1
+        ],
+        "point": [
+          1.0,
+          2.088123206942386,
+          0.17243741582231653
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.711836102366885,
+        "message": "Optimization terminated successfully",
+        "iterations": 10
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1
+        ],
+        "point": [
+          1.0,
+          2.0881329029115574,
+          0.1724371309702726
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.711836102346338,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 6,
+    "seconds": 0.10609970800578594,
+    "scenario": "profile_markup_lower",
+    "category": "empirical_composition"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "geometric",
+    "window": 1,
+    "decay": 0.9230769230768606,
+    "k_pi": 2.9885438815596195,
+    "k_x": 0.17965143982861706,
+    "inflation_sd": 1.9351393777387447,
+    "output_gap_sd": 2.127546441734814,
+    "rate_sd": 3.1326917289617424,
+    "rate_change_sd": 1.2910601943333415,
+    "loss": 8.46749342238767,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 1.1294520874116643e-10,
+    "feasible": true,
+    "equilibrium_residual": 3.9968028886505635e-15,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 11.999999999989445,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": true,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ],
+      [
+        0.0,
+        0.9230769230769231
+      ]
+    ],
+    "grid_feasible_count": 34,
+    "converged_starts": 9,
+    "converged_loss_spread": 1.7200996182964445e-10,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": true,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          4.0,
+          0.1,
+          0.9230769230769231
+        ],
+        "point": [
+          1.0,
+          2.9885587824040782,
+          0.17965111451723068,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.46749342253688,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8,
+          0.1,
+          0.8
+        ],
+        "point": [
+          1.0,
+          2.988551160273393,
+          0.17965128091023974,
+          0.9230769230769224
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.467493422521375,
+        "message": "Optimization terminated successfully",
+        "iterations": 9
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8,
+          0.1,
+          0.9230769230769231
+        ],
+        "point": [
+          1.0,
+          2.9885474705637205,
+          0.17965136145800495,
+          0.9230769230769063
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.467493422519249,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8,
+          0.1,
+          0.8
+        ],
+        "point": [
+          1.0,
+          2.9885479053786916,
+          0.1796513519656773,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.467493422520239,
+        "message": "Optimization terminated successfully",
+        "iterations": 11
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.5,
+          4.0,
+          0.1,
+          0.9230769230769231
+        ],
+        "point": [
+          1.0,
+          2.988547621148975,
+          0.1796513581725225,
+          0.9230769230764204
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.467493422505965,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.1,
+          0.3
+        ],
+        "point": [
+          1.0,
+          2.988551581039244,
+          0.17965127173270723,
+          0.923076923076923
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.467493422471687,
+        "message": "Optimization terminated successfully",
+        "iterations": 12
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          2.6279318541322927,
+          0.15887737922429512,
+          0.9230769230769229
+        ],
+        "point": [
+          0.9999999999999092,
+          2.988544950780738,
+          0.17965141646365762,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.467493422534798,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1,
+          0.85
+        ],
+        "point": [
+          0.9999999999997875,
+          2.9885438815596195,
+          0.17965143982861706,
+          0.9230769230768606
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.46749342238767,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1,
+          0.85
+        ],
+        "point": [
+          1.0,
+          2.9885418860763577,
+          0.1796514833642711,
+          0.9230769230769073
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.46749342255968,
+        "message": "Optimization terminated successfully",
+        "iterations": 14
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 18,
+    "seconds": 0.06601462501566857,
+    "scenario": "profile_markup_lower",
+    "category": "empirical_composition"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "current",
+    "window": 1,
+    "decay": 0,
+    "k_pi": 0.6315382522905767,
+    "k_x": 0.1006041210604237,
+    "inflation_sd": 2.3366553803273167,
+    "output_gap_sd": 2.4410866941577067,
+    "rate_sd": 3.1326917291103284,
+    "rate_change_sd": 1.36071287038724,
+    "loss": 11.615137764199122,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 2.615312411080595e-10,
+    "feasible": true,
+    "equilibrium_residual": 1.5543122344752192e-15,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 0.0,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": false,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ]
+    ],
+    "grid_feasible_count": 5,
+    "converged_starts": 7,
+    "converged_loss_spread": 1.2586376385570475e-10,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": false,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.1
+        ],
+        "point": [
+          1.0,
+          0.6315382522905767,
+          0.1006041210604237
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 11.615137764199122,
+        "message": "Optimization terminated successfully",
+        "iterations": 6
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.025
+        ],
+        "point": [
+          1.0,
+          0.6315382382151605,
+          0.10060412697889003
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 11.615137764324986,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.1,
+          0.025
+        ],
+        "point": [
+          1.0,
+          0.631538257961709,
+          0.10060411858787777
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 11.615137764324881,
+        "message": "Optimization terminated successfully",
+        "iterations": 9
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.1,
+          0.1
+        ],
+        "point": [
+          0.9999999999999896,
+          0.6315382682209937,
+          0.10060411422834838
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 11.615137764324803,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6132592034011422,
+          0.11371690086989394
+        ],
+        "point": [
+          1.0,
+          0.6315382831527643,
+          0.1006041078831999
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 11.61513776432495,
+        "message": "Optimization terminated successfully",
+        "iterations": 6
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1
+        ],
+        "point": [
+          0.9999999999999508,
+          0.6315383108910799,
+          0.10060409612144693
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 11.615137764274232,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1
+        ],
+        "point": [
+          1.0,
+          0.6315382485895786,
+          0.10060412257039984
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 11.615137764324954,
+        "message": "Optimization terminated successfully",
+        "iterations": 6
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 6,
+    "seconds": 0.02865616697818041,
+    "scenario": "profile_markup_upper",
+    "category": "empirical_composition"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "rolling",
+    "window": 13,
+    "decay": 0,
+    "k_pi": 2.735466019751085,
+    "k_x": 0.2151941227893956,
+    "inflation_sd": 2.249144722197044,
+    "output_gap_sd": 2.1419621370018005,
+    "rate_sd": 3.1326917289324774,
+    "rate_change_sd": 1.3106778645616144,
+    "loss": 9.842928927106579,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 8.368017390125715e-11,
+    "feasible": true,
+    "equilibrium_residual": 2.886579864025407e-15,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 6.0,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": false,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ]
+    ],
+    "grid_feasible_count": 22,
+    "converged_starts": 8,
+    "converged_loss_spread": 1.0155254415167292e-10,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": false,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8,
+          0.25
+        ],
+        "point": [
+          0.9999999999999994,
+          2.735458620001744,
+          0.21519441894386748
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.842928927208131,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8,
+          0.1
+        ],
+        "point": [
+          0.9999999999999998,
+          2.7354672722023503,
+          0.21519407264902626
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.842928927135805,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8,
+          0.1
+        ],
+        "point": [
+          1.0,
+          2.735466019751085,
+          0.2151941227893956
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.842928927106579,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          4.0,
+          0.1
+        ],
+        "point": [
+          1.0,
+          2.735469085823054,
+          0.2151940000408282
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.842928927186389,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.5,
+          1.8,
+          0.25
+        ],
+        "point": [
+          0.9999999999999976,
+          2.735461566349795,
+          0.21519430102632228
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.842928927157365,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          2.0881174252061605,
+          0.1724375856955583
+        ],
+        "point": [
+          1.0,
+          2.7354561199296294,
+          0.21519451902657855
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.842928927180267,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1
+        ],
+        "point": [
+          1.0,
+          2.7354561363754386,
+          0.21519451837077935
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.842928927172954,
+        "message": "Optimization terminated successfully",
+        "iterations": 10
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1
+        ],
+        "point": [
+          1.0,
+          2.73546467441268,
+          0.21519417661858936
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.842928927163864,
+        "message": "Optimization terminated successfully",
+        "iterations": 9
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 6,
+    "seconds": 0.1028602080186829,
+    "scenario": "profile_markup_upper",
+    "category": "empirical_composition"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "geometric",
+    "window": 1,
+    "decay": 0.9230769230769231,
+    "k_pi": 4.021087510425375,
+    "k_x": 0.23508432752427547,
+    "inflation_sd": 2.189433501050905,
+    "output_gap_sd": 2.124534981692571,
+    "rate_sd": 3.1326917291919205,
+    "rate_change_sd": 1.3437635474412175,
+    "loss": 9.503543093362426,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 3.4312330754460163e-10,
+    "feasible": true,
+    "equilibrium_residual": 3.552713678800501e-15,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 12.000000000000009,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": true,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ],
+      [
+        0.0,
+        0.9230769230769231
+      ]
+    ],
+    "grid_feasible_count": 45,
+    "converged_starts": 9,
+    "converged_loss_spread": 3.0306601672691613e-10,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": true,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          4.0,
+          0.25,
+          0.9230769230769231
+        ],
+        "point": [
+          0.9999999999999928,
+          4.021088191756287,
+          0.23508430786668405,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.503543093663895,
+        "message": "Optimization terminated successfully",
+        "iterations": 6
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          4.0,
+          0.1,
+          0.9230769230769231
+        ],
+        "point": [
+          1.0,
+          4.021080799743137,
+          0.2350845200229458,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.503543093665492,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8,
+          0.1,
+          0.9230769230769231
+        ],
+        "point": [
+          1.0,
+          4.021090680598121,
+          0.2350842364396709,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.503543093654478,
+        "message": "Optimization terminated successfully",
+        "iterations": 11
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8,
+          0.1,
+          0.8
+        ],
+        "point": [
+          0.9999999999999988,
+          4.021096093212641,
+          0.23508408111558074,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.503543093607124,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.5,
+          4.0,
+          0.25,
+          0.9230769230769231
+        ],
+        "point": [
+          1.0,
+          4.021086168007645,
+          0.23508436594968346,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.503543093662582,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.1,
+          0.3
+        ],
+        "point": [
+          0.9999999999999996,
+          4.02108721976884,
+          0.23508433576314283,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.503543093663824,
+        "message": "Optimization terminated successfully",
+        "iterations": 13
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          2.9885438815596195,
+          0.17965143982861706,
+          0.9230769230768606
+        ],
+        "point": [
+          1.0,
+          4.021087763394626,
+          0.2350843202128565,
+          0.9230769230769083
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.503543093511778,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1,
+          0.85
+        ],
+        "point": [
+          1.0,
+          4.021088885207807,
+          0.235084287964466,
+          0.9230769230769222
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.503543093663755,
+        "message": "Optimization terminated successfully",
+        "iterations": 13
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1,
+          0.85
+        ],
+        "point": [
+          0.9999999999999997,
+          4.021087510425375,
+          0.23508432752427547,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.503543093362426,
+        "message": "Optimization terminated successfully",
+        "iterations": 25
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 18,
+    "seconds": 0.08038191602099687,
+    "scenario": "profile_markup_upper",
+    "category": "empirical_composition"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "current",
+    "window": 1,
+    "decay": 0,
+    "k_pi": 0.8278055225043791,
+    "k_x": 0.13961938834680976,
+    "inflation_sd": 2.0402431322260344,
+    "output_gap_sd": 2.1252744442839324,
+    "rate_sd": 3.1326917289031844,
+    "rate_change_sd": 1.4470750586449623,
+    "loss": 8.875658651488644,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 5.438716144112732e-11,
+    "feasible": true,
+    "equilibrium_residual": 4.440892098500626e-16,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 0.0,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": false,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ]
+    ],
+    "grid_feasible_count": 8,
+    "converged_starts": 7,
+    "converged_loss_spread": 1.0617284829095297e-11,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": false,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8,
+          0.1
+        ],
+        "point": [
+          0.9999999999999964,
+          0.8278055225043791,
+          0.13961938834680976
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.875658651488644,
+        "message": "Optimization terminated successfully",
+        "iterations": 6
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.1
+        ],
+        "point": [
+          1.0,
+          0.8278054914837604,
+          0.1396194020842552
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.875658651497744,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.025
+        ],
+        "point": [
+          0.999999999999993,
+          0.8278055101656276,
+          0.13961939379873628
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.87565865149925,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8,
+          0.025
+        ],
+        "point": [
+          1.0,
+          0.8278055366851418,
+          0.13961938204113986
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.875658651499084,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6315382522905767,
+          0.1006041210604237
+        ],
+        "point": [
+          1.0,
+          0.8278055349300119,
+          0.13961938283024292
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.875658651492872,
+        "message": "Optimization terminated successfully",
+        "iterations": 6
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1
+        ],
+        "point": [
+          1.0,
+          0.8278055141761106,
+          0.1396193920205886
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.875658651499261,
+        "message": "Optimization terminated successfully",
+        "iterations": 9
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1
+        ],
+        "point": [
+          0.9999999999999958,
+          0.8278055209422989,
+          0.13961938902138302
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.87565865149886,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 6,
+    "seconds": 0.028999041998758912,
+    "scenario": "spending_variance_0.5_absolute",
+    "category": "spending_sensitivity"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "rolling",
+    "window": 13,
+    "decay": 0,
+    "k_pi": 4.0329117507721115,
+    "k_x": 0.31588394971679895,
+    "inflation_sd": 1.9694231314307444,
+    "output_gap_sd": 1.8196867537788906,
+    "rate_sd": 3.132691728855768,
+    "rate_change_sd": 1.462335292701046,
+    "loss": 7.386162501853662,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 6.970868327016433e-12,
+    "feasible": true,
+    "equilibrium_residual": 2.220446049250313e-15,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 6.0,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": false,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ]
+    ],
+    "grid_feasible_count": 24,
+    "converged_starts": 7,
+    "converged_loss_spread": 1.262074889041287e-10,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": false,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          4.0,
+          0.25
+        ],
+        "point": [
+          1.0,
+          4.032910393912306,
+          0.31588400029240815
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 7.3861625018549635,
+        "message": "Optimization terminated successfully",
+        "iterations": 6
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8,
+          0.25
+        ],
+        "point": [
+          1.0,
+          4.032890401958083,
+          0.3158847454301553
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 7.38616250197987,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8,
+          0.1
+        ],
+        "point": [
+          1.0,
+          4.0329061936590405,
+          0.3158841568543997
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 7.386162501860131,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.5,
+          4.0,
+          0.25
+        ],
+        "point": [
+          0.9999999999999999,
+          4.0329280657583695,
+          0.31588334160781895
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 7.386162501854967,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          2.735466019751085,
+          0.2151941227893956
+        ],
+        "point": [
+          1.0,
+          4.032907684557181,
+          0.31588410122286587
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 7.386162501928175,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1
+        ],
+        "point": [
+          1.0,
+          4.032897502629724,
+          0.3158844808170433
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 7.386162501873659,
+        "message": "Optimization terminated successfully",
+        "iterations": 10
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1
+        ],
+        "point": [
+          1.0,
+          4.0329117507721115,
+          0.31588394971679895
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 7.386162501853662,
+        "message": "Optimization terminated successfully",
+        "iterations": 9
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 6,
+    "seconds": 0.09504816704429686,
+    "scenario": "spending_variance_0.5_absolute",
+    "category": "spending_sensitivity"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "geometric",
+    "window": 1,
+    "decay": 0.9230769230769231,
+    "k_pi": 5.976619229861378,
+    "k_x": 0.3494262848698572,
+    "inflation_sd": 1.9073411922980652,
+    "output_gap_sd": 1.80562213972334,
+    "rate_sd": 3.132691728955747,
+    "rate_change_sd": 1.4974154461629947,
+    "loss": 7.094496884669454,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 1.0695000440819058e-10,
+    "feasible": true,
+    "equilibrium_residual": 7.105427357601002e-15,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 12.000000000000009,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": true,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ],
+      [
+        0.0,
+        0.9230769230769231
+      ]
+    ],
+    "grid_feasible_count": 50,
+    "converged_starts": 9,
+    "converged_loss_spread": 1.4338130682745032e-10,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": true,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          4.0,
+          0.25,
+          0.9230769230769231
+        ],
+        "point": [
+          1.0,
+          5.976614638698388,
+          0.3494264010245786,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 7.094496884727545,
+        "message": "Optimization terminated successfully",
+        "iterations": 12
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8,
+          0.25,
+          0.8
+        ],
+        "point": [
+          1.0,
+          5.976628615460223,
+          0.3494260472855642,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 7.09449688472065,
+        "message": "Optimization terminated successfully",
+        "iterations": 11
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          4.0,
+          0.1,
+          0.9230769230769231
+        ],
+        "point": [
+          0.9999999999999996,
+          5.976629987103483,
+          0.3494260125648333,
+          0.923076923076923
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 7.094496884728314,
+        "message": "Optimization terminated successfully",
+        "iterations": 9
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8,
+          0.1,
+          0.9230769230769231
+        ],
+        "point": [
+          1.0,
+          5.976614978318432,
+          0.3494263924287701,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 7.094496884727446,
+        "message": "Optimization terminated successfully",
+        "iterations": 22
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.5,
+          4.0,
+          0.25,
+          0.9230769230769231
+        ],
+        "point": [
+          0.9999999999999997,
+          5.976614817206334,
+          0.3494263965057192,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 7.09449688472849,
+        "message": "Optimization terminated successfully",
+        "iterations": 11
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8,
+          0.1,
+          0.3
+        ],
+        "point": [
+          0.9999999999999994,
+          5.976619229861378,
+          0.3494262848698572,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 7.094496884669454,
+        "message": "Optimization terminated successfully",
+        "iterations": 15
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          4.021087510425375,
+          0.23508432752427547,
+          0.9230769230769231
+        ],
+        "point": [
+          0.9999999999999981,
+          5.976614109489106,
+          0.34942641442819244,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 7.094496884716283,
+        "message": "Optimization terminated successfully",
+        "iterations": 10
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1,
+          0.85
+        ],
+        "point": [
+          1.0,
+          5.976582012094688,
+          0.3494272267966345,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 7.094496884812835,
+        "message": "Optimization terminated successfully",
+        "iterations": 16
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1,
+          0.85
+        ],
+        "point": [
+          0.9999999999999999,
+          5.97659736020799,
+          0.3494268383784661,
+          0.923076923076923
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 7.09449688470795,
+        "message": "Optimization terminated successfully",
+        "iterations": 15
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 18,
+    "seconds": 0.09494674997404218,
+    "scenario": "spending_variance_0.5_absolute",
+    "category": "spending_sensitivity"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "current",
+    "window": 1,
+    "decay": 0,
+    "k_pi": 0.6102341658426508,
+    "k_x": 0.09574753464992125,
+    "inflation_sd": 2.4111128874777465,
+    "output_gap_sd": 2.517450341005864,
+    "rate_sd": 3.1326917290958503,
+    "rate_change_sd": 1.360141868471703,
+    "loss": 12.347296724982728,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 2.4705304468852773e-10,
+    "feasible": true,
+    "equilibrium_residual": 2.886579864025407e-15,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 0.0,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": false,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ]
+    ],
+    "grid_feasible_count": 5,
+    "converged_starts": 7,
+    "converged_loss_spread": 1.233182445048442e-10,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": false,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.1
+        ],
+        "point": [
+          0.99999999999996,
+          0.6102341658426508,
+          0.09574753464992125
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 12.347296724982728,
+        "message": "Optimization terminated successfully",
+        "iterations": 6
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.025
+        ],
+        "point": [
+          1.0,
+          0.6102342071862593,
+          0.09574751677116089
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 12.347296725106025,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.1,
+          0.025
+        ],
+        "point": [
+          0.9999999999999917,
+          0.6102341950158808,
+          0.0957475220175501
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 12.347296725106046,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.1,
+          0.1
+        ],
+        "point": [
+          0.9999999999999893,
+          0.6102342190459131,
+          0.0957475116587727
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 12.347296725105881,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8278055225043791,
+          0.13961938834680976
+        ],
+        "point": [
+          1.0,
+          0.6102342390449137,
+          0.0957475030733014
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 12.347296725027858,
+        "message": "Optimization terminated successfully",
+        "iterations": 9
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1
+        ],
+        "point": [
+          0.9999999999999828,
+          0.6102342430610158,
+          0.09574750134381559
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 12.347296725023984,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1
+        ],
+        "point": [
+          0.9999999999999905,
+          0.6102342115070826,
+          0.09574751490972844
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 12.347296725103412,
+        "message": "Optimization terminated successfully",
+        "iterations": 5
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 6,
+    "seconds": 0.032337874989025295,
+    "scenario": "spending_variance_0.5_composition",
+    "category": "spending_sensitivity"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "rolling",
+    "window": 13,
+    "decay": 0,
+    "k_pi": 2.642355769262595,
+    "k_x": 0.20766091284474666,
+    "inflation_sd": 2.324151277393784,
+    "output_gap_sd": 2.211375850872863,
+    "rate_sd": 3.1326917290602823,
+    "rate_change_sd": 1.3085083887042255,
+    "loss": 10.48813746342129,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 2.1148505169321652e-10,
+    "feasible": true,
+    "equilibrium_residual": 2.4424906541753444e-15,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 6.0,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": false,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ]
+    ],
+    "grid_feasible_count": 21,
+    "converged_starts": 7,
+    "converged_loss_spread": 1.7827161968853034e-10,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": false,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8,
+          0.1
+        ],
+        "point": [
+          1.0,
+          2.6423740623712466,
+          0.20766015958581127
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.48813746353015,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8,
+          0.1
+        ],
+        "point": [
+          0.9999999999999997,
+          2.642366221493766,
+          0.20766048241799245
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.488137463554299,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          4.0,
+          0.1
+        ],
+        "point": [
+          0.9999999999999998,
+          2.642355769262595,
+          0.20766091284474666
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.48813746342129,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.5,
+          1.8,
+          0.25
+        ],
+        "point": [
+          1.0,
+          2.6423633372197584,
+          0.20766060119363414
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.488137463507682,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          4.0329117507721115,
+          0.31588394971679895
+        ],
+        "point": [
+          1.0,
+          2.6423681254888995,
+          0.2076604040073178
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.488137463599562,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1
+        ],
+        "point": [
+          1.0,
+          2.6423624616543524,
+          0.20766063722557682
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.488137463572125,
+        "message": "Optimization terminated successfully",
+        "iterations": 9
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1
+        ],
+        "point": [
+          0.9999999999999998,
+          2.6423661504976574,
+          0.20766048533386544
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.488137463577823,
+        "message": "Optimization terminated successfully",
+        "iterations": 9
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 6,
+    "seconds": 0.09269520896486938,
+    "scenario": "spending_variance_0.5_composition",
+    "category": "spending_sensitivity"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "geometric",
+    "window": 1,
+    "decay": 0.9230769230769231,
+    "k_pi": 3.891668793084745,
+    "k_x": 0.22734024462563326,
+    "inflation_sd": 2.2636481589932442,
+    "output_gap_sd": 2.1929883844176348,
+    "rate_sd": 3.1326917291381067,
+    "rate_change_sd": 1.3425890133912832,
+    "loss": 10.129576191300378,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 2.8930946527339074e-10,
+    "feasible": true,
+    "equilibrium_residual": 1.0658141036401503e-14,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 12.000000000000009,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": true,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ],
+      [
+        0.0,
+        0.9230769230769231
+      ]
+    ],
+    "grid_feasible_count": 45,
+    "converged_starts": 9,
+    "converged_loss_spread": 2.682369881767954e-10,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": true,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          4.0,
+          0.25,
+          0.9230769230769231
+        ],
+        "point": [
+          1.0,
+          3.8916716192907566,
+          0.22734016096043666,
+          0.9230769230769228
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.129576191562867,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          4.0,
+          0.1,
+          0.9230769230769231
+        ],
+        "point": [
+          0.9999999999999463,
+          3.8916667677132324,
+          0.22734030446331727,
+          0.9230769230768925
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.129576191494458,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8,
+          0.1,
+          0.9230769230769231
+        ],
+        "point": [
+          0.9999999999999991,
+          3.891669067396892,
+          0.22734023642997908,
+          0.9230769230769224
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.129576191563345,
+        "message": "Optimization terminated successfully",
+        "iterations": 22
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8,
+          0.1,
+          0.8
+        ],
+        "point": [
+          0.9999999999999951,
+          3.891662109302195,
+          0.22734044221148952,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.129576191568615,
+        "message": "Optimization terminated successfully",
+        "iterations": 12
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.5,
+          4.0,
+          0.25,
+          0.9230769230769231
+        ],
+        "point": [
+          0.9999999999999999,
+          3.891665623222091,
+          0.22734033828929168,
+          0.923076923076921
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.129576191563705,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.1,
+          0.3
+        ],
+        "point": [
+          1.0,
+          3.891668141187888,
+          0.2273402638523471,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.129576191467022,
+        "message": "Optimization terminated successfully",
+        "iterations": 12
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          5.976619229861378,
+          0.3494262848698572,
+          0.9230769230769231
+        ],
+        "point": [
+          1.0,
+          3.891669826335137,
+          0.22734021401892568,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.129576191456131,
+        "message": "Optimization terminated successfully",
+        "iterations": 9
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1,
+          0.85
+        ],
+        "point": [
+          0.9999999999999977,
+          3.8916684797444896,
+          0.22734025380931752,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.129576191563405,
+        "message": "Optimization terminated successfully",
+        "iterations": 14
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1,
+          0.85
+        ],
+        "point": [
+          0.9999999999999997,
+          3.891668793084745,
+          0.22734024462563326,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.129576191300378,
+        "message": "Optimization terminated successfully",
+        "iterations": 10
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 18,
+    "seconds": 0.08625991595909,
+    "scenario": "spending_variance_0.5_composition",
+    "category": "spending_sensitivity"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "current",
+    "window": 1,
+    "decay": 0,
+    "k_pi": 0.3455823949726636,
+    "k_x": 0.07901121467079193,
+    "inflation_sd": 2.5898401092142262,
+    "output_gap_sd": 3.205929348500822,
+    "rate_sd": 3.132691729039245,
+    "rate_change_sd": 1.3623597486080847,
+    "loss": 17.18152992825748,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 1.9044765764419935e-10,
+    "feasible": true,
+    "equilibrium_residual": 4.440892098500626e-16,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 0.0,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": false,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ]
+    ],
+    "grid_feasible_count": 3,
+    "converged_starts": 6,
+    "converged_loss_spread": 4.516707008406229e-10,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": false,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.1,
+          0.1
+        ],
+        "point": [
+          0.9999999999992929,
+          0.34558239594008133,
+          0.07901121447113188
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 17.181529928651194,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.025
+        ],
+        "point": [
+          1.0,
+          0.34558236212922866,
+          0.07901122098679059
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 17.181529928707885,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.1,
+          0.025
+        ],
+        "point": [
+          1.0,
+          0.3455823510887918,
+          0.07901122311521942
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 17.18152992870144,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6102341658426508,
+          0.09574753464992125
+        ],
+        "point": [
+          0.9999999999966185,
+          0.3455823949726636,
+          0.07901121467079193
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 17.18152992825748,
+        "message": "Optimization terminated successfully",
+        "iterations": 23
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1
+        ],
+        "point": [
+          1.0,
+          0.34558238742868475,
+          0.07901121611014061
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 17.181529928701753,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1
+        ],
+        "point": [
+          1.0,
+          0.34558246254076175,
+          0.07901120163090732
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 17.18152992870915,
+        "message": "Optimization terminated successfully",
+        "iterations": 25
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 6,
+    "seconds": 0.04834712506271899,
+    "scenario": "spending_variance_2_absolute",
+    "category": "spending_sensitivity"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "rolling",
+    "window": 13,
+    "decay": 0,
+    "k_pi": 0.8291334387749858,
+    "k_x": 0.08569822205602007,
+    "inflation_sd": 2.3551746440604435,
+    "output_gap_sd": 3.1664238879298945,
+    "rate_sd": 3.1326917289265976,
+    "rate_change_sd": 1.1081765449886896,
+    "loss": 15.769362991448007,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 7.780043276284232e-11,
+    "feasible": true,
+    "equilibrium_residual": 7.993605777301127e-15,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 6.0,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": false,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ]
+    ],
+    "grid_feasible_count": 11,
+    "converged_starts": 8,
+    "converged_loss_spread": 2.2533797050527937e-10,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": false,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.1
+        ],
+        "point": [
+          0.9999999999996291,
+          0.8291329445813959,
+          0.08569823736984877
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 15.769362991673345,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8,
+          0.025
+        ],
+        "point": [
+          1.0,
+          0.8291317738725661,
+          0.08569827366201699
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 15.769362991654065,
+        "message": "Optimization terminated successfully",
+        "iterations": 10
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.1,
+          0.1
+        ],
+        "point": [
+          0.9999999999999593,
+          0.8291332061267098,
+          0.08569822926221139
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 15.769362991666982,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8,
+          0.025
+        ],
+        "point": [
+          1.0,
+          0.8291335872086867,
+          0.0856982174491102
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 15.769362991656253,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.5,
+          1.8,
+          0.1
+        ],
+        "point": [
+          1.0,
+          0.8291346727819005,
+          0.08569818379716175
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 15.769362991646224,
+        "message": "Optimization terminated successfully",
+        "iterations": 9
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          2.642355769262595,
+          0.20766091284474666
+        ],
+        "point": [
+          0.9999999999998991,
+          0.8291342512936426,
+          0.08569819686254045
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 15.769362991665924,
+        "message": "Optimization terminated successfully",
+        "iterations": 28
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1
+        ],
+        "point": [
+          1.0,
+          0.8291334387749858,
+          0.08569822205602007
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 15.769362991448007,
+        "message": "Optimization terminated successfully",
+        "iterations": 13
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1
+        ],
+        "point": [
+          1.0,
+          0.8291401546312707,
+          0.08569801386558273
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 15.769362991626231,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 7,
+    "seconds": 0.15643424994777888,
+    "scenario": "spending_variance_2_absolute",
+    "category": "spending_sensitivity"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "geometric",
+    "window": 1,
+    "decay": 0.9230769230769231,
+    "k_pi": 1.2177040867692295,
+    "k_x": 0.08664056132153965,
+    "inflation_sd": 2.3030218952880155,
+    "output_gap_sd": 3.167271990819202,
+    "rate_sd": 3.132691728928013,
+    "rate_change_sd": 1.1339413977245694,
+    "loss": 15.531796863373716,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 7.921574507463447e-11,
+    "feasible": true,
+    "equilibrium_residual": 2.6645352591003757e-15,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 12.000000000000009,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": true,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ],
+      [
+        0.0,
+        0.9230769230769231
+      ]
+    ],
+    "grid_feasible_count": 23,
+    "converged_starts": 9,
+    "converged_loss_spread": 2.3076882627037776e-09,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": true,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8,
+          0.1,
+          0.9230769230769231
+        ],
+        "point": [
+          0.9999999999999872,
+          1.2177031227843829,
+          0.08664058213955672,
+          0.9230769230769199
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 15.531796863594446,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.1,
+          0.8
+        ],
+        "point": [
+          1.0,
+          1.2177041749011492,
+          0.08664055941371065,
+          0.9230769230718792
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 15.53179686348065,
+        "message": "Optimization terminated successfully",
+        "iterations": 11
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.1,
+          0.9230769230769231
+        ],
+        "point": [
+          1.0,
+          1.2177010799917931,
+          0.08664062626924332,
+          0.923076923076237
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 15.531796863533629,
+        "message": "Optimization terminated successfully",
+        "iterations": 13
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          4.0,
+          0.025,
+          0.9230769230769231
+        ],
+        "point": [
+          1.0,
+          1.2177016994638261,
+          0.08664061287583286,
+          0.9230769230514994
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 15.531796863750388,
+        "message": "Optimization terminated successfully",
+        "iterations": 21
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.5,
+          4.0,
+          0.1,
+          0.9230769230769231
+        ],
+        "point": [
+          1.0,
+          1.217682913628746,
+          0.08664101850185185,
+          0.9230769224458567
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 15.531796865681404,
+        "message": "Optimization terminated successfully",
+        "iterations": 22
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.1,
+          0.1,
+          0.3
+        ],
+        "point": [
+          1.0,
+          1.2177026651476728,
+          0.08664059202547143,
+          0.923076923076913
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 15.531796863590467,
+        "message": "Optimization terminated successfully",
+        "iterations": 13
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          3.891668793084745,
+          0.22734024462563326,
+          0.9230769230769231
+        ],
+        "point": [
+          0.9999999999994447,
+          1.2177045390046326,
+          0.08664055154353459,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 15.531796863711655,
+        "message": "Optimization terminated successfully",
+        "iterations": 15
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1,
+          0.85
+        ],
+        "point": [
+          1.0,
+          1.2177014847389147,
+          0.08664061752265612,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 15.531796863663159,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1,
+          0.85
+        ],
+        "point": [
+          1.0,
+          1.2177040867692295,
+          0.08664056132153965,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 15.531796863373716,
+        "message": "Optimization terminated successfully",
+        "iterations": 12
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 19,
+    "seconds": 0.0950618339702487,
+    "scenario": "spending_variance_2_absolute",
+    "category": "spending_sensitivity"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "current",
+    "window": 1,
+    "decay": 0,
+    "k_pi": 0.5113058860900674,
+    "k_x": 0.11502692555322933,
+    "inflation_sd": 1.991712674744715,
+    "output_gap_sd": 2.442109295757986,
+    "rate_sd": 3.13269172891485,
+    "rate_change_sd": 1.4504172710777545,
+    "loss": 10.127092340534542,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 6.605294089467861e-11,
+    "feasible": true,
+    "equilibrium_residual": 2.220446049250313e-16,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 0.0,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": false,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ]
+    ],
+    "grid_feasible_count": 5,
+    "converged_starts": 7,
+    "converged_loss_spread": 9.921663490786159e-11,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": false,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.1
+        ],
+        "point": [
+          1.0,
+          0.5113058860900674,
+          0.11502692555322933
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.127092340534542,
+        "message": "Optimization terminated successfully",
+        "iterations": 6
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8,
+          0.025
+        ],
+        "point": [
+          1.0,
+          0.5113059026379023,
+          0.11502692246680361
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.12709234063349,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.1,
+          0.1
+        ],
+        "point": [
+          1.0,
+          0.5113058748885686,
+          0.11502692763246083
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.127092340588623,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.025
+        ],
+        "point": [
+          1.0,
+          0.5113059516569355,
+          0.11502691334961625
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.127092340617173,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.3455823949726636,
+          0.07901121467079193
+        ],
+        "point": [
+          1.0,
+          0.5113059226719163,
+          0.11502691874004785
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.127092340633759,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1
+        ],
+        "point": [
+          1.0,
+          0.5113059440677307,
+          0.11502691476147749
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.127092340615791,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1
+        ],
+        "point": [
+          1.0,
+          0.5113059134019906,
+          0.11502692046507931
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 10.127092340626051,
+        "message": "Optimization terminated successfully",
+        "iterations": 6
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 6,
+    "seconds": 0.027582415961660445,
+    "scenario": "spending_variance_2_composition",
+    "category": "spending_sensitivity"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "rolling",
+    "window": 13,
+    "decay": 0,
+    "k_pi": 1.3844344278794047,
+    "k_x": 0.1311164712840567,
+    "inflation_sd": 1.8062914064267022,
+    "output_gap_sd": 2.3716496586317772,
+    "rate_sd": 3.132691728848601,
+    "rate_change_sd": 1.2286956938832048,
+    "loss": 9.083685897579107,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": -1.9628743075372768e-13,
+    "feasible": true,
+    "equilibrium_residual": 2.6645352591003757e-15,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 6.0,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": false,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ]
+    ],
+    "grid_feasible_count": 15,
+    "converged_starts": 7,
+    "converged_loss_spread": 2.2179591496751527e-11,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": false,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8,
+          0.1
+        ],
+        "point": [
+          1.0,
+          1.3844345926673396,
+          0.13111646718515388
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.083685897582578,
+        "message": "Optimization terminated successfully",
+        "iterations": 7
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8,
+          0.1
+        ],
+        "point": [
+          1.0,
+          1.3844340623693696,
+          0.13111648037470622
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.083685897586053,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.1
+        ],
+        "point": [
+          0.9999999999999988,
+          1.384432608429904,
+          0.13111651653792603
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.083685897583866,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.5,
+          4.0,
+          0.1
+        ],
+        "point": [
+          1.0,
+          1.3844354508547996,
+          0.13111644583998858
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.083685897582987,
+        "message": "Optimization terminated successfully",
+        "iterations": 9
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8291334387749858,
+          0.08569822205602007
+        ],
+        "point": [
+          0.9999999999999984,
+          1.3844291043501002,
+          0.1311166036925574
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.083685897601287,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1
+        ],
+        "point": [
+          1.0,
+          1.3844344278794047,
+          0.1311164712840567
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.083685897579107,
+        "message": "Optimization terminated successfully",
+        "iterations": 10
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1
+        ],
+        "point": [
+          0.9999999999999422,
+          1.384438837554251,
+          0.13111636160513265
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 9.083685897586337,
+        "message": "Optimization terminated successfully",
+        "iterations": 8
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 6,
+    "seconds": 0.09711383399553597,
+    "scenario": "spending_variance_2_composition",
+    "category": "spending_sensitivity"
+  },
+  {
+    "rho": 1.0,
+    "phi_pi": NaN,
+    "phi_x": NaN,
+    "kind": "geometric",
+    "window": 1,
+    "decay": 0.9230769230769231,
+    "k_pi": 1.9952121617841725,
+    "k_x": 0.1326759779650367,
+    "inflation_sd": 1.7620343577395399,
+    "output_gap_sd": 2.3688814474291866,
+    "rate_sd": 3.1326917288548786,
+    "rate_change_sd": 1.2540898696948795,
+    "loss": 8.912639539189506,
+    "rate_sd_cap": 3.132691728848797,
+    "constraint_residual": 6.0813576396867575e-12,
+    "feasible": true,
+    "equilibrium_residual": 5.329070518200751e-15,
+    "spectral_radius": 0.95,
+    "signal_mean_age": 12.000000000000009,
+    "gain_parameterization": "normalized_average",
+    "selection": "free_memory",
+    "free_decay": true,
+    "bounds": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0001,
+        8.0
+      ],
+      [
+        0.0,
+        1.2
+      ],
+      [
+        0.0,
+        0.9230769230769231
+      ]
+    ],
+    "grid_feasible_count": 31,
+    "converged_starts": 9,
+    "converged_loss_spread": 9.689848923244426e-11,
+    "rho_at_upper_bound": true,
+    "impact_at_boundary": false,
+    "decay_at_boundary": true,
+    "optimizer_outcomes": [
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          4.0,
+          0.1,
+          0.9230769230769231
+        ],
+        "point": [
+          0.9999999999996863,
+          1.9952096153731147,
+          0.13267602483223523,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.912639539220201,
+        "message": "Optimization terminated successfully",
+        "iterations": 19
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.8,
+          0.1,
+          0.9230769230769231
+        ],
+        "point": [
+          1.0,
+          1.995217752710405,
+          0.13267587505248873,
+          0.9230769230761291
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.912639539286404,
+        "message": "Optimization terminated successfully",
+        "iterations": 6
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8,
+          0.1,
+          0.8
+        ],
+        "point": [
+          1.0,
+          1.995212716108105,
+          0.1326759677575738,
+          0.923076923076923
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.912639539258032,
+        "message": "Optimization terminated successfully",
+        "iterations": 11
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.8,
+          0.1,
+          0.9230769230769231
+        ],
+        "point": [
+          1.0,
+          1.9952181898365597,
+          0.13267586701332085,
+          0.9230769230769195
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.91263953919411,
+        "message": "Optimization terminated successfully",
+        "iterations": 13
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.5,
+          4.0,
+          0.1,
+          0.9230769230769231
+        ],
+        "point": [
+          1.0,
+          1.9952121617841725,
+          0.1326759779650367,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.912639539189506,
+        "message": "Optimization terminated successfully",
+        "iterations": 9
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.35,
+          0.1,
+          0.3
+        ],
+        "point": [
+          1.0,
+          1.9952150685590404,
+          0.13267592446224855,
+          0.9230769230769195
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.912639539203907,
+        "message": "Optimization terminated successfully",
+        "iterations": 12
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          1.2177040867692295,
+          0.08664056132153965,
+          0.9230769230769231
+        ],
+        "point": [
+          0.9999999999999304,
+          1.9952184155846038,
+          0.1326758628582544,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.912639539194283,
+        "message": "Optimization terminated successfully",
+        "iterations": 10
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          0.7,
+          0.6,
+          0.1,
+          0.85
+        ],
+        "point": [
+          1.0,
+          1.995215400822168,
+          0.1326759183422281,
+          0.9230769230768104
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.912639539269398,
+        "message": "Optimization terminated successfully",
+        "iterations": 21
+      },
+      {
+        "origin": "multistart",
+        "start": [
+          1.0,
+          0.6,
+          0.1,
+          0.85
+        ],
+        "point": [
+          0.9999999999999206,
+          1.9952199640620765,
+          0.13267583435761005,
+          0.9230769230769231
+        ],
+        "success": true,
+        "feasible": true,
+        "loss": 8.912639539191868,
+        "message": "Optimization terminated successfully",
+        "iterations": 14
+      }
+    ],
+    "global_search": null,
+    "invalid_evaluations": 18,
+    "seconds": 0.08888258400838822,
+    "scenario": "spending_variance_2_composition",
+    "category": "spending_sensitivity"
+  }
+]

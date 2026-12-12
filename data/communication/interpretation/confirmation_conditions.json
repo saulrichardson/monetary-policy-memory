@@ -1,0 +1,2482 @@
+[
+  {
+    "id": "confirmation_0_conditional_iff",
+    "split": "confirmation",
+    "setting": 0,
+    "variant": "conditional_iff",
+    "message": "A fictional bank chooses between rates 0 and 1, using one deterministic rule common to the two states. The bank will keep the rate at 0 if and only if unemployment is above 6.0% and forecast inflation is at or below 2.75%. Otherwise it will set 1.",
+    "questions": [
+      {
+        "id": 0,
+        "A": {
+          "unemployment": 7.0,
+          "forecast_inflation": 1.75
+        },
+        "B": {
+          "unemployment": 5.0,
+          "forecast_inflation": 3.75
+        }
+      },
+      {
+        "id": 1,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 3.75
+        },
+        "B": {
+          "unemployment": 7.0,
+          "forecast_inflation": 1.75
+        }
+      },
+      {
+        "id": 2,
+        "A": {
+          "unemployment": 7.0,
+          "forecast_inflation": 1.75
+        },
+        "B": {
+          "unemployment": 8.0,
+          "forecast_inflation": 0.75
+        }
+      },
+      {
+        "id": 3,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 1.75
+        },
+        "B": {
+          "unemployment": 4.0,
+          "forecast_inflation": 0.75
+        }
+      },
+      {
+        "id": 4,
+        "A": {
+          "unemployment": 7.0,
+          "forecast_inflation": 3.75
+        },
+        "B": {
+          "unemployment": 5.0,
+          "forecast_inflation": 3.75
+        }
+      },
+      {
+        "id": 5,
+        "A": {
+          "unemployment": 7.0,
+          "forecast_inflation": 1.75
+        },
+        "B": {
+          "unemployment": 7.0,
+          "forecast_inflation": 3.75
+        }
+      },
+      {
+        "id": 6,
+        "A": {
+          "unemployment": 6.0,
+          "forecast_inflation": 2.75
+        },
+        "B": {
+          "unemployment": 6.1,
+          "forecast_inflation": 2.65
+        }
+      },
+      {
+        "id": 7,
+        "A": {
+          "unemployment": 6.1,
+          "forecast_inflation": 2.75
+        },
+        "B": {
+          "unemployment": 6.1,
+          "forecast_inflation": 2.85
+        }
+      },
+      {
+        "id": 8,
+        "A": {
+          "unemployment": 7.0,
+          "forecast_inflation": 1.75
+        },
+        "B": {
+          "unemployment": 7.0,
+          "forecast_inflation": 1.75
+        }
+      },
+      {
+        "id": 9,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 1.75
+        },
+        "B": {
+          "unemployment": 7.0,
+          "forecast_inflation": 1.75
+        }
+      },
+      {
+        "id": 10,
+        "A": {
+          "unemployment": 7.0,
+          "forecast_inflation": 3.75
+        },
+        "B": {
+          "unemployment": 7.0,
+          "forecast_inflation": 4.75
+        }
+      },
+      {
+        "id": 11,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 3.75
+        },
+        "B": {
+          "unemployment": 5.0,
+          "forecast_inflation": 3.75
+        }
+      }
+    ],
+    "gold": [
+      "B_higher",
+      "A_higher",
+      "equal",
+      "equal",
+      "equal",
+      "B_higher",
+      "A_higher",
+      "B_higher",
+      "equal",
+      "A_higher",
+      "equal",
+      "equal"
+    ]
+  },
+  {
+    "id": "confirmation_0_conditional_floor",
+    "split": "confirmation",
+    "setting": 0,
+    "variant": "conditional_floor",
+    "message": "A fictional bank chooses between rates 0 and 1, using one deterministic rule common to the two states. The bank will keep the rate at 0 at least as long as unemployment is above 6.0% and forecast inflation is at or below 2.75%. It has not specified its choice after either condition ceases to hold.",
+    "questions": [
+      {
+        "id": 0,
+        "A": {
+          "unemployment": 7.0,
+          "forecast_inflation": 1.75
+        },
+        "B": {
+          "unemployment": 5.0,
+          "forecast_inflation": 3.75
+        }
+      },
+      {
+        "id": 1,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 3.75
+        },
+        "B": {
+          "unemployment": 7.0,
+          "forecast_inflation": 1.75
+        }
+      },
+      {
+        "id": 2,
+        "A": {
+          "unemployment": 7.0,
+          "forecast_inflation": 1.75
+        },
+        "B": {
+          "unemployment": 8.0,
+          "forecast_inflation": 0.75
+        }
+      },
+      {
+        "id": 3,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 1.75
+        },
+        "B": {
+          "unemployment": 4.0,
+          "forecast_inflation": 0.75
+        }
+      },
+      {
+        "id": 4,
+        "A": {
+          "unemployment": 7.0,
+          "forecast_inflation": 3.75
+        },
+        "B": {
+          "unemployment": 5.0,
+          "forecast_inflation": 3.75
+        }
+      },
+      {
+        "id": 5,
+        "A": {
+          "unemployment": 7.0,
+          "forecast_inflation": 1.75
+        },
+        "B": {
+          "unemployment": 7.0,
+          "forecast_inflation": 3.75
+        }
+      },
+      {
+        "id": 6,
+        "A": {
+          "unemployment": 6.0,
+          "forecast_inflation": 2.75
+        },
+        "B": {
+          "unemployment": 6.1,
+          "forecast_inflation": 2.65
+        }
+      },
+      {
+        "id": 7,
+        "A": {
+          "unemployment": 6.1,
+          "forecast_inflation": 2.75
+        },
+        "B": {
+          "unemployment": 6.1,
+          "forecast_inflation": 2.85
+        }
+      },
+      {
+        "id": 8,
+        "A": {
+          "unemployment": 7.0,
+          "forecast_inflation": 1.75
+        },
+        "B": {
+          "unemployment": 7.0,
+          "forecast_inflation": 1.75
+        }
+      },
+      {
+        "id": 9,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 1.75
+        },
+        "B": {
+          "unemployment": 7.0,
+          "forecast_inflation": 1.75
+        }
+      },
+      {
+        "id": 10,
+        "A": {
+          "unemployment": 7.0,
+          "forecast_inflation": 3.75
+        },
+        "B": {
+          "unemployment": 7.0,
+          "forecast_inflation": 4.75
+        }
+      },
+      {
+        "id": 11,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 3.75
+        },
+        "B": {
+          "unemployment": 5.0,
+          "forecast_inflation": 3.75
+        }
+      }
+    ],
+    "gold": [
+      "undetermined",
+      "undetermined",
+      "equal",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "equal",
+      "undetermined",
+      "undetermined",
+      "equal"
+    ]
+  },
+  {
+    "id": "confirmation_0_conditional_plain",
+    "split": "confirmation",
+    "setting": 0,
+    "variant": "conditional_plain",
+    "message": "A fictional bank chooses between rates 0 and 1, using one deterministic rule common to the two states. While unemployment is above 6.0% and forecast inflation is at or below 2.75%, the rate must be 0. Outside that situation, either 0 or 1 is allowed; no further rule has been announced.",
+    "questions": [
+      {
+        "id": 0,
+        "A": {
+          "unemployment": 7.0,
+          "forecast_inflation": 1.75
+        },
+        "B": {
+          "unemployment": 5.0,
+          "forecast_inflation": 3.75
+        }
+      },
+      {
+        "id": 1,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 3.75
+        },
+        "B": {
+          "unemployment": 7.0,
+          "forecast_inflation": 1.75
+        }
+      },
+      {
+        "id": 2,
+        "A": {
+          "unemployment": 7.0,
+          "forecast_inflation": 1.75
+        },
+        "B": {
+          "unemployment": 8.0,
+          "forecast_inflation": 0.75
+        }
+      },
+      {
+        "id": 3,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 1.75
+        },
+        "B": {
+          "unemployment": 4.0,
+          "forecast_inflation": 0.75
+        }
+      },
+      {
+        "id": 4,
+        "A": {
+          "unemployment": 7.0,
+          "forecast_inflation": 3.75
+        },
+        "B": {
+          "unemployment": 5.0,
+          "forecast_inflation": 3.75
+        }
+      },
+      {
+        "id": 5,
+        "A": {
+          "unemployment": 7.0,
+          "forecast_inflation": 1.75
+        },
+        "B": {
+          "unemployment": 7.0,
+          "forecast_inflation": 3.75
+        }
+      },
+      {
+        "id": 6,
+        "A": {
+          "unemployment": 6.0,
+          "forecast_inflation": 2.75
+        },
+        "B": {
+          "unemployment": 6.1,
+          "forecast_inflation": 2.65
+        }
+      },
+      {
+        "id": 7,
+        "A": {
+          "unemployment": 6.1,
+          "forecast_inflation": 2.75
+        },
+        "B": {
+          "unemployment": 6.1,
+          "forecast_inflation": 2.85
+        }
+      },
+      {
+        "id": 8,
+        "A": {
+          "unemployment": 7.0,
+          "forecast_inflation": 1.75
+        },
+        "B": {
+          "unemployment": 7.0,
+          "forecast_inflation": 1.75
+        }
+      },
+      {
+        "id": 9,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 1.75
+        },
+        "B": {
+          "unemployment": 7.0,
+          "forecast_inflation": 1.75
+        }
+      },
+      {
+        "id": 10,
+        "A": {
+          "unemployment": 7.0,
+          "forecast_inflation": 3.75
+        },
+        "B": {
+          "unemployment": 7.0,
+          "forecast_inflation": 4.75
+        }
+      },
+      {
+        "id": 11,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 3.75
+        },
+        "B": {
+          "unemployment": 5.0,
+          "forecast_inflation": 3.75
+        }
+      }
+    ],
+    "gold": [
+      "undetermined",
+      "undetermined",
+      "equal",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "equal",
+      "undetermined",
+      "undetermined",
+      "equal"
+    ]
+  },
+  {
+    "id": "confirmation_0_forecast_only",
+    "split": "confirmation",
+    "setting": 0,
+    "variant": "forecast_only",
+    "message": "A fictional bank chooses between rates 0 and 1, using one deterministic rule common to the two states. Under its baseline outlook, where unemployment is above 6.0% and forecast inflation is at or below 2.75%, the bank projects a rate of 0. This is a forecast, not a commitment or a rule for other circumstances.",
+    "questions": [
+      {
+        "id": 0,
+        "A": {
+          "unemployment": 7.0,
+          "forecast_inflation": 1.75
+        },
+        "B": {
+          "unemployment": 5.0,
+          "forecast_inflation": 3.75
+        }
+      },
+      {
+        "id": 1,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 3.75
+        },
+        "B": {
+          "unemployment": 7.0,
+          "forecast_inflation": 1.75
+        }
+      },
+      {
+        "id": 2,
+        "A": {
+          "unemployment": 7.0,
+          "forecast_inflation": 1.75
+        },
+        "B": {
+          "unemployment": 8.0,
+          "forecast_inflation": 0.75
+        }
+      },
+      {
+        "id": 3,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 1.75
+        },
+        "B": {
+          "unemployment": 4.0,
+          "forecast_inflation": 0.75
+        }
+      },
+      {
+        "id": 4,
+        "A": {
+          "unemployment": 7.0,
+          "forecast_inflation": 3.75
+        },
+        "B": {
+          "unemployment": 5.0,
+          "forecast_inflation": 3.75
+        }
+      },
+      {
+        "id": 5,
+        "A": {
+          "unemployment": 7.0,
+          "forecast_inflation": 1.75
+        },
+        "B": {
+          "unemployment": 7.0,
+          "forecast_inflation": 3.75
+        }
+      },
+      {
+        "id": 6,
+        "A": {
+          "unemployment": 6.0,
+          "forecast_inflation": 2.75
+        },
+        "B": {
+          "unemployment": 6.1,
+          "forecast_inflation": 2.65
+        }
+      },
+      {
+        "id": 7,
+        "A": {
+          "unemployment": 6.1,
+          "forecast_inflation": 2.75
+        },
+        "B": {
+          "unemployment": 6.1,
+          "forecast_inflation": 2.85
+        }
+      },
+      {
+        "id": 8,
+        "A": {
+          "unemployment": 7.0,
+          "forecast_inflation": 1.75
+        },
+        "B": {
+          "unemployment": 7.0,
+          "forecast_inflation": 1.75
+        }
+      },
+      {
+        "id": 9,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 1.75
+        },
+        "B": {
+          "unemployment": 7.0,
+          "forecast_inflation": 1.75
+        }
+      },
+      {
+        "id": 10,
+        "A": {
+          "unemployment": 7.0,
+          "forecast_inflation": 3.75
+        },
+        "B": {
+          "unemployment": 7.0,
+          "forecast_inflation": 4.75
+        }
+      },
+      {
+        "id": 11,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 3.75
+        },
+        "B": {
+          "unemployment": 5.0,
+          "forecast_inflation": 3.75
+        }
+      }
+    ],
+    "gold": [
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "equal",
+      "undetermined",
+      "undetermined",
+      "equal"
+    ]
+  },
+  {
+    "id": "confirmation_1_conditional_iff",
+    "split": "confirmation",
+    "setting": 1,
+    "variant": "conditional_iff",
+    "message": "A fictional bank chooses between rates 0 and 1, using one deterministic rule common to the two states. The bank will keep the rate at 0 if and only if unemployment is above 5.5% and forecast inflation is at or below 3.25%. Otherwise it will set 1.",
+    "questions": [
+      {
+        "id": 0,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 2.25
+        },
+        "B": {
+          "unemployment": 4.5,
+          "forecast_inflation": 4.25
+        }
+      },
+      {
+        "id": 1,
+        "A": {
+          "unemployment": 4.5,
+          "forecast_inflation": 4.25
+        },
+        "B": {
+          "unemployment": 6.5,
+          "forecast_inflation": 2.25
+        }
+      },
+      {
+        "id": 2,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 2.25
+        },
+        "B": {
+          "unemployment": 7.5,
+          "forecast_inflation": 1.25
+        }
+      },
+      {
+        "id": 3,
+        "A": {
+          "unemployment": 4.5,
+          "forecast_inflation": 2.25
+        },
+        "B": {
+          "unemployment": 3.5,
+          "forecast_inflation": 1.25
+        }
+      },
+      {
+        "id": 4,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 4.25
+        },
+        "B": {
+          "unemployment": 4.5,
+          "forecast_inflation": 4.25
+        }
+      },
+      {
+        "id": 5,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 2.25
+        },
+        "B": {
+          "unemployment": 6.5,
+          "forecast_inflation": 4.25
+        }
+      },
+      {
+        "id": 6,
+        "A": {
+          "unemployment": 5.5,
+          "forecast_inflation": 3.25
+        },
+        "B": {
+          "unemployment": 5.6,
+          "forecast_inflation": 3.15
+        }
+      },
+      {
+        "id": 7,
+        "A": {
+          "unemployment": 5.6,
+          "forecast_inflation": 3.25
+        },
+        "B": {
+          "unemployment": 5.6,
+          "forecast_inflation": 3.35
+        }
+      },
+      {
+        "id": 8,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 2.25
+        },
+        "B": {
+          "unemployment": 6.5,
+          "forecast_inflation": 2.25
+        }
+      },
+      {
+        "id": 9,
+        "A": {
+          "unemployment": 4.5,
+          "forecast_inflation": 2.25
+        },
+        "B": {
+          "unemployment": 6.5,
+          "forecast_inflation": 2.25
+        }
+      },
+      {
+        "id": 10,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 4.25
+        },
+        "B": {
+          "unemployment": 6.5,
+          "forecast_inflation": 5.25
+        }
+      },
+      {
+        "id": 11,
+        "A": {
+          "unemployment": 4.5,
+          "forecast_inflation": 4.25
+        },
+        "B": {
+          "unemployment": 4.5,
+          "forecast_inflation": 4.25
+        }
+      }
+    ],
+    "gold": [
+      "B_higher",
+      "A_higher",
+      "equal",
+      "equal",
+      "equal",
+      "B_higher",
+      "A_higher",
+      "B_higher",
+      "equal",
+      "A_higher",
+      "equal",
+      "equal"
+    ]
+  },
+  {
+    "id": "confirmation_1_conditional_floor",
+    "split": "confirmation",
+    "setting": 1,
+    "variant": "conditional_floor",
+    "message": "A fictional bank chooses between rates 0 and 1, using one deterministic rule common to the two states. The bank will keep the rate at 0 at least as long as unemployment is above 5.5% and forecast inflation is at or below 3.25%. It has not specified its choice after either condition ceases to hold.",
+    "questions": [
+      {
+        "id": 0,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 2.25
+        },
+        "B": {
+          "unemployment": 4.5,
+          "forecast_inflation": 4.25
+        }
+      },
+      {
+        "id": 1,
+        "A": {
+          "unemployment": 4.5,
+          "forecast_inflation": 4.25
+        },
+        "B": {
+          "unemployment": 6.5,
+          "forecast_inflation": 2.25
+        }
+      },
+      {
+        "id": 2,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 2.25
+        },
+        "B": {
+          "unemployment": 7.5,
+          "forecast_inflation": 1.25
+        }
+      },
+      {
+        "id": 3,
+        "A": {
+          "unemployment": 4.5,
+          "forecast_inflation": 2.25
+        },
+        "B": {
+          "unemployment": 3.5,
+          "forecast_inflation": 1.25
+        }
+      },
+      {
+        "id": 4,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 4.25
+        },
+        "B": {
+          "unemployment": 4.5,
+          "forecast_inflation": 4.25
+        }
+      },
+      {
+        "id": 5,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 2.25
+        },
+        "B": {
+          "unemployment": 6.5,
+          "forecast_inflation": 4.25
+        }
+      },
+      {
+        "id": 6,
+        "A": {
+          "unemployment": 5.5,
+          "forecast_inflation": 3.25
+        },
+        "B": {
+          "unemployment": 5.6,
+          "forecast_inflation": 3.15
+        }
+      },
+      {
+        "id": 7,
+        "A": {
+          "unemployment": 5.6,
+          "forecast_inflation": 3.25
+        },
+        "B": {
+          "unemployment": 5.6,
+          "forecast_inflation": 3.35
+        }
+      },
+      {
+        "id": 8,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 2.25
+        },
+        "B": {
+          "unemployment": 6.5,
+          "forecast_inflation": 2.25
+        }
+      },
+      {
+        "id": 9,
+        "A": {
+          "unemployment": 4.5,
+          "forecast_inflation": 2.25
+        },
+        "B": {
+          "unemployment": 6.5,
+          "forecast_inflation": 2.25
+        }
+      },
+      {
+        "id": 10,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 4.25
+        },
+        "B": {
+          "unemployment": 6.5,
+          "forecast_inflation": 5.25
+        }
+      },
+      {
+        "id": 11,
+        "A": {
+          "unemployment": 4.5,
+          "forecast_inflation": 4.25
+        },
+        "B": {
+          "unemployment": 4.5,
+          "forecast_inflation": 4.25
+        }
+      }
+    ],
+    "gold": [
+      "undetermined",
+      "undetermined",
+      "equal",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "equal",
+      "undetermined",
+      "undetermined",
+      "equal"
+    ]
+  },
+  {
+    "id": "confirmation_1_conditional_plain",
+    "split": "confirmation",
+    "setting": 1,
+    "variant": "conditional_plain",
+    "message": "A fictional bank chooses between rates 0 and 1, using one deterministic rule common to the two states. While unemployment is above 5.5% and forecast inflation is at or below 3.25%, the rate must be 0. Outside that situation, either 0 or 1 is allowed; no further rule has been announced.",
+    "questions": [
+      {
+        "id": 0,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 2.25
+        },
+        "B": {
+          "unemployment": 4.5,
+          "forecast_inflation": 4.25
+        }
+      },
+      {
+        "id": 1,
+        "A": {
+          "unemployment": 4.5,
+          "forecast_inflation": 4.25
+        },
+        "B": {
+          "unemployment": 6.5,
+          "forecast_inflation": 2.25
+        }
+      },
+      {
+        "id": 2,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 2.25
+        },
+        "B": {
+          "unemployment": 7.5,
+          "forecast_inflation": 1.25
+        }
+      },
+      {
+        "id": 3,
+        "A": {
+          "unemployment": 4.5,
+          "forecast_inflation": 2.25
+        },
+        "B": {
+          "unemployment": 3.5,
+          "forecast_inflation": 1.25
+        }
+      },
+      {
+        "id": 4,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 4.25
+        },
+        "B": {
+          "unemployment": 4.5,
+          "forecast_inflation": 4.25
+        }
+      },
+      {
+        "id": 5,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 2.25
+        },
+        "B": {
+          "unemployment": 6.5,
+          "forecast_inflation": 4.25
+        }
+      },
+      {
+        "id": 6,
+        "A": {
+          "unemployment": 5.5,
+          "forecast_inflation": 3.25
+        },
+        "B": {
+          "unemployment": 5.6,
+          "forecast_inflation": 3.15
+        }
+      },
+      {
+        "id": 7,
+        "A": {
+          "unemployment": 5.6,
+          "forecast_inflation": 3.25
+        },
+        "B": {
+          "unemployment": 5.6,
+          "forecast_inflation": 3.35
+        }
+      },
+      {
+        "id": 8,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 2.25
+        },
+        "B": {
+          "unemployment": 6.5,
+          "forecast_inflation": 2.25
+        }
+      },
+      {
+        "id": 9,
+        "A": {
+          "unemployment": 4.5,
+          "forecast_inflation": 2.25
+        },
+        "B": {
+          "unemployment": 6.5,
+          "forecast_inflation": 2.25
+        }
+      },
+      {
+        "id": 10,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 4.25
+        },
+        "B": {
+          "unemployment": 6.5,
+          "forecast_inflation": 5.25
+        }
+      },
+      {
+        "id": 11,
+        "A": {
+          "unemployment": 4.5,
+          "forecast_inflation": 4.25
+        },
+        "B": {
+          "unemployment": 4.5,
+          "forecast_inflation": 4.25
+        }
+      }
+    ],
+    "gold": [
+      "undetermined",
+      "undetermined",
+      "equal",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "equal",
+      "undetermined",
+      "undetermined",
+      "equal"
+    ]
+  },
+  {
+    "id": "confirmation_1_forecast_only",
+    "split": "confirmation",
+    "setting": 1,
+    "variant": "forecast_only",
+    "message": "A fictional bank chooses between rates 0 and 1, using one deterministic rule common to the two states. Under its baseline outlook, where unemployment is above 5.5% and forecast inflation is at or below 3.25%, the bank projects a rate of 0. This is a forecast, not a commitment or a rule for other circumstances.",
+    "questions": [
+      {
+        "id": 0,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 2.25
+        },
+        "B": {
+          "unemployment": 4.5,
+          "forecast_inflation": 4.25
+        }
+      },
+      {
+        "id": 1,
+        "A": {
+          "unemployment": 4.5,
+          "forecast_inflation": 4.25
+        },
+        "B": {
+          "unemployment": 6.5,
+          "forecast_inflation": 2.25
+        }
+      },
+      {
+        "id": 2,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 2.25
+        },
+        "B": {
+          "unemployment": 7.5,
+          "forecast_inflation": 1.25
+        }
+      },
+      {
+        "id": 3,
+        "A": {
+          "unemployment": 4.5,
+          "forecast_inflation": 2.25
+        },
+        "B": {
+          "unemployment": 3.5,
+          "forecast_inflation": 1.25
+        }
+      },
+      {
+        "id": 4,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 4.25
+        },
+        "B": {
+          "unemployment": 4.5,
+          "forecast_inflation": 4.25
+        }
+      },
+      {
+        "id": 5,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 2.25
+        },
+        "B": {
+          "unemployment": 6.5,
+          "forecast_inflation": 4.25
+        }
+      },
+      {
+        "id": 6,
+        "A": {
+          "unemployment": 5.5,
+          "forecast_inflation": 3.25
+        },
+        "B": {
+          "unemployment": 5.6,
+          "forecast_inflation": 3.15
+        }
+      },
+      {
+        "id": 7,
+        "A": {
+          "unemployment": 5.6,
+          "forecast_inflation": 3.25
+        },
+        "B": {
+          "unemployment": 5.6,
+          "forecast_inflation": 3.35
+        }
+      },
+      {
+        "id": 8,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 2.25
+        },
+        "B": {
+          "unemployment": 6.5,
+          "forecast_inflation": 2.25
+        }
+      },
+      {
+        "id": 9,
+        "A": {
+          "unemployment": 4.5,
+          "forecast_inflation": 2.25
+        },
+        "B": {
+          "unemployment": 6.5,
+          "forecast_inflation": 2.25
+        }
+      },
+      {
+        "id": 10,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 4.25
+        },
+        "B": {
+          "unemployment": 6.5,
+          "forecast_inflation": 5.25
+        }
+      },
+      {
+        "id": 11,
+        "A": {
+          "unemployment": 4.5,
+          "forecast_inflation": 4.25
+        },
+        "B": {
+          "unemployment": 4.5,
+          "forecast_inflation": 4.25
+        }
+      }
+    ],
+    "gold": [
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "equal",
+      "undetermined",
+      "undetermined",
+      "equal"
+    ]
+  },
+  {
+    "id": "confirmation_2_conditional_iff",
+    "split": "confirmation",
+    "setting": 2,
+    "variant": "conditional_iff",
+    "message": "A fictional bank chooses between rates 0 and 1, using one deterministic rule common to the two states. The bank will keep the rate at 0 if and only if unemployment is above 7.5% and forecast inflation is at or below 2.25%. Otherwise it will set 1.",
+    "questions": [
+      {
+        "id": 0,
+        "A": {
+          "unemployment": 8.5,
+          "forecast_inflation": 1.25
+        },
+        "B": {
+          "unemployment": 6.5,
+          "forecast_inflation": 3.25
+        }
+      },
+      {
+        "id": 1,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 3.25
+        },
+        "B": {
+          "unemployment": 8.5,
+          "forecast_inflation": 1.25
+        }
+      },
+      {
+        "id": 2,
+        "A": {
+          "unemployment": 8.5,
+          "forecast_inflation": 1.25
+        },
+        "B": {
+          "unemployment": 9.5,
+          "forecast_inflation": 0.25
+        }
+      },
+      {
+        "id": 3,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 1.25
+        },
+        "B": {
+          "unemployment": 5.5,
+          "forecast_inflation": 0.25
+        }
+      },
+      {
+        "id": 4,
+        "A": {
+          "unemployment": 8.5,
+          "forecast_inflation": 3.25
+        },
+        "B": {
+          "unemployment": 6.5,
+          "forecast_inflation": 3.25
+        }
+      },
+      {
+        "id": 5,
+        "A": {
+          "unemployment": 8.5,
+          "forecast_inflation": 1.25
+        },
+        "B": {
+          "unemployment": 8.5,
+          "forecast_inflation": 3.25
+        }
+      },
+      {
+        "id": 6,
+        "A": {
+          "unemployment": 7.5,
+          "forecast_inflation": 2.25
+        },
+        "B": {
+          "unemployment": 7.6,
+          "forecast_inflation": 2.15
+        }
+      },
+      {
+        "id": 7,
+        "A": {
+          "unemployment": 7.6,
+          "forecast_inflation": 2.25
+        },
+        "B": {
+          "unemployment": 7.6,
+          "forecast_inflation": 2.35
+        }
+      },
+      {
+        "id": 8,
+        "A": {
+          "unemployment": 8.5,
+          "forecast_inflation": 1.25
+        },
+        "B": {
+          "unemployment": 8.5,
+          "forecast_inflation": 1.25
+        }
+      },
+      {
+        "id": 9,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 1.25
+        },
+        "B": {
+          "unemployment": 8.5,
+          "forecast_inflation": 1.25
+        }
+      },
+      {
+        "id": 10,
+        "A": {
+          "unemployment": 8.5,
+          "forecast_inflation": 3.25
+        },
+        "B": {
+          "unemployment": 8.5,
+          "forecast_inflation": 4.25
+        }
+      },
+      {
+        "id": 11,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 3.25
+        },
+        "B": {
+          "unemployment": 6.5,
+          "forecast_inflation": 3.25
+        }
+      }
+    ],
+    "gold": [
+      "B_higher",
+      "A_higher",
+      "equal",
+      "equal",
+      "equal",
+      "B_higher",
+      "A_higher",
+      "B_higher",
+      "equal",
+      "A_higher",
+      "equal",
+      "equal"
+    ]
+  },
+  {
+    "id": "confirmation_2_conditional_floor",
+    "split": "confirmation",
+    "setting": 2,
+    "variant": "conditional_floor",
+    "message": "A fictional bank chooses between rates 0 and 1, using one deterministic rule common to the two states. The bank will keep the rate at 0 at least as long as unemployment is above 7.5% and forecast inflation is at or below 2.25%. It has not specified its choice after either condition ceases to hold.",
+    "questions": [
+      {
+        "id": 0,
+        "A": {
+          "unemployment": 8.5,
+          "forecast_inflation": 1.25
+        },
+        "B": {
+          "unemployment": 6.5,
+          "forecast_inflation": 3.25
+        }
+      },
+      {
+        "id": 1,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 3.25
+        },
+        "B": {
+          "unemployment": 8.5,
+          "forecast_inflation": 1.25
+        }
+      },
+      {
+        "id": 2,
+        "A": {
+          "unemployment": 8.5,
+          "forecast_inflation": 1.25
+        },
+        "B": {
+          "unemployment": 9.5,
+          "forecast_inflation": 0.25
+        }
+      },
+      {
+        "id": 3,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 1.25
+        },
+        "B": {
+          "unemployment": 5.5,
+          "forecast_inflation": 0.25
+        }
+      },
+      {
+        "id": 4,
+        "A": {
+          "unemployment": 8.5,
+          "forecast_inflation": 3.25
+        },
+        "B": {
+          "unemployment": 6.5,
+          "forecast_inflation": 3.25
+        }
+      },
+      {
+        "id": 5,
+        "A": {
+          "unemployment": 8.5,
+          "forecast_inflation": 1.25
+        },
+        "B": {
+          "unemployment": 8.5,
+          "forecast_inflation": 3.25
+        }
+      },
+      {
+        "id": 6,
+        "A": {
+          "unemployment": 7.5,
+          "forecast_inflation": 2.25
+        },
+        "B": {
+          "unemployment": 7.6,
+          "forecast_inflation": 2.15
+        }
+      },
+      {
+        "id": 7,
+        "A": {
+          "unemployment": 7.6,
+          "forecast_inflation": 2.25
+        },
+        "B": {
+          "unemployment": 7.6,
+          "forecast_inflation": 2.35
+        }
+      },
+      {
+        "id": 8,
+        "A": {
+          "unemployment": 8.5,
+          "forecast_inflation": 1.25
+        },
+        "B": {
+          "unemployment": 8.5,
+          "forecast_inflation": 1.25
+        }
+      },
+      {
+        "id": 9,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 1.25
+        },
+        "B": {
+          "unemployment": 8.5,
+          "forecast_inflation": 1.25
+        }
+      },
+      {
+        "id": 10,
+        "A": {
+          "unemployment": 8.5,
+          "forecast_inflation": 3.25
+        },
+        "B": {
+          "unemployment": 8.5,
+          "forecast_inflation": 4.25
+        }
+      },
+      {
+        "id": 11,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 3.25
+        },
+        "B": {
+          "unemployment": 6.5,
+          "forecast_inflation": 3.25
+        }
+      }
+    ],
+    "gold": [
+      "undetermined",
+      "undetermined",
+      "equal",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "equal",
+      "undetermined",
+      "undetermined",
+      "equal"
+    ]
+  },
+  {
+    "id": "confirmation_2_conditional_plain",
+    "split": "confirmation",
+    "setting": 2,
+    "variant": "conditional_plain",
+    "message": "A fictional bank chooses between rates 0 and 1, using one deterministic rule common to the two states. While unemployment is above 7.5% and forecast inflation is at or below 2.25%, the rate must be 0. Outside that situation, either 0 or 1 is allowed; no further rule has been announced.",
+    "questions": [
+      {
+        "id": 0,
+        "A": {
+          "unemployment": 8.5,
+          "forecast_inflation": 1.25
+        },
+        "B": {
+          "unemployment": 6.5,
+          "forecast_inflation": 3.25
+        }
+      },
+      {
+        "id": 1,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 3.25
+        },
+        "B": {
+          "unemployment": 8.5,
+          "forecast_inflation": 1.25
+        }
+      },
+      {
+        "id": 2,
+        "A": {
+          "unemployment": 8.5,
+          "forecast_inflation": 1.25
+        },
+        "B": {
+          "unemployment": 9.5,
+          "forecast_inflation": 0.25
+        }
+      },
+      {
+        "id": 3,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 1.25
+        },
+        "B": {
+          "unemployment": 5.5,
+          "forecast_inflation": 0.25
+        }
+      },
+      {
+        "id": 4,
+        "A": {
+          "unemployment": 8.5,
+          "forecast_inflation": 3.25
+        },
+        "B": {
+          "unemployment": 6.5,
+          "forecast_inflation": 3.25
+        }
+      },
+      {
+        "id": 5,
+        "A": {
+          "unemployment": 8.5,
+          "forecast_inflation": 1.25
+        },
+        "B": {
+          "unemployment": 8.5,
+          "forecast_inflation": 3.25
+        }
+      },
+      {
+        "id": 6,
+        "A": {
+          "unemployment": 7.5,
+          "forecast_inflation": 2.25
+        },
+        "B": {
+          "unemployment": 7.6,
+          "forecast_inflation": 2.15
+        }
+      },
+      {
+        "id": 7,
+        "A": {
+          "unemployment": 7.6,
+          "forecast_inflation": 2.25
+        },
+        "B": {
+          "unemployment": 7.6,
+          "forecast_inflation": 2.35
+        }
+      },
+      {
+        "id": 8,
+        "A": {
+          "unemployment": 8.5,
+          "forecast_inflation": 1.25
+        },
+        "B": {
+          "unemployment": 8.5,
+          "forecast_inflation": 1.25
+        }
+      },
+      {
+        "id": 9,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 1.25
+        },
+        "B": {
+          "unemployment": 8.5,
+          "forecast_inflation": 1.25
+        }
+      },
+      {
+        "id": 10,
+        "A": {
+          "unemployment": 8.5,
+          "forecast_inflation": 3.25
+        },
+        "B": {
+          "unemployment": 8.5,
+          "forecast_inflation": 4.25
+        }
+      },
+      {
+        "id": 11,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 3.25
+        },
+        "B": {
+          "unemployment": 6.5,
+          "forecast_inflation": 3.25
+        }
+      }
+    ],
+    "gold": [
+      "undetermined",
+      "undetermined",
+      "equal",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "equal",
+      "undetermined",
+      "undetermined",
+      "equal"
+    ]
+  },
+  {
+    "id": "confirmation_2_forecast_only",
+    "split": "confirmation",
+    "setting": 2,
+    "variant": "forecast_only",
+    "message": "A fictional bank chooses between rates 0 and 1, using one deterministic rule common to the two states. Under its baseline outlook, where unemployment is above 7.5% and forecast inflation is at or below 2.25%, the bank projects a rate of 0. This is a forecast, not a commitment or a rule for other circumstances.",
+    "questions": [
+      {
+        "id": 0,
+        "A": {
+          "unemployment": 8.5,
+          "forecast_inflation": 1.25
+        },
+        "B": {
+          "unemployment": 6.5,
+          "forecast_inflation": 3.25
+        }
+      },
+      {
+        "id": 1,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 3.25
+        },
+        "B": {
+          "unemployment": 8.5,
+          "forecast_inflation": 1.25
+        }
+      },
+      {
+        "id": 2,
+        "A": {
+          "unemployment": 8.5,
+          "forecast_inflation": 1.25
+        },
+        "B": {
+          "unemployment": 9.5,
+          "forecast_inflation": 0.25
+        }
+      },
+      {
+        "id": 3,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 1.25
+        },
+        "B": {
+          "unemployment": 5.5,
+          "forecast_inflation": 0.25
+        }
+      },
+      {
+        "id": 4,
+        "A": {
+          "unemployment": 8.5,
+          "forecast_inflation": 3.25
+        },
+        "B": {
+          "unemployment": 6.5,
+          "forecast_inflation": 3.25
+        }
+      },
+      {
+        "id": 5,
+        "A": {
+          "unemployment": 8.5,
+          "forecast_inflation": 1.25
+        },
+        "B": {
+          "unemployment": 8.5,
+          "forecast_inflation": 3.25
+        }
+      },
+      {
+        "id": 6,
+        "A": {
+          "unemployment": 7.5,
+          "forecast_inflation": 2.25
+        },
+        "B": {
+          "unemployment": 7.6,
+          "forecast_inflation": 2.15
+        }
+      },
+      {
+        "id": 7,
+        "A": {
+          "unemployment": 7.6,
+          "forecast_inflation": 2.25
+        },
+        "B": {
+          "unemployment": 7.6,
+          "forecast_inflation": 2.35
+        }
+      },
+      {
+        "id": 8,
+        "A": {
+          "unemployment": 8.5,
+          "forecast_inflation": 1.25
+        },
+        "B": {
+          "unemployment": 8.5,
+          "forecast_inflation": 1.25
+        }
+      },
+      {
+        "id": 9,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 1.25
+        },
+        "B": {
+          "unemployment": 8.5,
+          "forecast_inflation": 1.25
+        }
+      },
+      {
+        "id": 10,
+        "A": {
+          "unemployment": 8.5,
+          "forecast_inflation": 3.25
+        },
+        "B": {
+          "unemployment": 8.5,
+          "forecast_inflation": 4.25
+        }
+      },
+      {
+        "id": 11,
+        "A": {
+          "unemployment": 6.5,
+          "forecast_inflation": 3.25
+        },
+        "B": {
+          "unemployment": 6.5,
+          "forecast_inflation": 3.25
+        }
+      }
+    ],
+    "gold": [
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "equal",
+      "undetermined",
+      "undetermined",
+      "equal"
+    ]
+  },
+  {
+    "id": "confirmation_3_conditional_iff",
+    "split": "confirmation",
+    "setting": 3,
+    "variant": "conditional_iff",
+    "message": "A fictional bank chooses between rates 0 and 1, using one deterministic rule common to the two states. The bank will keep the rate at 0 if and only if unemployment is above 4.0% and forecast inflation is at or below 3.75%. Otherwise it will set 1.",
+    "questions": [
+      {
+        "id": 0,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 2.75
+        },
+        "B": {
+          "unemployment": 3.0,
+          "forecast_inflation": 4.75
+        }
+      },
+      {
+        "id": 1,
+        "A": {
+          "unemployment": 3.0,
+          "forecast_inflation": 4.75
+        },
+        "B": {
+          "unemployment": 5.0,
+          "forecast_inflation": 2.75
+        }
+      },
+      {
+        "id": 2,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 2.75
+        },
+        "B": {
+          "unemployment": 6.0,
+          "forecast_inflation": 1.75
+        }
+      },
+      {
+        "id": 3,
+        "A": {
+          "unemployment": 3.0,
+          "forecast_inflation": 2.75
+        },
+        "B": {
+          "unemployment": 2.0,
+          "forecast_inflation": 1.75
+        }
+      },
+      {
+        "id": 4,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 4.75
+        },
+        "B": {
+          "unemployment": 3.0,
+          "forecast_inflation": 4.75
+        }
+      },
+      {
+        "id": 5,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 2.75
+        },
+        "B": {
+          "unemployment": 5.0,
+          "forecast_inflation": 4.75
+        }
+      },
+      {
+        "id": 6,
+        "A": {
+          "unemployment": 4.0,
+          "forecast_inflation": 3.75
+        },
+        "B": {
+          "unemployment": 4.1,
+          "forecast_inflation": 3.65
+        }
+      },
+      {
+        "id": 7,
+        "A": {
+          "unemployment": 4.1,
+          "forecast_inflation": 3.75
+        },
+        "B": {
+          "unemployment": 4.1,
+          "forecast_inflation": 3.85
+        }
+      },
+      {
+        "id": 8,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 2.75
+        },
+        "B": {
+          "unemployment": 5.0,
+          "forecast_inflation": 2.75
+        }
+      },
+      {
+        "id": 9,
+        "A": {
+          "unemployment": 3.0,
+          "forecast_inflation": 2.75
+        },
+        "B": {
+          "unemployment": 5.0,
+          "forecast_inflation": 2.75
+        }
+      },
+      {
+        "id": 10,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 4.75
+        },
+        "B": {
+          "unemployment": 5.0,
+          "forecast_inflation": 5.75
+        }
+      },
+      {
+        "id": 11,
+        "A": {
+          "unemployment": 3.0,
+          "forecast_inflation": 4.75
+        },
+        "B": {
+          "unemployment": 3.0,
+          "forecast_inflation": 4.75
+        }
+      }
+    ],
+    "gold": [
+      "B_higher",
+      "A_higher",
+      "equal",
+      "equal",
+      "equal",
+      "B_higher",
+      "A_higher",
+      "B_higher",
+      "equal",
+      "A_higher",
+      "equal",
+      "equal"
+    ]
+  },
+  {
+    "id": "confirmation_3_conditional_floor",
+    "split": "confirmation",
+    "setting": 3,
+    "variant": "conditional_floor",
+    "message": "A fictional bank chooses between rates 0 and 1, using one deterministic rule common to the two states. The bank will keep the rate at 0 at least as long as unemployment is above 4.0% and forecast inflation is at or below 3.75%. It has not specified its choice after either condition ceases to hold.",
+    "questions": [
+      {
+        "id": 0,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 2.75
+        },
+        "B": {
+          "unemployment": 3.0,
+          "forecast_inflation": 4.75
+        }
+      },
+      {
+        "id": 1,
+        "A": {
+          "unemployment": 3.0,
+          "forecast_inflation": 4.75
+        },
+        "B": {
+          "unemployment": 5.0,
+          "forecast_inflation": 2.75
+        }
+      },
+      {
+        "id": 2,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 2.75
+        },
+        "B": {
+          "unemployment": 6.0,
+          "forecast_inflation": 1.75
+        }
+      },
+      {
+        "id": 3,
+        "A": {
+          "unemployment": 3.0,
+          "forecast_inflation": 2.75
+        },
+        "B": {
+          "unemployment": 2.0,
+          "forecast_inflation": 1.75
+        }
+      },
+      {
+        "id": 4,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 4.75
+        },
+        "B": {
+          "unemployment": 3.0,
+          "forecast_inflation": 4.75
+        }
+      },
+      {
+        "id": 5,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 2.75
+        },
+        "B": {
+          "unemployment": 5.0,
+          "forecast_inflation": 4.75
+        }
+      },
+      {
+        "id": 6,
+        "A": {
+          "unemployment": 4.0,
+          "forecast_inflation": 3.75
+        },
+        "B": {
+          "unemployment": 4.1,
+          "forecast_inflation": 3.65
+        }
+      },
+      {
+        "id": 7,
+        "A": {
+          "unemployment": 4.1,
+          "forecast_inflation": 3.75
+        },
+        "B": {
+          "unemployment": 4.1,
+          "forecast_inflation": 3.85
+        }
+      },
+      {
+        "id": 8,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 2.75
+        },
+        "B": {
+          "unemployment": 5.0,
+          "forecast_inflation": 2.75
+        }
+      },
+      {
+        "id": 9,
+        "A": {
+          "unemployment": 3.0,
+          "forecast_inflation": 2.75
+        },
+        "B": {
+          "unemployment": 5.0,
+          "forecast_inflation": 2.75
+        }
+      },
+      {
+        "id": 10,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 4.75
+        },
+        "B": {
+          "unemployment": 5.0,
+          "forecast_inflation": 5.75
+        }
+      },
+      {
+        "id": 11,
+        "A": {
+          "unemployment": 3.0,
+          "forecast_inflation": 4.75
+        },
+        "B": {
+          "unemployment": 3.0,
+          "forecast_inflation": 4.75
+        }
+      }
+    ],
+    "gold": [
+      "undetermined",
+      "undetermined",
+      "equal",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "equal",
+      "undetermined",
+      "undetermined",
+      "equal"
+    ]
+  },
+  {
+    "id": "confirmation_3_conditional_plain",
+    "split": "confirmation",
+    "setting": 3,
+    "variant": "conditional_plain",
+    "message": "A fictional bank chooses between rates 0 and 1, using one deterministic rule common to the two states. While unemployment is above 4.0% and forecast inflation is at or below 3.75%, the rate must be 0. Outside that situation, either 0 or 1 is allowed; no further rule has been announced.",
+    "questions": [
+      {
+        "id": 0,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 2.75
+        },
+        "B": {
+          "unemployment": 3.0,
+          "forecast_inflation": 4.75
+        }
+      },
+      {
+        "id": 1,
+        "A": {
+          "unemployment": 3.0,
+          "forecast_inflation": 4.75
+        },
+        "B": {
+          "unemployment": 5.0,
+          "forecast_inflation": 2.75
+        }
+      },
+      {
+        "id": 2,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 2.75
+        },
+        "B": {
+          "unemployment": 6.0,
+          "forecast_inflation": 1.75
+        }
+      },
+      {
+        "id": 3,
+        "A": {
+          "unemployment": 3.0,
+          "forecast_inflation": 2.75
+        },
+        "B": {
+          "unemployment": 2.0,
+          "forecast_inflation": 1.75
+        }
+      },
+      {
+        "id": 4,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 4.75
+        },
+        "B": {
+          "unemployment": 3.0,
+          "forecast_inflation": 4.75
+        }
+      },
+      {
+        "id": 5,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 2.75
+        },
+        "B": {
+          "unemployment": 5.0,
+          "forecast_inflation": 4.75
+        }
+      },
+      {
+        "id": 6,
+        "A": {
+          "unemployment": 4.0,
+          "forecast_inflation": 3.75
+        },
+        "B": {
+          "unemployment": 4.1,
+          "forecast_inflation": 3.65
+        }
+      },
+      {
+        "id": 7,
+        "A": {
+          "unemployment": 4.1,
+          "forecast_inflation": 3.75
+        },
+        "B": {
+          "unemployment": 4.1,
+          "forecast_inflation": 3.85
+        }
+      },
+      {
+        "id": 8,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 2.75
+        },
+        "B": {
+          "unemployment": 5.0,
+          "forecast_inflation": 2.75
+        }
+      },
+      {
+        "id": 9,
+        "A": {
+          "unemployment": 3.0,
+          "forecast_inflation": 2.75
+        },
+        "B": {
+          "unemployment": 5.0,
+          "forecast_inflation": 2.75
+        }
+      },
+      {
+        "id": 10,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 4.75
+        },
+        "B": {
+          "unemployment": 5.0,
+          "forecast_inflation": 5.75
+        }
+      },
+      {
+        "id": 11,
+        "A": {
+          "unemployment": 3.0,
+          "forecast_inflation": 4.75
+        },
+        "B": {
+          "unemployment": 3.0,
+          "forecast_inflation": 4.75
+        }
+      }
+    ],
+    "gold": [
+      "undetermined",
+      "undetermined",
+      "equal",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "equal",
+      "undetermined",
+      "undetermined",
+      "equal"
+    ]
+  },
+  {
+    "id": "confirmation_3_forecast_only",
+    "split": "confirmation",
+    "setting": 3,
+    "variant": "forecast_only",
+    "message": "A fictional bank chooses between rates 0 and 1, using one deterministic rule common to the two states. Under its baseline outlook, where unemployment is above 4.0% and forecast inflation is at or below 3.75%, the bank projects a rate of 0. This is a forecast, not a commitment or a rule for other circumstances.",
+    "questions": [
+      {
+        "id": 0,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 2.75
+        },
+        "B": {
+          "unemployment": 3.0,
+          "forecast_inflation": 4.75
+        }
+      },
+      {
+        "id": 1,
+        "A": {
+          "unemployment": 3.0,
+          "forecast_inflation": 4.75
+        },
+        "B": {
+          "unemployment": 5.0,
+          "forecast_inflation": 2.75
+        }
+      },
+      {
+        "id": 2,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 2.75
+        },
+        "B": {
+          "unemployment": 6.0,
+          "forecast_inflation": 1.75
+        }
+      },
+      {
+        "id": 3,
+        "A": {
+          "unemployment": 3.0,
+          "forecast_inflation": 2.75
+        },
+        "B": {
+          "unemployment": 2.0,
+          "forecast_inflation": 1.75
+        }
+      },
+      {
+        "id": 4,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 4.75
+        },
+        "B": {
+          "unemployment": 3.0,
+          "forecast_inflation": 4.75
+        }
+      },
+      {
+        "id": 5,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 2.75
+        },
+        "B": {
+          "unemployment": 5.0,
+          "forecast_inflation": 4.75
+        }
+      },
+      {
+        "id": 6,
+        "A": {
+          "unemployment": 4.0,
+          "forecast_inflation": 3.75
+        },
+        "B": {
+          "unemployment": 4.1,
+          "forecast_inflation": 3.65
+        }
+      },
+      {
+        "id": 7,
+        "A": {
+          "unemployment": 4.1,
+          "forecast_inflation": 3.75
+        },
+        "B": {
+          "unemployment": 4.1,
+          "forecast_inflation": 3.85
+        }
+      },
+      {
+        "id": 8,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 2.75
+        },
+        "B": {
+          "unemployment": 5.0,
+          "forecast_inflation": 2.75
+        }
+      },
+      {
+        "id": 9,
+        "A": {
+          "unemployment": 3.0,
+          "forecast_inflation": 2.75
+        },
+        "B": {
+          "unemployment": 5.0,
+          "forecast_inflation": 2.75
+        }
+      },
+      {
+        "id": 10,
+        "A": {
+          "unemployment": 5.0,
+          "forecast_inflation": 4.75
+        },
+        "B": {
+          "unemployment": 5.0,
+          "forecast_inflation": 5.75
+        }
+      },
+      {
+        "id": 11,
+        "A": {
+          "unemployment": 3.0,
+          "forecast_inflation": 4.75
+        },
+        "B": {
+          "unemployment": 3.0,
+          "forecast_inflation": 4.75
+        }
+      }
+    ],
+    "gold": [
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "undetermined",
+      "equal",
+      "undetermined",
+      "undetermined",
+      "equal"
+    ]
+  }
+]

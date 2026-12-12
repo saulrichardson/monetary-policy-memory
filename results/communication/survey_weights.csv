@@ -1,0 +1,5 @@
+group,learner,n_train,weight_on_learner,lo,hi
+households,learner_slow,96,0.5126,0.2581,0.8790
+households,learner_fast,96,0.5081,0.3485,0.6422
+professionals,learner_slow,96,1.5105,1.2418,2.0329
+professionals,learner_fast,96,1.0021,0.7077,1.3984

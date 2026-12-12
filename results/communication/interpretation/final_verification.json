@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-10",
+  "tests_passed": 263,
+  "pdf_pages": 14,
+  "main_text_pages": 8,
+  "pdf_sha256": "9c981deb046f62dc95159484e7f10e94b621c4f66ff98101419b14ccb2a35d0f",
+  "summary_word_limits_pass": true,
+  "latex_warnings_checked": true,
+  "credential_scan_pass": true,
+  "offline_replay_pass": true
+}

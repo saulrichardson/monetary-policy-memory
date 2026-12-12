@@ -1,0 +1,16 @@
+[
+  {
+    "series": "CPIAUCSL",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL",
+    "acquired_date": "2026-12-01",
+    "sha256": "c9be2d4909ffd28d91f07df5d113151b0fe7ba602144ee6fd453d3bc8426efde",
+    "bytes": 17782
+  },
+  {
+    "series": "FEDFUNDS",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
+    "acquired_date": "2026-12-01",
+    "sha256": "7e5e2231b51b81124cf04ec3b8bb9c0fa789fa61a18d0de72560683ab8c02849",
+    "bytes": 13991
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "policies": 403,
+  "cpu_seconds": 0.10228300000000001,
+  "wall_seconds": 0.10250266699995336,
+  "cpu_to_wall": 0.9978569630783026,
+  "scope": "warm imports; preloaded policies; solve and moments",
+  "bottleneck": "equilibrium linear algebra (QZ and Lyapunov)",
+  "workload": "CPU-bound; no network or disk access inside timed region"
+}

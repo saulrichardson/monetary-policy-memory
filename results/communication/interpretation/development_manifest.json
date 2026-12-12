@@ -1,0 +1,8 @@
+{
+  "case_sha256": "4affc614d5c91877f4a0503f86650a4eb63eefd80da8b136ef905eb9fa864c9f",
+  "models": [
+    "gpt54",
+    "gemini38f"
+  ],
+  "system": "Use only the hypothetical bank's message and the explicit public parameter bounds. Do not infer a conventional central-bank rule from outside knowledge. Compare the rates in states A and B. Return undetermined if the information permits more than one direction (including equality); do not guess unspecified parameters. The bank uses one common rule in A and B. Each question is independent. Return every question ID once."
+}

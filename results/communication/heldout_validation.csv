@@ -1,0 +1,5 @@
+variable,horizon,n,model_rmse,persistence_rmse,mean_rmse,mse_minus_persistence,mse_minus_persistence_lo,mse_minus_persistence_hi,mse_minus_training_mean,mse_minus_training_mean_lo,mse_minus_training_mean_hi
+inflation,1,73,2.4991,2.8599,2.7639,-1.9335,-4.3817,-0.1801,-1.3939,-3.9761,0.9145
+inflation,4,70,2.7259,3.7041,2.7832,-6.2898,-12.1864,-1.5331,-0.3158,-1.2619,0.6342
+rate,1,75,0.5418,0.4282,4.1971,0.1102,-0.0304,0.2207,-17.3225,-21.8523,-12.7617
+rate,4,72,1.9973,1.3178,4.2418,2.2526,0.3139,3.8902,-14.0036,-17.5908,-10.0626

@@ -1,0 +1,329 @@
+doc_id,channel,date,title,speaker,speaker_role,word_count,source_url,source_format,fraser_url,document_group,authors,abstract,publication_number,publication_series,year
+fomc_statement_19940204,fomc_statements,1994-02-04,FOMC Statement,,,99,https://www.federalreserve.gov/fomc/19940204default.htm,html,,,,,,,1994
+fomc_statement_19940322,fomc_statements,1994-03-22,FOMC Statement,,,39,https://www.federalreserve.gov/fomc/19940322default.htm,html,,,,,,,1994
+fomc_statement_19940418,fomc_statements,1994-04-18,FOMC Statement,,,36,https://www.federalreserve.gov/fomc/19940418default.htm,html,,,,,,,1994
+fomc_statement_19940517,fomc_statements,1994-05-17,FOMC Statement,,,164,https://www.federalreserve.gov/fomc/19940517default.htm,html,,,,,,,1994
+fomc_statement_19940816,fomc_statements,1994-08-16,FOMC Statement,,,179,https://www.federalreserve.gov/fomc/19940816default.htm,html,,,,,,,1994
+fomc_statement_19941115,fomc_statements,1994-11-15,FOMC Statement,,,142,https://www.federalreserve.gov/fomc/19941115default.htm,html,,,,,,,1994
+fomc_statement_19950201,fomc_statements,1995-02-01,FOMC Statement,,,148,https://www.federalreserve.gov/fomc/19950201default.htm,html,,,,,,,1995
+fomc_statement_19950706,fomc_statements,1995-07-06,FOMC Statement,,,74,https://www.federalreserve.gov/fomc/19950706default.htm,html,,,,,,,1995
+fomc_statement_19951219,fomc_statements,1995-12-19,FOMC Statement,,,89,https://www.federalreserve.gov/fomc/19951219default.htm,html,,,,,,,1995
+fomc_statement_19960131,fomc_statements,1996-01-31,FOMC Statement,,,100,https://www.federalreserve.gov/fomc/19960131DEFAULT.htm,html,,,,,,,1996
+fomc_statement_19970325,fomc_statements,1997-03-25,FOMC Statement,,,112,https://www.federalreserve.gov/boarddocs/press/general/1997/19970325/,html,,,,,,,1997
+fomc_statement_19980818,fomc_statements,1998-08-18,FOMC Statement,,,769,https://www.federalreserve.gov/monetarypolicy/files/FOMC19980818material.pdf,pdf,,,,,,,1998
+fomc_statement_19980929,fomc_statements,1998-09-29,FOMC Statement,,,75,https://www.federalreserve.gov/boarddocs/press/general/1998/19980929/,html,,,,,,,1998
+fomc_statement_19981015,fomc_statements,1998-10-15,FOMC Statement,,,147,https://www.federalreserve.gov/boarddocs/press/general/1998/19981015/,html,,,,,,,1998
+fomc_statement_19981117,fomc_statements,1998-11-17,FOMC Statement,,,137,https://www.federalreserve.gov/boarddocs/press/general/1998/19981117/,html,,,,,,,1998
+fomc_statement_19990518,fomc_statements,1999-05-18,FOMC Statement,,,137,https://www.federalreserve.gov/boarddocs/press/general/1999/19990518/,html,,,,,,,1999
+fomc_statement_19990630,fomc_statements,1999-06-30,FOMC Statement,,,81,https://www.federalreserve.gov/boarddocs/press/general/1999/19990630/,html,,,,,,,1999
+fomc_statement_19990824,fomc_statements,1999-08-24,FOMC Statement,,,172,https://www.federalreserve.gov/boarddocs/press/general/1999/19990824/,html,,,,,,,1999
+fomc_statement_19991005,fomc_statements,1999-10-05,FOMC Statement,,,171,https://www.federalreserve.gov/boarddocs/press/general/1999/19991005/,html,,,,,,,1999
+fomc_statement_19991116,fomc_statements,1999-11-16,FOMC Statement,,,243,https://www.federalreserve.gov/boarddocs/press/general/1999/19991116/,html,,,,,,,1999
+fomc_statement_19991221,fomc_statements,1999-12-21,FOMC Statement,,,152,https://www.federalreserve.gov/boarddocs/press/general/1999/19991221/,html,,,,,,,1999
+fomc_statement_20000202,fomc_statements,2000-02-02,FOMC Statement,,,191,https://www.federalreserve.gov/boarddocs/press/general/2000/20000202/,html,,,,,,,2000
+fomc_statement_20000321,fomc_statements,2000-03-21,FOMC Statement,,,197,https://www.federalreserve.gov/boarddocs/press/general/2000/20000321/,html,,,,,,,2000
+fomc_statement_20000516,fomc_statements,2000-05-16,FOMC Statement,,,190,https://www.federalreserve.gov/boarddocs/press/general/2000/20000516/,html,,,,,,,2000
+fomc_statement_20000628,fomc_statements,2000-06-28,FOMC Statement,,,165,https://www.federalreserve.gov/boarddocs/press/general/2000/20000628/,html,,,,,,,2000
+fomc_statement_20000822,fomc_statements,2000-08-22,FOMC Statement,,,168,https://www.federalreserve.gov/boarddocs/press/general/2000/20000822/,html,,,,,,,2000
+fomc_statement_20001003,fomc_statements,2000-10-03,FOMC Statement,,,178,https://www.federalreserve.gov/boarddocs/press/general/2000/20001003/,html,,,,,,,2000
+fomc_statement_20001115,fomc_statements,2000-11-15,FOMC Statement,,,182,https://www.federalreserve.gov/boarddocs/press/general/2000/20001115/,html,,,,,,,2000
+fomc_statement_20001219,fomc_statements,2000-12-19,FOMC Statement,,,154,https://www.federalreserve.gov/boarddocs/press/general/2000/20001219/,html,,,,,,,2000
+fomc_statement_20010103,fomc_statements,2001-01-03,FOMC Statement,,,226,https://www.federalreserve.gov/boarddocs/press/general/2001/20010103/,html,,,,,,,2001
+fomc_statement_20010131,fomc_statements,2001-01-31,FOMC Statement,,,255,https://www.federalreserve.gov/boarddocs/press/general/2001/20010131/,html,,,,,,,2001
+fomc_statement_20010320,fomc_statements,2001-03-20,FOMC Statement,,,233,https://www.federalreserve.gov/boarddocs/press/general/2001/20010320/,html,,,,,,,2001
+fomc_statement_20010418,fomc_statements,2001-04-18,FOMC Statement,,,283,https://www.federalreserve.gov/boarddocs/press/general/2001/20010418/,html,,,,,,,2001
+fomc_statement_20010515,fomc_statements,2001-05-15,FOMC Statement,,,256,https://www.federalreserve.gov/boarddocs/press/general/2001/20010515/,html,,,,,,,2001
+fomc_statement_20010627,fomc_statements,2001-06-27,FOMC Statement,,,206,https://www.federalreserve.gov/boarddocs/press/general/2001/20010627/,html,,,,,,,2001
+fomc_statement_20010821,fomc_statements,2001-08-21,FOMC Statement,,,204,https://www.federalreserve.gov/boarddocs/press/general/2001/20010821/,html,,,,,,,2001
+fomc_statement_20010917,fomc_statements,2001-09-17,FOMC Statement,,,220,https://www.federalreserve.gov/boarddocs/press/general/2001/20010917/,html,,,,,,,2001
+fomc_statement_20011002,fomc_statements,2001-10-02,FOMC Statement,,,177,https://www.federalreserve.gov/boarddocs/press/general/2001/20011002/,html,,,,,,,2001
+fomc_statement_20011106,fomc_statements,2001-11-06,FOMC Statement,,,176,https://www.federalreserve.gov/boarddocs/press/general/2001/20011106/,html,,,,,,,2001
+fomc_statement_20011211,fomc_statements,2001-12-11,FOMC Statement,,,196,https://www.federalreserve.gov/boarddocs/press/general/2001/20011211/,html,,,,,,,2001
+fomc_statement_20020130,fomc_statements,2002-01-30,FOMC Statement,,,134,https://www.federalreserve.gov/boarddocs/press/general/2002/20020130/,html,,,,,,,2002
+fomc_statement_20020319,fomc_statements,2002-03-19,FOMC Statement,,,258,https://www.federalreserve.gov/boarddocs/press/general/2002/20020319/,html,,,,,,,2002
+fomc_statement_20020507,fomc_statements,2002-05-07,FOMC Statement,,,180,https://www.federalreserve.gov/boarddocs/press/monetary/2002/20020507/,html,,,,,,,2002
+fomc_statement_20020626,fomc_statements,2002-06-26,FOMC Statement,,,203,https://www.federalreserve.gov/boarddocs/press/monetary/2002/20020626/,html,,,,,,,2002
+fomc_statement_20020813,fomc_statements,2002-08-13,FOMC Statement,,,177,https://www.federalreserve.gov/boarddocs/press/monetary/2002/20020813/,html,,,,,,,2002
+fomc_statement_20020924,fomc_statements,2002-09-24,FOMC Statement,,,215,https://www.federalreserve.gov/boarddocs/press/monetary/2002/20020924/,html,,,,,,,2002
+fomc_statement_20021106,fomc_statements,2002-11-06,FOMC Statement,,,256,https://www.federalreserve.gov/boarddocs/press/monetary/2002/20021106/,html,,,,,,,2002
+fomc_statement_20021210,fomc_statements,2002-12-10,FOMC Statement,,,173,https://www.federalreserve.gov/boarddocs/press/monetary/2002/20021210/,html,,,,,,,2002
+fomc_statement_20030129,fomc_statements,2003-01-29,FOMC Statement,,,172,https://www.federalreserve.gov/boarddocs/press/monetary/2003/20030129/default.htm,html,,,,,,,2003
+fomc_statement_20030318,fomc_statements,2003-03-18,FOMC Statement,,,229,https://www.federalreserve.gov/boarddocs/press/monetary/2003/20030318/default.htm,html,,,,,,,2003
+fomc_statement_20030506,fomc_statements,2003-05-06,FOMC Statement,,,219,https://www.federalreserve.gov/boarddocs/press/monetary/2003/20030506/default.htm,html,,,,,,,2003
+fomc_statement_20030625,fomc_statements,2003-06-25,FOMC Statement,,,303,https://www.federalreserve.gov/boarddocs/press/monetary/2003/20030625/default.htm,html,,,,,,,2003
+fomc_statement_20030812,fomc_statements,2003-08-12,FOMC Statement,,,196,https://www.federalreserve.gov/boarddocs/press/monetary/2003/20030812/default.htm,html,,,,,,,2003
+fomc_statement_20030916,fomc_statements,2003-09-16,FOMC Statement,,,213,https://www.federalreserve.gov/boarddocs/press/monetary/2003/20030916/default.htm,html,,,,,,,2003
+fomc_statement_20031028,fomc_statements,2003-10-28,FOMC Statement,,,214,https://www.federalreserve.gov/boarddocs/press/monetary/2003/20031028/default.htm,html,,,,,,,2003
+fomc_statement_20031209,fomc_statements,2003-12-09,FOMC Statement,,,204,https://www.federalreserve.gov/boarddocs/press/monetary/2003/20031209/default.htm,html,,,,,,,2003
+fomc_statement_20040128,fomc_statements,2004-01-28,FOMC Statement,,,206,https://www.federalreserve.gov/boarddocs/press/monetary/2004/20040128/default.htm,html,,,,,,,2004
+fomc_statement_20040316,fomc_statements,2004-03-16,FOMC Statement,,,205,https://www.federalreserve.gov/boarddocs/press/monetary/2004/20040316/default.htm,html,,,,,,,2004
+fomc_statement_20040504,fomc_statements,2004-05-04,FOMC Statement,,,203,https://www.federalreserve.gov/boarddocs/press/monetary/2004/20040504/default.htm,html,,,,,,,2004
+fomc_statement_20040630,fomc_statements,2004-06-30,FOMC Statement,,,284,https://www.federalreserve.gov/boarddocs/press/monetary/2004/20040630/default.htm,html,,,,,,,2004
+fomc_statement_20040810,fomc_statements,2004-08-10,FOMC Statement,,,302,https://www.federalreserve.gov/boarddocs/press/monetary/2004/20040810/default.htm,html,,,,,,,2004
+fomc_statement_20040921,fomc_statements,2004-09-21,FOMC Statement,,,283,https://www.federalreserve.gov/boarddocs/press/monetary/2004/20040921/default.htm,html,,,,,,,2004
+fomc_statement_20041110,fomc_statements,2004-11-10,FOMC Statement,,,264,https://www.federalreserve.gov/boarddocs/press/monetary/2004/20041110/default.htm,html,,,,,,,2004
+fomc_statement_20041214,fomc_statements,2004-12-14,FOMC Statement,,,322,https://www.federalreserve.gov/boarddocs/press/monetary/2004/20041214/default.htm,html,,,,,,,2004
+fomc_statement_20050202,fomc_statements,2005-02-02,FOMC Statement,,,268,https://www.federalreserve.gov/boarddocs/press/monetary/2005/20050202/default.htm,html,,,,,,,2005
+fomc_statement_20050322,fomc_statements,2005-03-22,FOMC Statement,,,295,https://www.federalreserve.gov/boarddocs/press/monetary/2005/20050322/default.htm,html,,,,,,,2005
+fomc_statement_20050503,fomc_statements,2005-05-03,FOMC Statement,,,289,https://www.federalreserve.gov/boarddocs/press/monetary/2005/20050503/default.htm,html,,,,,,,2005
+fomc_statement_20050630,fomc_statements,2005-06-30,FOMC Statement,,,267,https://www.federalreserve.gov/boarddocs/press/monetary/2005/20050630/default.htm,html,,,,,,,2005
+fomc_statement_20050809,fomc_statements,2005-08-09,FOMC Statement,,,277,https://www.federalreserve.gov/boarddocs/press/monetary/2005/20050809/default.htm,html,,,,,,,2005
+fomc_statement_20050920,fomc_statements,2005-09-20,FOMC Statement,,,357,https://www.federalreserve.gov/boarddocs/press/monetary/2005/20050920/,html,,,,,,,2005
+fomc_statement_20051101,fomc_statements,2005-11-01,FOMC Statement,,,281,https://www.federalreserve.gov/boarddocs/press/monetary/2005/20051101/,html,,,,,,,2005
+fomc_statement_20051213,fomc_statements,2005-12-13,FOMC Statement,,,226,https://www.federalreserve.gov/boarddocs/press/monetary/2005/20051213/,html,,,,,,,2005
+fomc_statement_20060131,fomc_statements,2006-01-31,FOMC Statement,,,224,https://www.federalreserve.gov/newsevents/press/monetary/20060131a.htm,html,,,,,,,2006
+fomc_statement_20060328,fomc_statements,2006-03-28,FOMC Statement,,,286,https://www.federalreserve.gov/newsevents/press/monetary/20060328a.htm,html,,,,,,,2006
+fomc_statement_20060510,fomc_statements,2006-05-10,FOMC Statement,,,333,https://www.federalreserve.gov/newsevents/press/monetary/20060510a.htm,html,,,,,,,2006
+fomc_statement_20060629,fomc_statements,2006-06-29,FOMC Statement,,,293,https://www.federalreserve.gov/newsevents/press/monetary/20060629a.htm,html,,,,,,,2006
+fomc_statement_20060808,fomc_statements,2006-08-08,FOMC Statement,,,224,https://www.federalreserve.gov/newsevents/press/monetary/20060808a.htm,html,,,,,,,2006
+fomc_statement_20060920,fomc_statements,2006-09-20,FOMC Statement,,,213,https://www.federalreserve.gov/newsevents/press/monetary/20060920a.htm,html,,,,,,,2006
+fomc_statement_20061025,fomc_statements,2006-10-25,FOMC Statement,,,217,https://www.federalreserve.gov/newsevents/press/monetary/20061025a.htm,html,,,,,,,2006
+fomc_statement_20061212,fomc_statements,2006-12-12,FOMC Statement,,,227,https://www.federalreserve.gov/newsevents/press/monetary/20061212a.htm,html,,,,,,,2006
+fomc_statement_20070131,fomc_statements,2007-01-31,FOMC Statement,,,181,https://www.federalreserve.gov/newsevents/press/monetary/20070131a.htm,html,,,,,,,2007
+fomc_statement_20070321,fomc_statements,2007-03-21,FOMC Statement,,,170,https://www.federalreserve.gov/newsevents/press/monetary/20070321a.htm,html,,,,,,,2007
+fomc_statement_20070509,fomc_statements,2007-05-09,FOMC Statement,,,169,https://www.federalreserve.gov/newsevents/press/monetary/20070509a.htm,html,,,,,,,2007
+fomc_statement_20070618,fomc_statements,2007-06-18,FOMC Statement,,,183,https://www.federalreserve.gov/newsevents/press/monetary/20070618a.htm,html,,,,,,,2007
+fomc_statement_20070628,fomc_statements,2007-06-28,FOMC Statement,,,183,https://fraser.stlouisfed.org/files/text/historical/FOMC/meetingdocuments/20070618statement.txt,html,https://fraser.stlouisfed.org/title/federal-open-market-committee-meeting-minutes-transcripts-documents-677/meeting-june-27-28-2007-23456,,,,,,2007
+fomc_statement_20070807,fomc_statements,2007-08-07,FOMC Statement,,,212,https://www.federalreserve.gov/newsevents/press/monetary/20070807a.htm,html,,,,,,,2007
+fomc_statement_20070810,fomc_statements,2007-08-10,FOMC Statement,,,100,https://www.federalreserve.gov/newsevents/press/monetary/20070810a.htm,html,,,,,,,2007
+fomc_statement_20070816,fomc_statements,2007-08-16,FOMC Statement,,,131,https://fraser.stlouisfed.org/files/text/historical/FOMC/meetingdocuments/20070817statement.txt,html,https://fraser.stlouisfed.org/title/federal-open-market-committee-meeting-minutes-transcripts-documents-677/telephone-conference-august-16-2007-23266,,,,,,2007
+fomc_statement_20070817,fomc_statements,2007-08-17,FOMC Statement,,,131,https://www.federalreserve.gov/newsevents/press/monetary/20070817b.htm,html,,,,,,,2007
+fomc_statement_20070918,fomc_statements,2007-09-18,FOMC Statement,,,262,https://www.federalreserve.gov/newsevents/press/monetary/20070918a.htm,html,,,,,,,2007
+fomc_statement_20071031,fomc_statements,2007-10-31,FOMC Statement,,,309,https://www.federalreserve.gov/newsevents/press/monetary/20071031a.htm,html,,,,,,,2007
+fomc_statement_20071211,fomc_statements,2007-12-11,FOMC Statement,,,286,https://www.federalreserve.gov/newsevents/press/monetary/20071211a.htm,html,,,,,,,2007
+fomc_statement_20080121,fomc_statements,2008-01-21,FOMC Statement,,,260,https://fraser.stlouisfed.org/files/text/historical/FOMC/meetingdocuments/20080122statement.txt,html,https://fraser.stlouisfed.org/title/federal-open-market-committee-meeting-minutes-transcripts-documents-677/telephone-conference-january-21-2008-23271,,,,,,2008
+fomc_statement_20080122,fomc_statements,2008-01-22,FOMC Statement,,,260,https://www.federalreserve.gov/newsevents/press/monetary/20080122b.htm,html,,,,,,,2008
+fomc_statement_20080130,fomc_statements,2008-01-30,FOMC Statement,,,258,https://www.federalreserve.gov/newsevents/press/monetary/20080130a.htm,html,,,,,,,2008
+fomc_statement_20080310,fomc_statements,2008-03-10,FOMC Statement,,,417,https://fraser.stlouisfed.org/files/text/historical/FOMC/meetingdocuments/20080311statement.txt,html,https://fraser.stlouisfed.org/title/federal-open-market-committee-meeting-minutes-transcripts-documents-677/telephone-conference-march-10-2008-22533,,,,,,2008
+fomc_statement_20080311,fomc_statements,2008-03-11,FOMC Statement,,,434,https://www.federalreserve.gov/newsevents/press/monetary/20080311a.htm,html,,,,,,,2008
+fomc_statement_20080318,fomc_statements,2008-03-18,FOMC Statement,,,296,https://www.federalreserve.gov/newsevents/press/monetary/20080318a.htm,html,,,,,,,2008
+fomc_statement_20080430,fomc_statements,2008-04-30,FOMC Statement,,,312,https://www.federalreserve.gov/newsevents/press/monetary/20080430a.htm,html,,,,,,,2008
+fomc_statement_20080625,fomc_statements,2008-06-25,FOMC Statement,,,256,https://www.federalreserve.gov/newsevents/press/monetary/20080625a.htm,html,,,,,,,2008
+fomc_statement_20080805,fomc_statements,2008-08-05,FOMC Statement,,,251,https://www.federalreserve.gov/newsevents/press/monetary/20080805a.htm,html,,,,,,,2008
+fomc_statement_20080916,fomc_statements,2008-09-16,FOMC Statement,,,229,https://www.federalreserve.gov/newsevents/press/monetary/20080916a.htm,html,,,,,,,2008
+fomc_statement_20081007,fomc_statements,2008-10-07,FOMC Statement,,,441,https://fraser.stlouisfed.org/files/text/historical/FOMC/meetingdocuments/20081008statement.txt,html,https://fraser.stlouisfed.org/title/federal-open-market-committee-meeting-minutes-transcripts-documents-677/telephone-conference-october-7-2008-23278,,,,,,2008
+fomc_statement_20081008,fomc_statements,2008-10-08,FOMC Statement,,,453,https://www.federalreserve.gov/newsevents/press/monetary/20081008a.htm,html,,,,,,,2008
+fomc_statement_20081029,fomc_statements,2008-10-29,FOMC Statement,,,294,https://www.federalreserve.gov/newsevents/press/monetary/20081029a.htm,html,,,,,,,2008
+fomc_statement_20081216,fomc_statements,2008-12-16,FOMC Statement,,,407,https://www.federalreserve.gov/newsevents/press/monetary/20081216b.htm,html,,,,,,,2008
+fomc_statement_20090128,fomc_statements,2009-01-28,FOMC Statement,,,482,https://www.federalreserve.gov/newsevents/press/monetary/20090128a.htm,html,,,,,,,2009
+fomc_statement_20090129,fomc_statements,2009-01-29,FOMC Statement,,,484,https://fraser.stlouisfed.org/files/text/historical/FOMC/meetingdocuments/20090128statement.txt,html,https://fraser.stlouisfed.org/title/federal-open-market-committee-meeting-minutes-transcripts-documents-677/meeting-january-28-29-2009-22549,,,,,,2009
+fomc_statement_20090318,fomc_statements,2009-03-18,FOMC Statement,,,427,https://www.federalreserve.gov/newsevents/press/monetary/20090318a.htm,html,,,,,,,2009
+fomc_statement_20090429,fomc_statements,2009-04-29,FOMC Statement,,,433,https://www.federalreserve.gov/newsevents/press/monetary/20090429a.htm,html,,,,,,,2009
+fomc_statement_20090624,fomc_statements,2009-06-24,FOMC Statement,,,344,https://www.federalreserve.gov/newsevents/press/monetary/20090624a.htm,html,,,,,,,2009
+fomc_statement_20090812,fomc_statements,2009-08-12,FOMC Statement,,,428,https://www.federalreserve.gov/newsevents/press/monetary/20090812a.htm,html,,,,,,,2009
+fomc_statement_20090923,fomc_statements,2009-09-23,FOMC Statement,,,433,https://www.federalreserve.gov/newsevents/press/monetary/20090923a.htm,html,,,,,,,2009
+fomc_statement_20091104,fomc_statements,2009-11-04,FOMC Statement,,,471,https://www.federalreserve.gov/newsevents/press/monetary/20091104a.htm,html,,,,,,,2009
+fomc_statement_20091216,fomc_statements,2009-12-16,FOMC Statement,,,576,https://www.federalreserve.gov/newsevents/press/monetary/20091216a.htm,html,,,,,,,2009
+fomc_statement_20100127,fomc_statements,2010-01-27,FOMC Statement,,,555,https://www.federalreserve.gov/newsevents/press/monetary/20100127a.htm,html,,,,,,,2010
+fomc_statement_20100316,fomc_statements,2010-03-16,FOMC Statement,,,450,https://www.federalreserve.gov/newsevents/press/monetary/20100316a.htm,html,,,,,,,2010
+fomc_statement_20100428,fomc_statements,2010-04-28,FOMC Statement,,,414,https://www.federalreserve.gov/newsevents/press/monetary/20100428a.htm,html,,,,,,,2010
+fomc_statement_20100509,fomc_statements,2010-05-09,FOMC Statement,,,311,https://www.federalreserve.gov/newsevents/press/monetary/20100509a.htm,html,,,,,,,2010
+fomc_statement_20100623,fomc_statements,2010-06-23,FOMC Statement,,,364,https://www.federalreserve.gov/newsevents/press/monetary/20100623a.htm,html,,,,,,,2010
+fomc_statement_20100624,fomc_statements,2010-06-24,FOMC Statement,,,366,https://fraser.stlouisfed.org/files/text/historical/FOMC/meetingdocuments/20100623statement.txt,html,https://fraser.stlouisfed.org/title/federal-open-market-committee-meeting-minutes-transcripts-documents-677/meeting-june-23-24-2010-23293,,,,,,2010
+fomc_statement_20100810,fomc_statements,2010-08-10,FOMC Statement,,,464,https://www.federalreserve.gov/newsevents/press/monetary/20100810a.htm,html,,,,,,,2010
+fomc_statement_20100921,fomc_statements,2010-09-21,FOMC Statement,,,432,https://www.federalreserve.gov/newsevents/press/monetary/20100921a.htm,html,,,,,,,2010
+fomc_statement_20101103,fomc_statements,2010-11-03,FOMC Statement,,,498,https://www.federalreserve.gov/newsevents/press/monetary/20101103a.htm,html,,,,,,,2010
+fomc_statement_20101214,fomc_statements,2010-12-14,FOMC Statement,,,497,https://www.federalreserve.gov/newsevents/press/monetary/20101214a.htm,html,,,,,,,2010
+fomc_statement_20110126,fomc_statements,2011-01-26,FOMC Statement,,,442,https://www.federalreserve.gov/newsevents/pressreleases/monetary20110126a.htm,html,,,,,,,2011
+fomc_statement_20110315,fomc_statements,2011-03-15,FOMC Statement,,,468,https://www.federalreserve.gov/newsevents/pressreleases/monetary20110315a.htm,html,,,,,,,2011
+fomc_statement_20110427,fomc_statements,2011-04-27,FOMC Statement,,,469,https://www.federalreserve.gov/newsevents/pressreleases/monetary20110427a.htm,html,,,,,,,2011
+fomc_statement_20110622,fomc_statements,2011-06-22,FOMC Statement,,,461,https://www.federalreserve.gov/newsevents/pressreleases/monetary20110622a.htm,html,,,,,,,2011
+fomc_statement_20110809,fomc_statements,2011-08-09,FOMC Statement,,,529,https://www.federalreserve.gov/newsevents/pressreleases/monetary20110809a.htm,html,,,,,,,2011
+fomc_statement_20110921,fomc_statements,2011-09-21,FOMC Statement,,,603,https://www.federalreserve.gov/newsevents/pressreleases/monetary20110921a.htm,html,,,,,,,2011
+fomc_statement_20111102,fomc_statements,2011-11-02,FOMC Statement,,,496,https://www.federalreserve.gov/newsevents/pressreleases/monetary20111102a.htm,html,,,,,,,2011
+fomc_statement_20111213,fomc_statements,2011-12-13,FOMC Statement,,,440,https://www.federalreserve.gov/newsevents/pressreleases/monetary20111213a.htm,html,,,,,,,2011
+fomc_statement_20120125,fomc_statements,2012-01-25,FOMC Statement,,,429,https://www.federalreserve.gov/newsevents/pressreleases/monetary20120125a.htm,html,,,,,,,2012
+fomc_statement_20120313,fomc_statements,2012-03-13,FOMC Statement,,,440,https://www.federalreserve.gov/newsevents/pressreleases/monetary20120313a.htm,html,,,,,,,2012
+fomc_statement_20120425,fomc_statements,2012-04-25,FOMC Statement,,,449,https://www.federalreserve.gov/newsevents/pressreleases/monetary20120425a.htm,html,,,,,,,2012
+fomc_statement_20120620,fomc_statements,2012-06-20,FOMC Statement,,,513,https://www.federalreserve.gov/newsevents/pressreleases/monetary20120620a.htm,html,,,,,,,2012
+fomc_statement_20120801,fomc_statements,2012-08-01,FOMC Statement,,,468,https://www.federalreserve.gov/newsevents/pressreleases/monetary20120801a.htm,html,,,,,,,2012
+fomc_statement_20120913,fomc_statements,2012-09-13,FOMC Statement,,,572,https://www.federalreserve.gov/newsevents/pressreleases/monetary20120913a.htm,html,,,,,,,2012
+fomc_statement_20121024,fomc_statements,2012-10-24,FOMC Statement,,,559,https://www.federalreserve.gov/newsevents/pressreleases/monetary20121024a.htm,html,,,,,,,2012
+fomc_statement_20121212,fomc_statements,2012-12-12,FOMC Statement,,,697,https://www.federalreserve.gov/newsevents/pressreleases/monetary20121212a.htm,html,,,,,,,2012
+fomc_statement_20130130,fomc_statements,2013-01-30,FOMC Statement,,,656,https://www.federalreserve.gov/newsevents/pressreleases/monetary20130130a.htm,html,,,,,,,2013
+fomc_statement_20130320,fomc_statements,2013-03-20,FOMC Statement,,,654,https://www.federalreserve.gov/newsevents/pressreleases/monetary20130320a.htm,html,,,,,,,2013
+fomc_statement_20130501,fomc_statements,2013-05-01,FOMC Statement,,,680,https://www.federalreserve.gov/newsevents/pressreleases/monetary20130501a.htm,html,,,,,,,2013
+fomc_statement_20130619,fomc_statements,2013-06-19,FOMC Statement,,,708,https://www.federalreserve.gov/newsevents/pressreleases/monetary20130619a.htm,html,,,,,,,2013
+fomc_statement_20130731,fomc_statements,2013-07-31,FOMC Statement,,,711,https://www.federalreserve.gov/newsevents/pressreleases/monetary20130731a.htm,html,,,,,,,2013
+fomc_statement_20130918,fomc_statements,2013-09-18,FOMC Statement,,,809,https://www.federalreserve.gov/newsevents/pressreleases/monetary20130918a.htm,html,,,,,,,2013
+fomc_statement_20130919,fomc_statements,2013-09-19,FOMC Statement,,,808,https://fraser.stlouisfed.org/files/text/historical/FOMC/meetingdocuments/20130918statement.txt,html,https://fraser.stlouisfed.org/title/federal-open-market-committee-meeting-minutes-transcripts-documents-677/meeting-september-18-19-2013-23318,,,,,,2013
+fomc_statement_20131030,fomc_statements,2013-10-30,FOMC Statement,,,787,https://www.federalreserve.gov/newsevents/pressreleases/monetary20131030a.htm,html,,,,,,,2013
+fomc_statement_20131218,fomc_statements,2013-12-18,FOMC Statement,,,888,https://www.federalreserve.gov/newsevents/pressreleases/monetary20131218a.htm,html,,,,,,,2013
+fomc_statement_20140129,fomc_statements,2014-01-29,FOMC Statement,,,851,https://www.federalreserve.gov/newsevents/pressreleases/monetary20140129a.htm,html,,,,,,,2014
+fomc_statement_20140319,fomc_statements,2014-03-19,FOMC Statement,,,896,https://www.federalreserve.gov/newsevents/pressreleases/monetary20140319a.htm,html,,,,,,,2014
+fomc_statement_20140430,fomc_statements,2014-04-30,FOMC Statement,,,830,https://www.federalreserve.gov/newsevents/pressreleases/monetary20140430a.htm,html,,,,,,,2014
+fomc_statement_20140618,fomc_statements,2014-06-18,FOMC Statement,,,817,https://www.federalreserve.gov/newsevents/pressreleases/monetary20140618a.htm,html,,,,,,,2014
+fomc_statement_20140730,fomc_statements,2014-07-30,FOMC Statement,,,870,https://www.federalreserve.gov/newsevents/pressreleases/monetary20140730a.htm,html,,,,,,,2014
+fomc_statement_20140917,fomc_statements,2014-09-17,FOMC Statement,,,914,https://www.federalreserve.gov/newsevents/pressreleases/monetary20140917a.htm,html,,,,,,,2014
+fomc_statement_20141029,fomc_statements,2014-10-29,FOMC Statement,,,736,https://www.federalreserve.gov/newsevents/pressreleases/monetary20141029a.htm,html,,,,,,,2014
+fomc_statement_20141217,fomc_statements,2014-12-17,FOMC Statement,,,743,https://www.federalreserve.gov/newsevents/pressreleases/monetary20141217a.htm,html,,,,,,,2014
+fomc_statement_20150128,fomc_statements,2015-01-28,FOMC Statement,,,578,https://www.federalreserve.gov/newsevents/pressreleases/monetary20150128a.htm,html,,,,,,,2015
+fomc_statement_20150318,fomc_statements,2015-03-18,FOMC Statement,,,593,https://www.federalreserve.gov/newsevents/pressreleases/monetary20150318a.htm,html,,,,,,,2015
+fomc_statement_20150429,fomc_statements,2015-04-29,FOMC Statement,,,569,https://www.federalreserve.gov/newsevents/pressreleases/monetary20150429a.htm,html,,,,,,,2015
+fomc_statement_20150617,fomc_statements,2015-06-17,FOMC Statement,,,554,https://www.federalreserve.gov/newsevents/pressreleases/monetary20150617a.htm,html,,,,,,,2015
+fomc_statement_20150729,fomc_statements,2015-07-29,FOMC Statement,,,548,https://www.federalreserve.gov/newsevents/pressreleases/monetary20150729a.htm,html,,,,,,,2015
+fomc_statement_20150917,fomc_statements,2015-09-17,FOMC Statement,,,597,https://www.federalreserve.gov/newsevents/pressreleases/monetary20150917a.htm,html,,,,,,,2015
+fomc_statement_20151028,fomc_statements,2015-10-28,FOMC Statement,,,588,https://www.federalreserve.gov/newsevents/pressreleases/monetary20151028a.htm,html,,,,,,,2015
+fomc_statement_20151216,fomc_statements,2015-12-16,FOMC Statement,,,1067,https://www.federalreserve.gov/monetarypolicy/files/monetary20151216a1.pdf,pdf,,,,,,,2015
+fomc_statement_20160127,fomc_statements,2016-01-27,FOMC Statement,,,924,https://www.federalreserve.gov/monetarypolicy/files/monetary20160127a1.pdf,pdf,,,,,,,2016
+fomc_statement_20160316,fomc_statements,2016-03-16,FOMC Statement,,,937,https://www.federalreserve.gov/monetarypolicy/files/monetary20160316a1.pdf,pdf,,,,,,,2016
+fomc_statement_20160427,fomc_statements,2016-04-27,FOMC Statement,,,948,https://www.federalreserve.gov/monetarypolicy/files/monetary20160427a1.pdf,pdf,,,,,,,2016
+fomc_statement_20160615,fomc_statements,2016-06-15,FOMC Statement,,,914,https://www.federalreserve.gov/monetarypolicy/files/monetary20160615a1.pdf,pdf,,,,,,,2016
+fomc_statement_20160727,fomc_statements,2016-07-27,FOMC Statement,,,939,https://www.federalreserve.gov/monetarypolicy/files/monetary20160727a1.pdf,pdf,,,,,,,2016
+fomc_statement_20160921,fomc_statements,2016-09-21,FOMC Statement,,,977,https://www.federalreserve.gov/monetarypolicy/files/monetary20160921a1.pdf,pdf,,,,,,,2016
+fomc_statement_20161102,fomc_statements,2016-11-02,FOMC Statement,,,981,https://www.federalreserve.gov/monetarypolicy/files/monetary20161102a1.pdf,pdf,,,,,,,2016
+fomc_statement_20161214,fomc_statements,2016-12-14,FOMC Statement,,,971,https://www.federalreserve.gov/monetarypolicy/files/monetary20161214a1.pdf,pdf,,,,,,,2016
+fomc_statement_20170201,fomc_statements,2017-02-01,FOMC Statement,,,880,https://www.federalreserve.gov/monetarypolicy/files/monetary20170201a1.pdf,pdf,,,,,,,2017
+fomc_statement_20170315,fomc_statements,2017-03-15,FOMC Statement,,,955,https://www.federalreserve.gov/monetarypolicy/files/monetary20170315a1.pdf,pdf,,,,,,,2017
+fomc_statement_20170503,fomc_statements,2017-05-03,FOMC Statement,,,898,https://www.federalreserve.gov/monetarypolicy/files/monetary20170503a1.pdf,pdf,,,,,,,2017
+fomc_statement_20170614,fomc_statements,2017-06-14,FOMC Statement,,,984,https://www.federalreserve.gov/monetarypolicy/files/monetary20170614a1.pdf,pdf,,,,,,,2017
+fomc_statement_20170726,fomc_statements,2017-07-26,FOMC Statement,,,897,https://www.federalreserve.gov/monetarypolicy/files/monetary20170726a1.pdf,pdf,,,,,,,2017
+fomc_statement_20170920,fomc_statements,2017-09-20,FOMC Statement,,,1035,https://www.federalreserve.gov/monetarypolicy/files/monetary20170920a1.pdf,pdf,,,,,,,2017
+fomc_statement_20171101,fomc_statements,2017-11-01,FOMC Statement,,,962,https://www.federalreserve.gov/monetarypolicy/files/monetary20171101a1.pdf,pdf,,,,,,,2017
+fomc_statement_20171213,fomc_statements,2017-12-13,FOMC Statement,,,1043,https://www.federalreserve.gov/monetarypolicy/files/monetary20171213a1.pdf,pdf,,,,,,,2017
+fomc_statement_20180131,fomc_statements,2018-01-31,FOMC Statement,,,873,https://www.federalreserve.gov/monetarypolicy/files/monetary20180131a1.pdf,pdf,,,,,,,2018
+fomc_statement_20180321,fomc_statements,2018-03-21,FOMC Statement,,,1010,https://www.federalreserve.gov/monetarypolicy/files/monetary20180321a1.pdf,pdf,,,,,,,2018
+fomc_statement_20180502,fomc_statements,2018-05-02,FOMC Statement,,,860,https://www.federalreserve.gov/monetarypolicy/files/monetary20180502a1.pdf,pdf,,,,,,,2018
+fomc_statement_20180613,fomc_statements,2018-06-13,FOMC Statement,,,912,https://www.federalreserve.gov/monetarypolicy/files/monetary20180613a1.pdf,pdf,,,,,,,2018
+fomc_statement_20180801,fomc_statements,2018-08-01,FOMC Statement,,,736,https://www.federalreserve.gov/monetarypolicy/files/monetary20180801a1.pdf,pdf,,,,,,,2018
+fomc_statement_20180926,fomc_statements,2018-09-26,FOMC Statement,,,837,https://www.federalreserve.gov/monetarypolicy/files/monetary20180926a1.pdf,pdf,,,,,,,2018
+fomc_statement_20181108,fomc_statements,2018-11-08,FOMC Statement,,,757,https://www.federalreserve.gov/monetarypolicy/files/monetary20181108a1.pdf,pdf,,,,,,,2018
+fomc_statement_20181219,fomc_statements,2018-12-19,FOMC Statement,,,864,https://www.federalreserve.gov/monetarypolicy/files/monetary20181219a1.pdf,pdf,,,,,,,2018
+fomc_statement_20190130,fomc_statements,2019-01-30,FOMC Statement,,,782,https://www.federalreserve.gov/monetarypolicy/files/monetary20190130a1.pdf,pdf,,,,,,,2019
+fomc_statement_20190320,fomc_statements,2019-03-20,FOMC Statement,,,798,https://www.federalreserve.gov/monetarypolicy/files/monetary20190320a1.pdf,pdf,,,,,,,2019
+fomc_statement_20190501,fomc_statements,2019-05-01,FOMC Statement,,,811,https://www.federalreserve.gov/monetarypolicy/files/monetary20190501a1.pdf,pdf,,,,,,,2019
+fomc_statement_20190619,fomc_statements,2019-06-19,FOMC Statement,,,809,https://www.federalreserve.gov/monetarypolicy/files/monetary20190619a1.pdf,pdf,,,,,,,2019
+fomc_statement_20190731,fomc_statements,2019-07-31,FOMC Statement,,,923,https://www.federalreserve.gov/monetarypolicy/files/monetary20190731a1.pdf,pdf,,,,,,,2019
+fomc_statement_20190918,fomc_statements,2019-09-18,FOMC Statement,,,948,https://www.federalreserve.gov/monetarypolicy/files/monetary20190918a1.pdf,pdf,,,,,,,2019
+fomc_statement_20191004,fomc_statements,2019-10-04,FOMC Statement,,,704,https://fraser.stlouisfed.org/files/text/historical/FOMC/meetingdocuments/monetary20191011a1.txt,html,https://fraser.stlouisfed.org/title/federal-open-market-committee-meeting-minutes-transcripts-documents-677/meeting-october-4-2019-unscheduled-584542,,,,,,2019
+fomc_statement_20191011,fomc_statements,2019-10-11,FOMC Statement,,,705,https://www.federalreserve.gov/monetarypolicy/files/monetary20191011a1.pdf,pdf,,,,,,,2019
+fomc_statement_20191030,fomc_statements,2019-10-30,FOMC Statement,,,973,https://www.federalreserve.gov/monetarypolicy/files/monetary20191030a1.pdf,pdf,,,,,,,2019
+fomc_statement_20191211,fomc_statements,2019-12-11,FOMC Statement,,,909,https://www.federalreserve.gov/monetarypolicy/files/monetary20191211a1.pdf,pdf,,,,,,,2019
+fomc_statement_20200129,fomc_statements,2020-01-29,FOMC Statement,,,958,https://www.federalreserve.gov/monetarypolicy/files/monetary20200129a1.pdf,pdf,,,,,,,2020
+fomc_statement_20200302,fomc_statements,2020-03-02,FOMC Statement,,,736,https://fraser.stlouisfed.org/files/text/historical/FOMC/meetingdocuments/monetary20200303a1.txt,html,https://fraser.stlouisfed.org/title/federal-open-market-committee-meeting-minutes-transcripts-documents-677/meeting-march-2-2020-unscheduled-586834,,,,,,2020
+fomc_statement_20200303,fomc_statements,2020-03-03,FOMC Statement,,,737,https://www.federalreserve.gov/monetarypolicy/files/monetary20200303a1.pdf,pdf,,,,,,,2020
+fomc_statement_20200315,fomc_statements,2020-03-15,FOMC Statement,,,1234,https://www.federalreserve.gov/monetarypolicy/files/monetary20200315a1.pdf,pdf,,,,,,,2020
+fomc_statement_20200323,fomc_statements,2020-03-23,FOMC Statement,,,595,https://www.federalreserve.gov/monetarypolicy/files/monetary20200323a1.pdf,pdf,,,,,,,2020
+fomc_statement_20200429,fomc_statements,2020-04-29,FOMC Statement,,,871,https://www.federalreserve.gov/monetarypolicy/files/monetary20200429a1.pdf,pdf,,,,,,,2020
+fomc_statement_20200610,fomc_statements,2020-06-10,FOMC Statement,,,901,https://www.federalreserve.gov/monetarypolicy/files/monetary20200610a1.pdf,pdf,,,,,,,2020
+fomc_statement_20200729,fomc_statements,2020-07-29,FOMC Statement,,,919,https://www.federalreserve.gov/monetarypolicy/files/monetary20200729a1.pdf,pdf,,,,,,,2020
+fomc_statement_20200827,fomc_statements,2020-08-27,FOMC Statement,,,604,https://www.federalreserve.gov/newsevents/pressreleases/monetary20200827a.htm,html,,,,,,,2020
+fomc_statement_20200916,fomc_statements,2020-09-16,FOMC Statement,,,1017,https://www.federalreserve.gov/monetarypolicy/files/monetary20200916a1.pdf,pdf,,,,,,,2020
+fomc_statement_20201105,fomc_statements,2020-11-05,FOMC Statement,,,932,https://www.federalreserve.gov/monetarypolicy/files/monetary20201105a1.pdf,pdf,,,,,,,2020
+fomc_statement_20201216,fomc_statements,2020-12-16,FOMC Statement,,,955,https://www.federalreserve.gov/monetarypolicy/files/monetary20201216a1.pdf,pdf,,,,,,,2020
+fomc_statement_20210127,fomc_statements,2021-01-27,FOMC Statement,,,953,https://www.federalreserve.gov/monetarypolicy/files/monetary20210127a1.pdf,pdf,,,,,,,2021
+fomc_statement_20210317,fomc_statements,2021-03-17,FOMC Statement,,,942,https://www.federalreserve.gov/monetarypolicy/files/monetary20210317a1.pdf,pdf,,,,,,,2021
+fomc_statement_20210428,fomc_statements,2021-04-28,FOMC Statement,,,938,https://www.federalreserve.gov/monetarypolicy/files/monetary20210428a1.pdf,pdf,,,,,,,2021
+fomc_statement_20210616,fomc_statements,2021-06-16,FOMC Statement,,,994,https://www.federalreserve.gov/monetarypolicy/files/monetary20210616a1.pdf,pdf,,,,,,,2021
+fomc_statement_20210728,fomc_statements,2021-07-28,FOMC Statement,,,1039,https://www.federalreserve.gov/monetarypolicy/files/monetary20210728a1.pdf,pdf,,,,,,,2021
+fomc_statement_20210922,fomc_statements,2021-09-22,FOMC Statement,,,987,https://www.federalreserve.gov/monetarypolicy/files/monetary20210922a1.pdf,pdf,,,,,,,2021
+fomc_statement_20211103,fomc_statements,2021-11-03,FOMC Statement,,,1160,https://www.federalreserve.gov/monetarypolicy/files/monetary20211103a1.pdf,pdf,,,,,,,2021
+fomc_statement_20211215,fomc_statements,2021-12-15,FOMC Statement,,,1027,https://www.federalreserve.gov/monetarypolicy/files/monetary20211215a1.pdf,pdf,,,,,,,2021
+fomc_statement_20220126,fomc_statements,2022-01-26,FOMC Statement,,,935,https://www.federalreserve.gov/monetarypolicy/files/monetary20220126a1.pdf,pdf,,,,,,,2022
+fomc_statement_20220316,fomc_statements,2022-03-16,FOMC Statement,,,809,https://www.federalreserve.gov/monetarypolicy/files/monetary20220316a1.pdf,pdf,,,,,,,2022
+fomc_statement_20220504,fomc_statements,2022-05-04,FOMC Statement,,,889,https://www.federalreserve.gov/monetarypolicy/files/monetary20220504a1.pdf,pdf,,,,,,,2022
+fomc_statement_20220615,fomc_statements,2022-06-15,FOMC Statement,,,881,https://www.federalreserve.gov/monetarypolicy/files/monetary20220615a1.pdf,pdf,,,,,,,2022
+fomc_statement_20220727,fomc_statements,2022-07-27,FOMC Statement,,,943,https://www.federalreserve.gov/monetarypolicy/files/monetary20220727a1.pdf,pdf,,,,,,,2022
+fomc_statement_20220921,fomc_statements,2022-09-21,FOMC Statement,,,830,https://www.federalreserve.gov/monetarypolicy/files/monetary20220921a1.pdf,pdf,,,,,,,2022
+fomc_statement_20221102,fomc_statements,2022-11-02,FOMC Statement,,,883,https://www.federalreserve.gov/monetarypolicy/files/monetary20221102a1.pdf,pdf,,,,,,,2022
+fomc_statement_20221214,fomc_statements,2022-12-14,FOMC Statement,,,888,https://www.federalreserve.gov/monetarypolicy/files/monetary20221214a1.pdf,pdf,,,,,,,2022
+fomc_statement_20230201,fomc_statements,2023-02-01,FOMC Statement,,,843,https://www.federalreserve.gov/monetarypolicy/files/monetary20230201a1.pdf,pdf,,,,,,,2023
+fomc_statement_20230322,fomc_statements,2023-03-22,FOMC Statement,,,846,https://www.federalreserve.gov/monetarypolicy/files/monetary20230322a1.pdf,pdf,,,,,,,2023
+fomc_statement_20230503,fomc_statements,2023-05-03,FOMC Statement,,,815,https://www.federalreserve.gov/monetarypolicy/files/monetary20230503a1.pdf,pdf,,,,,,,2023
+fomc_statement_20230614,fomc_statements,2023-06-14,FOMC Statement,,,782,https://www.federalreserve.gov/monetarypolicy/files/monetary20230614a1.pdf,pdf,,,,,,,2023
+fomc_statement_20230726,fomc_statements,2023-07-26,FOMC Statement,,,816,https://www.federalreserve.gov/monetarypolicy/files/monetary20230726a1.pdf,pdf,,,,,,,2023
+fomc_statement_20230920,fomc_statements,2023-09-20,FOMC Statement,,,780,https://www.federalreserve.gov/monetarypolicy/files/monetary20230920a1.pdf,pdf,,,,,,,2023
+fomc_statement_20231101,fomc_statements,2023-11-01,FOMC Statement,,,786,https://www.federalreserve.gov/monetarypolicy/files/monetary20231101a1.pdf,pdf,,,,,,,2023
+fomc_statement_20231213,fomc_statements,2023-12-13,FOMC Statement,,,797,https://www.federalreserve.gov/monetarypolicy/files/monetary20231213a1.pdf,pdf,,,,,,,2023
+fomc_statement_20240131,fomc_statements,2024-01-31,FOMC Statement,,,776,https://www.federalreserve.gov/monetarypolicy/files/monetary20240131a1.pdf,pdf,,,,,,,2024
+fomc_statement_20240320,fomc_statements,2024-03-20,FOMC Statement,,,770,https://www.federalreserve.gov/monetarypolicy/files/monetary20240320a1.pdf,pdf,,,,,,,2024
+fomc_statement_20240501,fomc_statements,2024-05-01,FOMC Statement,,,927,https://www.federalreserve.gov/monetarypolicy/files/monetary20240501a1.pdf,pdf,,,,,,,2024
+fomc_statement_20240612,fomc_statements,2024-06-12,FOMC Statement,,,794,https://www.federalreserve.gov/monetarypolicy/files/monetary20240612a1.pdf,pdf,,,,,,,2024
+fomc_statement_20240731,fomc_statements,2024-07-31,FOMC Statement,,,811,https://www.federalreserve.gov/monetarypolicy/files/monetary20240731a1.pdf,pdf,,,,,,,2024
+fomc_statement_20240918,fomc_statements,2024-09-18,FOMC Statement,,,836,https://www.federalreserve.gov/monetarypolicy/files/monetary20240918a1.pdf,pdf,,,,,,,2024
+fomc_statement_20241107,fomc_statements,2024-11-07,FOMC Statement,,,810,https://www.federalreserve.gov/monetarypolicy/files/monetary20241107a1.pdf,pdf,,,,,,,2024
+fomc_statement_20241218,fomc_statements,2024-12-18,FOMC Statement,,,866,https://www.federalreserve.gov/monetarypolicy/files/monetary20241218a1.pdf,pdf,,,,,,,2024
+fomc_statement_20250129,fomc_statements,2025-01-29,FOMC Statement,,,758,https://www.federalreserve.gov/monetarypolicy/files/monetary20250129a1.pdf,pdf,,,,,,,2025
+fomc_statement_20250319,fomc_statements,2025-03-19,FOMC Statement,,,829,https://www.federalreserve.gov/monetarypolicy/files/monetary20250319a1.pdf,pdf,,,,,,,2025
+fomc_statement_20250507,fomc_statements,2025-05-07,FOMC Statement,,,753,https://www.federalreserve.gov/monetarypolicy/files/monetary20250507a1.pdf,pdf,,,,,,,2025
+fomc_statement_20250618,fomc_statements,2025-06-18,FOMC Statement,,,726,https://www.federalreserve.gov/monetarypolicy/files/monetary20250618a1.pdf,pdf,,,,,,,2025
+fomc_statement_20250730,fomc_statements,2025-07-30,FOMC Statement,,,756,https://www.federalreserve.gov/monetarypolicy/files/monetary20250730a1.pdf,pdf,,,,,,,2025
+fomc_statement_20250822,fomc_statements,2025-08-22,FOMC Statement,,,0,https://www.federalreserve.gov/newsevents/pressreleases/monetary20250822a.htm,html,,,,,,,2025
+fomc_statement_20250917,fomc_statements,2025-09-17,FOMC Statement,,,805,https://www.federalreserve.gov/monetarypolicy/files/monetary20250917a1.pdf,pdf,,,,,,,2025
+fomc_statement_20251029,fomc_statements,2025-10-29,FOMC Statement,,,873,https://www.federalreserve.gov/monetarypolicy/files/monetary20251029a1.pdf,pdf,,,,,,,2025
+fomc_statement_20251210,fomc_statements,2025-12-10,FOMC Statement,,,788,https://www.federalreserve.gov/monetarypolicy/files/monetary20251210a1.pdf,pdf,,,,,,,2025
+longer_run_goals_20120125,longer_run_goals,2012-01-25,Statement on Longer-Run Goals and Monetary Policy Strategy,,,542,https://fraser.stlouisfed.org/files/text/historical/FOMC/meetingdocuments/20120125c.txt,html,https://fraser.stlouisfed.org/title/federal-open-market-committee-meeting-minutes-transcripts-documents-677/meeting-january-24-25-2012-23306,,,,,,2012
+longer_run_goals_20130130,longer_run_goals,2013-01-30,Statement on Longer-Run Goals and Monetary Policy Strategy,,,522,https://fraser.stlouisfed.org/files/text/historical/FOMC/meetingdocuments/FOMC_LongerRunGoals_201301.txt,html,https://fraser.stlouisfed.org/title/federal-open-market-committee-meeting-minutes-transcripts-documents-677/meeting-january-29-30-2013-22541,,,,,,2013
+longer_run_goals_20140129,longer_run_goals,2014-01-29,Statement on Longer-Run Goals and Monetary Policy Strategy,,,508,https://fraser.stlouisfed.org/files/text/historical/FOMC/meetingdocuments/FOMC_LongerRunGoals_201401.txt,html,https://fraser.stlouisfed.org/title/federal-open-market-committee-meeting-minutes-transcripts-documents-677/meeting-january-28-29-2014-23322,,,,,,2014
+longer_run_goals_20150128,longer_run_goals,2015-01-28,Statement on Longer-Run Goals and Monetary Policy Strategy,,,513,https://fraser.stlouisfed.org/files/text/historical/FOMC/meetingdocuments/FOMC_LongerRunGoals_201501.txt,html,https://fraser.stlouisfed.org/title/federal-open-market-committee-meeting-minutes-transcripts-documents-677/meeting-january-27-28-2015-487470,,,,,,2015
+longer_run_goals_20170201,longer_run_goals,2017-02-01,Statement on Longer-Run Goals and Monetary Policy Strategy,,,525,https://fraser.stlouisfed.org/files/text/historical/FOMC/meetingdocuments/FOMC_LongerRunGoals_201701.txt,html,https://fraser.stlouisfed.org/title/federal-open-market-committee-meeting-minutes-transcripts-documents-677/meeting-january-31-february-1-2017-536899,,,,,,2017
+longer_run_goals_20180131,longer_run_goals,2018-01-31,Statement on Longer-Run Goals and Monetary Policy Strategy,,,131,https://fraser.stlouisfed.org/files/text/historical/FOMC/meetingdocuments/20180131LongerRun.txt,html,https://fraser.stlouisfed.org/title/federal-open-market-committee-meeting-minutes-transcripts-documents-677/meeting-january-30-31-2018-576435,,,,,,2018
+longer_run_goals_20190130,longer_run_goals,2019-01-30,Statement on Longer-Run Goals and Monetary Policy Strategy,,,525,https://fraser.stlouisfed.org/files/text/historical/FOMC/meetingdocuments/FOMC_LongerRunGoals_20190129.txt,html,https://fraser.stlouisfed.org/title/federal-open-market-committee-meeting-minutes-transcripts-documents-677/meeting-january-29-30-2019-581795,,,,,,2019
+longer_run_goals_20200827,longer_run_goals,2020-08-27,Statement on Longer-Run Goals and Monetary Policy Strategy,,,681,https://fraser.stlouisfed.org/files/text/historical/FOMC/meetingdocuments/FOMC_LongerRunGoals_20200827.txt,html,https://fraser.stlouisfed.org/title/federal-open-market-committee-meeting-minutes-transcripts-documents-677/meeting-august-27-2020-notation-vote-595412,,,,,,2020
+longer_run_goals_20210127,longer_run_goals,2021-01-27,Statement on Longer-Run Goals and Monetary Policy Strategy,,,104,https://www.federalreserve.gov/newsevents/pressreleases/monetary20210127b.htm,html,,,,,,,2021
+longer_run_goals_20220126,longer_run_goals,2022-01-26,Statement on Longer-Run Goals and Monetary Policy Strategy,,,93,https://www.federalreserve.gov/newsevents/pressreleases/monetary20220126b.htm,html,,,,,,,2022
+longer_run_goals_20230201,longer_run_goals,2023-02-01,Statement on Longer-Run Goals and Monetary Policy Strategy,,,106,https://www.federalreserve.gov/newsevents/pressreleases/monetary20230201b.htm,html,,,,,,,2023
+longer_run_goals_20240131,longer_run_goals,2024-01-31,Statement on Longer-Run Goals and Monetary Policy Strategy,,,105,https://www.federalreserve.gov/newsevents/pressreleases/monetary20240131b.htm,html,,,,,,,2024
+longer_run_goals_20250822,longer_run_goals,2025-08-22,Statement on Longer-Run Goals and Monetary Policy Strategy,,,223,https://www.federalreserve.gov/newsevents/pressreleases/monetary20250822a.htm,html,,,,,,,2025
+monetary_policy_report_19790220,monetary_policy_reports,1979-02-20,Monetary Policy Report,,,11651,https://fraser.stlouisfed.org/files/docs/publications/bog_mpo/frsbog_mpr19790220_full.pdf,pdf,https://fraser.stlouisfed.org/title/monetary-policy-report-6820/monetary-policy-report-congress-pursuant-full-employment-balanced-growth-act-1978-681016,,,,,,1979
+monetary_policy_report_19800219,monetary_policy_reports,1980-02-19,Monetary Policy Report,,,21933,https://fraser.stlouisfed.org/files/docs/publications/bog_mpo/frsbog_mpr19800219_full.pdf,pdf,https://fraser.stlouisfed.org/title/monetary-policy-report-6820/monetary-policy-report-congress-pursuant-full-employment-balanced-growth-act-1978-681018,,,,,,1980
+monetary_policy_report_19810225,monetary_policy_reports,1981-02-25,Monetary Policy Report,,,5139,https://fraser.stlouisfed.org/files/docs/meltzer/volmon81.pdf,pdf,https://fraser.stlouisfed.org/title/monetary-policy-report-6820/monetary-policy-objectives-1981-624644,,,,,,1981
+monetary_policy_report_19820210,monetary_policy_reports,1982-02-10,Monetary Policy Report,,,5681,https://fraser.stlouisfed.org/files/docs/publications/bog_mpo/bog_19820210.pdf,pdf,https://fraser.stlouisfed.org/title/monetary-policy-report-6820/monetary-policy-objectives-1982-624645,,,,,,1982
+monetary_policy_report_19830216,monetary_policy_reports,1983-02-16,Monetary Policy Report,,,10475,https://fraser.stlouisfed.org/files/docs/publications/bog_mpo/bog_19830216.pdf,pdf,https://fraser.stlouisfed.org/title/monetary-policy-report-6820/monetary-policy-objectives-1983-624647,,,,,,1983
+monetary_policy_report_19840207,monetary_policy_reports,1984-02-07,Monetary Policy Report,,,4100,https://fraser.stlouisfed.org/files/docs/publications/bog_mpo/bog_19840207.pdf,pdf,https://fraser.stlouisfed.org/title/monetary-policy-report-6820/monetary-policy-objectives-1984-624649,,,,,,1984
+monetary_policy_report_19850220,monetary_policy_reports,1985-02-20,Monetary Policy Report,,,4747,https://fraser.stlouisfed.org/files/docs/publications/bog_mpo/frsbog_mpr19850220.pdf,pdf,https://fraser.stlouisfed.org/title/monetary-policy-report-6820/monetary-policy-objectives-1985-681025,,,,,,1985
+monetary_policy_report_19860219,monetary_policy_reports,1986-02-19,Monetary Policy Report,,,4781,https://fraser.stlouisfed.org/files/docs/publications/bog_mpo/frsbog_mpr19860219.pdf,pdf,https://fraser.stlouisfed.org/title/monetary-policy-report-6820/monetary-policy-objectives-1986-681028,,,,,,1986
+monetary_policy_report_19870219,monetary_policy_reports,1987-02-19,Monetary Policy Report,,,6071,https://fraser.stlouisfed.org/files/docs/publications/bog_mpo/frsbog_mpr19870219.pdf,pdf,https://fraser.stlouisfed.org/title/monetary-policy-report-6820/monetary-policy-objectives-1987-681030,,,,,,1987
+monetary_policy_report_19880223,monetary_policy_reports,1988-02-23,Monetary Policy Report,,,6364,https://fraser.stlouisfed.org/files/docs/publications/bog_mpo/frsbog_mpr19880223.pdf,pdf,https://fraser.stlouisfed.org/title/monetary-policy-report-6820/monetary-policy-objectives-1988-681033,,,,,,1988
+monetary_policy_report_19890221,monetary_policy_reports,1989-02-21,Monetary Policy Report,,,5271,https://fraser.stlouisfed.org/files/docs/publications/bog_mpo/frsbog_mpr19890221.pdf,pdf,https://fraser.stlouisfed.org/title/monetary-policy-report-6820/1989-monetary-policy-objectives-681035,,,,,,1989
+monetary_policy_report_19900220,monetary_policy_reports,1990-02-20,Monetary Policy Report,,,8868,https://fraser.stlouisfed.org/files/docs/publications/bog_mpo/bog_19900220.pdf,pdf,https://fraser.stlouisfed.org/title/monetary-policy-report-6820/1990-monetary-policy-objectives-624655,,,,,,1990
+monetary_policy_report_19910220,monetary_policy_reports,1991-02-20,Monetary Policy Report,,,8176,https://fraser.stlouisfed.org/files/docs/publications/bog_mpo/frsbog_mpr19910220.pdf,pdf,https://fraser.stlouisfed.org/title/monetary-policy-report-6820/1991-monetary-policy-objectives-681039,,,,,,1991
+monetary_policy_report_19920219,monetary_policy_reports,1992-02-19,Monetary Policy Report,,,7824,https://fraser.stlouisfed.org/files/docs/publications/bog_mpo/bog_19920219.pdf,pdf,https://fraser.stlouisfed.org/title/monetary-policy-report-6820/1992-monetary-policy-objectives-624657,,,,,,1992
+monetary_policy_report_19930219,monetary_policy_reports,1993-02-19,Monetary Policy Report,,,10531,https://fraser.stlouisfed.org/files/docs/publications/bog_mpo/frsbog_mpr19930219.pdf,pdf,https://fraser.stlouisfed.org/title/monetary-policy-report-6820/1993-monetary-policy-objectives-681042,,,,,,1993
+monetary_policy_report_19940222,monetary_policy_reports,1994-02-22,Monetary Policy Report,,,7074,https://fraser.stlouisfed.org/files/docs/publications/bog_mpo/frsbog_mpr19940222.pdf,pdf,https://fraser.stlouisfed.org/title/monetary-policy-report-6820/1994-monetary-policy-objectives-681043,,,,,,1994
+monetary_policy_report_19950221,monetary_policy_reports,1995-02-21,Monetary Policy Report,,,19892,https://fraser.stlouisfed.org/files/docs/publications/bog_mpo/frsbog_mpr19950221_full.pdf,pdf,https://fraser.stlouisfed.org/title/monetary-policy-report-6820/monetary-policy-report-congress-pursuant-full-employment-balanced-growth-act-1978-681046,,,,,,1995
+monetary_policy_report_19960220,monetary_policy_reports,1996-02-20,Monetary Policy Report,,,7606,https://fraser.stlouisfed.org/files/docs/publications/bog_mpo/frsbog_mpr19960220.pdf,pdf,https://fraser.stlouisfed.org/title/monetary-policy-report-6820/1996-monetary-policy-objectives-681049,,,,,,1996
+monetary_policy_report_19970226,monetary_policy_reports,1997-02-26,Monetary Policy Report,,,7358,https://fraser.stlouisfed.org/files/docs/publications/bog_mpo/bog_19970226.pdf,pdf,https://fraser.stlouisfed.org/title/monetary-policy-report-6820/1997-monetary-policy-objectives-624662,,,,,,1997
+monetary_policy_report_19980224,monetary_policy_reports,1998-02-24,Monetary Policy Report,,,8397,https://fraser.stlouisfed.org/files/docs/publications/bog_mpo/bog_19980224.pdf,pdf,https://fraser.stlouisfed.org/title/monetary-policy-report-6820/1998-monetary-policy-objectives-624663,,,,,,1998
+monetary_policy_report_19990223,monetary_policy_reports,1999-02-23,Monetary Policy Report,,,10840,https://fraser.stlouisfed.org/files/docs/publications/bog_mpo/bog_19990223.pdf,pdf,https://fraser.stlouisfed.org/title/monetary-policy-report-6820/1999-monetary-policy-objectives-624664,,,,,,1999
+monetary_policy_report_20000217,monetary_policy_reports,2000-02-17,Monetary Policy Report,,,8556,https://fraser.stlouisfed.org/files/docs/publications/bog_mpo/frsbog_mpr20000217.pdf,pdf,https://fraser.stlouisfed.org/title/monetary-policy-report-6820/2000-monetary-policy-objectives-681059,,,,,,2000
+monetary_policy_report_20010213,monetary_policy_reports,2001-02-13,Monetary Policy Report,,,7181,https://fraser.stlouisfed.org/files/docs/publications/bog_mpo/bog_20010213.pdf,pdf,https://fraser.stlouisfed.org/title/monetary-policy-report-6820/2001-monetary-policy-objectives-624666,,,,,,2001
+monetary_policy_report_20020227,monetary_policy_reports,2002-02-27,Monetary Policy Report,,,17053,https://fraser.stlouisfed.org/files/docs/publications/bog_mpo/frsbog_mpr20020227.pdf,pdf,https://fraser.stlouisfed.org/title/monetary-policy-report-6820/monetary-policy-report-congress-681064,,,,,,2002
+monetary_policy_report_20030211,monetary_policy_reports,2003-02-11,Monetary Policy Report,,,20547,https://fraser.stlouisfed.org/files/docs/publications/bog_mpo/frsbog_mpr20030211.pdf,pdf,https://fraser.stlouisfed.org/title/monetary-policy-report-6820/monetary-policy-report-congress-681066,,,,,,2003
+monetary_policy_report_20040211,monetary_policy_reports,2004-02-11,Monetary Policy Report,,,17205,https://fraser.stlouisfed.org/files/docs/publications/bog_mpo/frsbog_mpr20040211.pdf,pdf,https://fraser.stlouisfed.org/title/monetary-policy-report-6820/monetary-policy-report-congress-681068,,,,,,2004
+monetary_policy_report_20050216,monetary_policy_reports,2005-02-16,Monetary Policy Report,,,16154,https://fraser.stlouisfed.org/files/docs/publications/bog_mpo/frsbog_mpr20050216.pdf,pdf,https://fraser.stlouisfed.org/title/monetary-policy-report-6820/monetary-policy-report-congress-681070,,,,,,2005
+monetary_policy_report_20060215,monetary_policy_reports,2006-02-15,Monetary Policy Report,,,16342,https://fraser.stlouisfed.org/files/docs/publications/bog_mpo/frsbog_mpr20060215.pdf,pdf,https://fraser.stlouisfed.org/title/monetary-policy-report-6820/monetary-policy-report-congress-681072,,,,,,2006
+monetary_policy_report_20070214,monetary_policy_reports,2007-02-14,Monetary Policy Report,,,1704,https://www.federalreserve.gov/monetarypolicy/mpr_20070214_part1.htm,html,,,,,,,2007
+monetary_policy_report_20080227,monetary_policy_reports,2008-02-27,Monetary Policy Report,,,1217,https://www.federalreserve.gov/monetarypolicy/mpr_20080227_part1.htm,html,,,,,,,2008
+monetary_policy_report_20090224,monetary_policy_reports,2009-02-24,Monetary Policy Report,,,1685,https://www.federalreserve.gov/monetarypolicy/mpr_20090224_part1.htm,html,,,,,,,2009
+monetary_policy_report_20100224,monetary_policy_reports,2010-02-24,Monetary Policy Report,,,1821,https://www.federalreserve.gov/monetarypolicy/mpr_20100224_part1.htm,html,,,,,,,2010
+monetary_policy_report_20110301,monetary_policy_reports,2011-03-01,Monetary Policy Report,,,1984,https://www.federalreserve.gov/monetarypolicy/mpr_20110301_part1.htm,html,,,,,,,2011
+monetary_policy_report_20120229,monetary_policy_reports,2012-02-29,Monetary Policy Report,,,3118,https://www.federalreserve.gov/monetarypolicy/mpr_20120229_part1.htm,html,,,,,,,2012
+monetary_policy_report_20130226,monetary_policy_reports,2013-02-26,Monetary Policy Report,,,1569,https://www.federalreserve.gov/monetarypolicy/mpr_20130226_summary.htm,html,,,,,,,2013
+monetary_policy_report_20140211,monetary_policy_reports,2014-02-11,Monetary Policy Report,,,1631,https://www.federalreserve.gov/monetarypolicy/mpr_20140211_summary.htm,html,,,,,,,2014
+monetary_policy_report_20150210,monetary_policy_reports,2015-02-10,Monetary Policy Report,,,6898,https://www.federalreserve.gov/monetarypolicy/mpr-20150210-part1-accessible.htm,html,,,,,,,2015
+monetary_policy_report_20160210,monetary_policy_reports,2016-02-10,Monetary Policy Report,,,1728,https://www.federalreserve.gov/monetarypolicy/mpr_20160210_summary.htm,html,,,,,,,2016
+monetary_policy_report_20170214,monetary_policy_reports,2017-02-14,Monetary Policy Report,,,22503,https://www.federalreserve.gov/monetarypolicy/files/20170214_mprfullreport.pdf,pdf,,,,,,,2017
+monetary_policy_report_20180223,monetary_policy_reports,2018-02-23,Monetary Policy Report,,,28926,https://www.federalreserve.gov/monetarypolicy/files/20180223_mprfullreport.pdf,pdf,,,,,,,2018
+monetary_policy_report_20190222,monetary_policy_reports,2019-02-22,Monetary Policy Report,,,31902,https://www.federalreserve.gov/monetarypolicy/files/20190222_mprfullreport.pdf,pdf,,,,,,,2019
+monetary_policy_report_20200207,monetary_policy_reports,2020-02-07,Monetary Policy Report,,,29747,https://www.federalreserve.gov/monetarypolicy/files/20200207_mprfullreport.pdf,pdf,,,,,,,2020
+monetary_policy_report_20210219,monetary_policy_reports,2021-02-19,Monetary Policy Report,,,31812,https://www.federalreserve.gov/monetarypolicy/files/20210219_mprfullreport.pdf,pdf,,,,,,,2021
+monetary_policy_report_20220225,monetary_policy_reports,2022-02-25,Monetary Policy Report,,,29400,https://www.federalreserve.gov/monetarypolicy/files/20220225_mprfullreport.pdf,pdf,,,,,,,2022
+monetary_policy_report_20230303,monetary_policy_reports,2023-03-03,Monetary Policy Report,,,29511,https://www.federalreserve.gov/monetarypolicy/files/20230303_mprfullreport.pdf,pdf,,,,,,,2023
+monetary_policy_report_20240301,monetary_policy_reports,2024-03-01,Monetary Policy Report,,,26796,https://www.federalreserve.gov/publications/files/20240301_mprfullreport.pdf,pdf,,,,,,,2024
+monetary_policy_report_20250207,monetary_policy_reports,2025-02-07,Monetary Policy Report,,,28203,https://www.federalreserve.gov/publications/files/20250207_mprfullreport.pdf,pdf,,,,,,,2025
+press_conference_20110427,press_conferences,2011-04-27,FOMC Press Conference Transcript,Chair,,8678,https://fraser.stlouisfed.org/files/text/historical/FOMC/meetingdocuments/FOMCpresconf20110427.txt,html,https://fraser.stlouisfed.org/title/federal-open-market-committee-meeting-minutes-transcripts-documents-677/meeting-april-26-27-2011-23299,,,,,,2011
+press_conference_20120125,press_conferences,2012-01-25,FOMC Press Conference Transcript,Chair,,10065,https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20120125.pdf,pdf,,,,,,,2012
+press_conference_20130320,press_conferences,2013-03-20,FOMC Press Conference Transcript,Chair,,8905,https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20130320.pdf,pdf,,,,,,,2013
+press_conference_20140319,press_conferences,2014-03-19,FOMC Press Conference Transcript,Chair,,7795,https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20140319.pdf,pdf,,,,,,,2014
+press_conference_20150318,press_conferences,2015-03-18,FOMC Press Conference Transcript,Chair,,7120,https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20150318.pdf,pdf,,,,,,,2015
+press_conference_20160316,press_conferences,2016-03-16,FOMC Press Conference Transcript,Chair,,7550,https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20160316.pdf,pdf,,,,,,,2016
+press_conference_20170315,press_conferences,2017-03-15,FOMC Press Conference Transcript,Chair,,6976,https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20170315.pdf,pdf,,,,,,,2017
+press_conference_20180321,press_conferences,2018-03-21,FOMC Press Conference Transcript,Chair,,7204,https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20180321.pdf,pdf,,,,,,,2018
+press_conference_20190130,press_conferences,2019-01-30,FOMC Press Conference Transcript,Chair,,7893,https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20190130.pdf,pdf,,,,,,,2019
+press_conference_20200129,press_conferences,2020-01-29,FOMC Press Conference Transcript,Chair,,9365,https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20200129.pdf,pdf,,,,,,,2020
+press_conference_20210127,press_conferences,2021-01-27,FOMC Press Conference Transcript,Chair,,9234,https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20210127.pdf,pdf,,,,,,,2021
+press_conference_20220126,press_conferences,2022-01-26,FOMC Press Conference Transcript,Chair,,9465,https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20220126.pdf,pdf,,,,,,,2022
+press_conference_20230201,press_conferences,2023-02-01,FOMC Press Conference Transcript,Chair,,7802,https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20230201.pdf,pdf,,,,,,,2023
+press_conference_20240131,press_conferences,2024-01-31,FOMC Press Conference Transcript,Chair,,9080,https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20240131.pdf,pdf,,,,,,,2024
+press_conference_20250129,press_conferences,2025-01-29,FOMC Press Conference Transcript,Chair,,8935,https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20250129.pdf,pdf,,,,,,,2025

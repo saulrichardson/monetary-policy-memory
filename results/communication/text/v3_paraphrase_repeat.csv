@@ -1,0 +1,581 @@
+sentence_id,test,edited,new_b_type,new_b_conditional,new_b_direction,new_c_memory,new_d_mechanism,new_e_uncertainty,b_type,b_conditional,b_direction,c_memory,d_mechanism,e_uncertainty
+20000202-p1-s0,P4,"Even when allowing for the marked acceleration of productivity gains, the Committee continues to be concerned that, over time, rises in demand will persist in outstripping the expansion of potential supply.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,yes
+20000628-p0-s0,P4,"During its meeting today, the Federal Open Market Committee chose to leave its current monetary policy posture unchanged, holding the target for the federal funds rate at 6-1/2 percent.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20001115-p1-s0,P4,"The degree to which the supply of available labor is utilized continues to be extraordinarily elevated, and despite exerting only a constrained impact on core price gauges so far, rising energy costs still carry the potential to drive up inflation expectations.",none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20001219-p1-s1,P4,"Although some risks to inflation remain, they are lessened by a more subdued pace of economic activity and the lack of any sign that longer-term expectations for inflation have risen.",none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20010103-p0-s0,P4,"Today, the Federal Open Market Committee resolved to reduce its federal funds rate target by 50 basis points to 6 percent.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20010131-p0-s0,P4,"During its meeting today, the Federal Open Market Committee opted to reduce its federal funds rate target by 50 basis points to 5-1/2 percent.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20010131-p0-s1,P4,"In an associated decision, the Board of Governors authorized a 50 basis point cut in the discount rate, bringing it to 5 percent.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20010131-p2-s1,P4,"Nonetheless, technological progress over the longer term and the associated productivity improvements show few signs of diminishing, and such gains, coupled with reduced interest rates, should bolster economic expansion over time.",none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20010131-p3-s0,P4,"Even so, taking into account presently accessible information along with its long-term objectives of sustainable economic growth and stable prices, the Committee maintains its view that the balance of risks leans primarily toward circumstances that could produce economic weakness over the foreseeable future.",none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20010418-p1-s0,P4,"Taking into account the information received since its March meeting, the FOMC has assessed the economic outlook.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20010418-p1-s3,P4,"Even though recorded productivity likely declined in the first quarter, the remarkable underlying pace of expansion that emerged over recent years seems to be mostly intact.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20010418-p2-s2,P4,"Consequently, the Committee concurred that altering the policy stance is justified throughout this prolonged period between meetings.",none,no,unclear,no,no,no,calendar,no,unclear,no,no,no
+20010627-p1-s1,P4,Inflation is anticipated to be held in check by the related reduction in pressures across labor and product markets.,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20010917-p0-s2,P4,"Until more typical market functioning is reestablished, exceptionally large amounts of liquidity will continue to be provided to financial markets by the Federal Reserve, as required.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,yes,no
+20010917-p1-s2,P4,"Given the information presently available alongside its long-term objectives of price stability and sustainable economic growth, the Committee maintains its view that, over the foreseeable horizon, the balance of risks is tilted primarily toward circumstances that could produce economic weakness.",none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20011211-p1-s0,P4,"Activity in the economy continues to be subdued, with underlying inflation likely to tick down from levels that are comparatively moderate.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20020130-p0-s0,P4,"Today, a decision was made by the Federal Open Market Committee to maintain its target for the federal funds rate at 1-3/4 percent.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20020130-p1-s1,P4,"The prospects for an economic rebound have turned more encouraging, as factors dampening the economy are beginning to abate, monetary policy stays supportive, and long-range projections for productivity increases continue to be positive.",none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20020924-p2-s0,P4,"Along with underlying gains in productivity that remain robust, the present supportive monetary policy posture ought to be adequate, with time, to encourage a strengthening business climate.",none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20020924-p3-s0,P4,"As a result, taking into account presently accessible data alongside its long-term objectives of price stability and sustainable economic growth, the Committee judges that, over the foreseeable horizon, the balance of risks is tilted primarily toward factors that could produce economic weakness.",none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20030129-p1-s1,P4,"Nonetheless, the Committee anticipates that once those risks diminish, in line with what most analysts project, an accommodative monetary policy stance combined with continuing productivity gains will, over time, bolster an improving economic environment.",none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20030318-p1-s2,P4,"The Committee anticipates that, once those uncertainties subside as anticipated by most analysts, the supportive orientation of monetary policy along with sustained productivity gains will bolster economic activity adequately to foster an improving economic environment over the course of time.",none,not_applicable,not_applicable,no,yes,yes,none,not_applicable,not_applicable,no,yes,yes
+20030318-p2-s1,P4,"Instead, the Committee chose to hold off on reaching that decision until some of those uncertainties subside.",none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20030506-p1-s2,P4,"Over time, an improving economic climate should be supported by these factors, in conjunction with an accommodative monetary policy stance and continuous productivity gains.",none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20030625-p1-s3,P4,"Because expectations regarding inflation remained muted, the Committee determined that adopting a marginally more accommodative monetary stance would provide additional backing to an economy it anticipates will strengthen over the course of time.",none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20030812-p0-s0,P4,A decision was made today by the Federal Open Market Committee to leave the target for the federal funds rate unchanged at 1 percent.,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20030812-p1-s2,P4,Both the pricing leverage of businesses and the growth of core consumer prices continue to be subdued.,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20030916-p1-s1,P4,"Information gathered over the intermeeting period confirms that expenditure is strengthening, even though the job market has been softening.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20040128-p1-s1,P4,Data gathered over the period between meetings verifies that output is growing at a rapid pace.,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20040128-p1-s2,P4,"Even though recruitment continues to be muted, different gauges point to an improving labor market.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20040128-p2-s2,P4,"Given that inflation is quite low and resource utilization is slack, the Committee judges that it can exercise patience in withdrawing its policy accommodation.",qualitative_duration,yes,unchanged,no,no,no,qualitative_duration,yes,easier,no,no,no
+20040504-p2-s2,P4,"At the present time, given subdued inflation and slack resource utilization, the Committee judges that accommodative policy can be withdrawn at a speed that is likely to be measured.",qualitative_direction,yes,tighter,no,no,no,qualitative_direction,no,tighter,no,no,no
+20040630-p0-s0,P4,"Today, a 25-basis-point increase in the target for the federal funds rate to 1-1/4 percent was decided by the Federal Open Market Committee.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20040810-p1-s3,P4,"Nonetheless, looking ahead, the economy seems set to return to a more robust pace of growth.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20040921-p1-s2,P4,"Even though energy costs have climbed, both inflation and expectations for inflation have softened over recent months.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20041110-p1-s1,P4,"Notwithstanding the increase in energy costs, economic output seems to be expanding at a moderate rate, and conditions in the labor market have gotten better.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20050322-p2-s1,P4,"Because underlying inflation is anticipated to remain restrained, the Committee considers that policy accommodation can be withdrawn at a rate that will likely be measured.",qualitative_direction,yes,tighter,no,no,no,qualitative_direction,yes,tighter,no,no,no
+20050503-p1-s1,P4,"Recent indicators point to some deceleration in the robust pace of expenditure growth, partially as a reaction to earlier rises in energy prices.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20050503-p1-s2,P4,"Nevertheless, it appears that job market conditions are continuing to get better at a gradual pace.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20050809-p1-s2,P4,"Although core inflation has been comparatively subdued over recent months and longer-horizon inflation expectations continue to be well restrained, inflationary pressures have persisted at an elevated level.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20050920-p2-s1,P4,"Instead, the combination of accommodative monetary policy and strong underlying productivity growth continues to support economic activity.",none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20051213-p1-s1,P4,"Over recent months, core inflation has persisted at comparatively low levels, and expectations for inflation over the longer horizon continue to be kept in check.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20051213-p1-s2,P4,"Nonetheless, potential rises in resource utilization, coupled with elevated energy costs, have the capacity to increase inflationary pressures.",none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20051213-p2-s0,P4,The Committee assesses that some additional measured tightening of policy is likely to be necessary in order to maintain an approximate balance in the risks to reaching both price stability and sustainable economic growth.,qualitative_direction,no,tighter,no,no,no,qualitative_direction,no,tighter,no,no,yes
+20060131-p2-s0,P4,"According to the Committee's assessment, some additional policy tightening might be necessary to maintain an approximate balance between the risks to achieving both price stability and sustainable economic growth.",qualitative_direction,no,tighter,no,no,yes,qualitative_direction,no,tighter,no,no,yes
+20060328-p1-s0,P4,"During the fourth quarter of 2005, the deceleration in real GDP growth appears to have stemmed primarily from transient or unique factors.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20060328-p1-s1,P4,"Although the expansion of the economy has staged a vigorous rebound during the present quarter, it seems likely to slow to a pace that is more sustainable.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20060328-p1-s3,P4,"Nevertheless, potential rises in resource utilization, coupled with high prices for energy and other commodities, have the capacity to increase inflationary pressures.",none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20060808-p2-s1,P4,"Nonetheless, upward price pressures appear likely to ease over time, driven by restrained inflation expectations as well as the combined impact of monetary policy steps and other elements curbing overall demand.",none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20070131-p2-s0,P4,"Over recent months, measures of core inflation have shown a modest improvement, and it appears likely that inflationary pressures will ease over time.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20070321-p3-s0,P4,"Under these conditions, the primary policy concern of the Committee continues to be the risk that inflation will not ease as anticipated.",none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20070509-p1-s0,P4,"During the early part of this year, the expansion of the economy decelerated, and the housing sector continues to undergo an adjustment.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20070509-p2-s0,P4,Underlying inflation continues to be moderately high.,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20070817-p0-s0,P4,"Conditions across financial markets have worsened, and more restrictive credit alongside elevated uncertainty hold the potential to dampen economic growth in the period ahead.",none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20071031-p1-s1,P4,"Nonetheless, the rate of economic growth is likely to moderate in the short run, driven in part by a deepening of the housing correction.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20071031-p1-s2,P4,"Together with the policy measure implemented in September, the decision taken today should aid in preventing some of the negative repercussions on the wider economy that could otherwise stem from disruptions in financial markets and foster moderate growth over time.",none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20071211-p1-s1,P4,"Furthermore, stress in financial markets has intensified over recent weeks.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20071211-p1-s2,P4,"Together with prior policy measures, the decision taken today should assist in fostering moderate growth over time.",none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20080122-p3-s1,P4,The Committee will keep evaluating how financial and other events influence the economic outlook and will take prompt action as necessary to counter those risks.,none,not_applicable,not_applicable,no,no,yes,qualitative_direction,yes,easier,no,no,yes
+20080311-p3-s1,P4,"Under these agreements, dollar funding of up to $30 billion for the ECB and up to $6 billion for the SNB will now be made available, reflecting respective increases of $10 billion and $2 billion.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20080625-p3-s0,P4,"Along with continuing steps to encourage market liquidity, the significant loosening of monetary policy enacted so far ought to assist in fostering moderate growth over time.",none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20080916-p1-s0,P4,"Pressures within financial markets have intensified considerably, and labor markets have deteriorated further.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20081008-p2-s1,P4,"Consequently, decreases in policy interest rates are being announced today by the Bank of Canada, the Bank of England, the European Central Bank, the Federal Reserve, Sveriges Riksbank, and the Swiss National Bank.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20081216-p1-s0,P4,"Subsequent to the Committee's previous meeting, the state of the labor market has worsened, and the data currently available show that spending by consumers, investment by businesses, and industrial output have fallen.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20081216-p3-s1,P4,"Specifically, the Committee expects that subdued economic conditions will likely justify extraordinarily low levels in the federal funds rate for some duration.",qualitative_duration,yes,easier,no,no,no,qualitative_duration,yes,easier,no,no,no
+20081216-p4-s0,P4,"Looking ahead, the Committee's policy will center on aiding the operation of financial markets and boosting the economy by means of open market operations and other steps that keep the Federal Reserve's balance sheet at a high level.",none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20081216-p4-s2,P4,"In addition, the Committee is assessing the possible advantages of buying longer-dated Treasury securities.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20090429-p2-s4,P4,"Taking into account the developing economic outlook alongside financial market conditions, the Committee will persist in assessing the schedule and total volume of its securities purchases.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20090812-p2-s4,P4,"Aiming to facilitate an orderly transition in markets as the acquisitions of Treasury securities are concluded, the Committee has resolved to progressively reduce the tempo of these transactions and expects the entire sum to be purchased by the end of October.",none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20090923-p0-s4,P4,"While economic activity will probably stay subdued for a period, the Committee expects that measures to stabilize financial institutions and markets, monetary and fiscal stimulus, and market forces will underpin stronger economic growth and a progressive recovery toward greater resource utilization amid price stability.",none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20090923-p1-s0,P4,"The Committee anticipates that inflation will stay muted for some time, given that considerable slack in resources is likely to keep suppressing cost pressures and longer-term expectations for inflation are stable.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20090923-p2-s0,P4,"Under these conditions, the Federal Reserve will persist in utilizing a broad spectrum of instruments to foster economic recovery and safeguard price stability.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20091104-p0-s2,P4,"Over the past few months, activity within the housing sector has risen.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20091216-p0-s0,P4,Data gathered following the November meeting of the Federal Open Market Committee indicates that economic activity has persisted in gaining momentum and that the weakening of the labor market is moderating.,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20091216-p0-s2,P4,"Even though it continues to be restrained by a weak job market, modest income growth, reduced housing wealth, and stringent credit, expenditure by households seems to be increasing at a moderate pace.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20100623-p0-s6,P4,"Nevertheless, the Committee expects resource utilization to progressively move back toward higher levels within an environment of price stability, even though the speed of economic recovery will likely be modest for a period.",none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,no
+20100810-p0-s5,P4,"Even so, the Committee foresees a steady restoration of higher degrees of resource utilization amid price stability, although the speed of economic recovery is likely to be more subdued in the near term than previously projected.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20100921-p1-s0,P4,"Gauges of underlying inflation are presently running somewhat beneath the levels that the Committee views as most compatible, over the longer term, with its mandate to foster maximum employment and price stability.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20100921-p1-s1,P4,"Because significant resource slack persists in dampening cost pressures and expectations for inflation over the longer horizon remain steady, inflation is likely to stay muted for a period prior to climbing to levels viewed by the Committee as aligned with its mandate.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20100921-p2-s0,P4,"The federal funds rate target range will be kept at 0 to 1/4 percent by the Committee, which still projects that economic circumstances, such as depressed resource utilization rates, muted inflation trends, and stable inflation expectations, will likely justify exceptionally low federal funds rate levels over an extended duration.",qualitative_duration,yes,easier,no,no,no,qualitative_duration,yes,unchanged,no,no,no
+20101103-p1-s1,P4,"At present, the rate of joblessness is running high and gauges of underlying inflation are somewhat subdued relative to what the Committee assesses as consistent with its dual mandate over the longer term.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20101103-p2-s2,P4,"Furthermore, the Committee plans to acquire an additional $600 billion in longer-term Treasury securities by the close of the second quarter of 2011, at a rate of approximately $75 billion monthly.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20101214-p2-s2,P4,"Furthermore, the Committee plans to acquire $600 billion in longer-term Treasury securities by the close of the second quarter of 2011, at a rate of approximately $75 billion each month.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20110126-p0-s0,P4,"Data gathered following the December meeting of the Federal Open Market Committee corroborates that economic recovery persists, albeit at a pace that has been inadequate to produce a meaningful improvement in labor market conditions.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20110126-p0-s1,P4,"Although household consumption growth accelerated toward the close of last year, it continues to be limited by elevated unemployment, sluggish income gains, reduced housing wealth, and restrictive credit.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20110622-p2-s2,P4,"By the close of this month, the Committee will finish purchasing $600 billion in longer-term Treasury securities, and it will keep in place its current practice of reinvesting principal receipts from its securities holdings.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20110809-p3-s0,P4,The Committee deliberated on the array of policy instruments at its disposal to foster a more robust economic revival within an environment of price stability.,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20111102-p1-s1,P4,"Over upcoming quarters, the Committee still projects that the economy will expand at a moderate rate, and it therefore foresees the jobless rate decreasing only slowly toward levels it considers aligned with its dual mandate.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20120620-p3-s0,P4,"Additionally, the Committee resolved to maintain until the end of the year its program aimed at lengthening the average maturity of its securities holdings.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20120620-p3-s1,P4,"In particular, the Committee plans to maintain its present rate of buying Treasury securities that have remaining maturities between 6 years and 30 years, alongside selling or redeeming an equivalent volume of Treasury securities whose remaining terms are roughly 3 years or fewer.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20120801-p0-s0,P4,Data collected since the Federal Open Market Committee's June meeting indicates that economic activity slowed somewhat during the first half of this year.,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20120913-p0-s1,P4,"The pace of job growth has been sluggish, and the rate of unemployment continues to be high.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20120913-p2-s1,P4,"Additionally, as announced in June, the Committee will proceed through the end of the year with its program to lengthen the average maturity of its securities portfolio, while keeping in place its current practice of reinvesting principal receipts from agency debt and agency mortgage-backed securities holdings into agency mortgage-backed securities.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20121024-p2-s0,P4,"The Committee will persist in acquiring additional agency mortgage-backed securities at a rate of $40 billion each month in order to foster a more robust economic recovery and aid in ensuring that, over time, inflation is at the pace most aligned with its dual mandate.",none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,no,no
+20121024-p2-s1,P4,"Furthermore, the Committee will proceed through the end of the year with its program aimed at lengthening the average maturity of its Treasury securities holdings, and it is preserving its current policy to reinvest principal repayments from its agency debt and agency mortgage-backed securities holdings into agency mortgage-backed securities.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20130130-p0-s0,P4,"Data gathered following the December meeting of the Federal Open Market Committee indicates that the expansion of economic activity came to a halt over the last few months, largely reflecting disruptions caused by weather along with other temporary elements.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20130918-p2-s1,P4,"Nevertheless, prior to altering the rate of its purchases, the Committee resolved to wait for additional proof that progress will be maintained.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20131218-p4-s3,P4,"Based upon its appraisal of these factors, the Committee currently foresees that keeping the existing target range for the federal funds rate will probably remain suitable long after the unemployment rate drops under 6-1/2 percent, particularly if forecasted inflation persists below the Committee's 2 percent longer-run target.",qualitative_duration,yes,unchanged,no,no,no,threshold,yes,unchanged,no,no,no
+20140319-p2-s0,P4,"In the Committee's current assessment, the wider economy exhibits adequate fundamental strength to sustain continuous progress in job market conditions.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20140319-p5-s1,P4,"It is presently expected by the Committee that economic circumstances could, for a period of time, justify holding the target federal funds rate beneath what it considers normal over the longer term, even once employment and inflation approach levels consistent with its mandate.",qualitative_duration,yes,easier,no,no,no,qualitative_duration,yes,easier,no,no,no
+20140618-p0-s3,P4,"While the housing sector's rebound continued to be slow, spending by households seems to be growing at a moderate pace, and business fixed investment began advancing once more.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20140917-p0-s4,P4,The rate of inflation has continued to track beneath the Committee's longer-run target.,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20141029-p3-s0,P4,"Today, the Committee reiterated its assessment that the existing 0 to 1/4 percent target range for the federal funds rate continues to be suitable, in order to foster sustained advancement toward price stability and maximum employment.",none,not_applicable,not_applicable,no,yes,no,none,no,unchanged,no,yes,no
+20141217-p0-s0,P4,Data collected since the Federal Open Market Committee's meeting in October indicates that economic activity is growing at a moderate rate.,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20141217-p2-s3,P4,"According to its present evaluation, the Committee deems that it is able to exercise patience when initiating the normalization of its monetary policy stance.",qualitative_duration,no,unchanged,no,no,no,qualitative_duration,no,unchanged,no,no,no
+20150429-p0-s5,P4,"Partially reflecting prior drops in energy prices and falling costs for imports other than energy, inflation remained beneath the Committee's longer-run target.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20150617-p0-s0,P4,"Data obtained since the Federal Open Market Committee met in April suggests that, following minimal change during the first quarter, economic activity has experienced moderate expansion.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20150617-p0-s2,P4,"Overall, a variety of labor market metrics indicates that the underuse of workforce resources lessened to some degree.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20150617-p0-s4,P4,"Persisting beneath the Committee's longer-run goal, inflation partially reflected prior drops in energy costs along with falling prices of non-energy imports; energy prices seem to have leveled out.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20150617-p1-s3,P4,"In the short term, inflation is projected to stay near its recent low level, yet the Committee foresees it climbing progressively toward 2 percent over the medium term as the job market strengthens further and the temporary influences of past decreases in energy and import prices fade.",none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20150729-p2-s3,P4,An increase in the target range for the federal funds rate is expected by the Committee to be suitable once it observes some additional progress in the labor market and has reasonable confidence that inflation will return to its 2 percent goal over the medium term.,threshold,yes,tighter,no,no,no,threshold,yes,tighter,no,no,no
+20150917-p0-s4,P4,"Partially driven by decreases in energy prices and the prices of non-energy imports, inflation has continued to fall short of the Committee's longer-run target.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20151028-p2-s1,P4,"To decide whether an increase in the target range is appropriate at its upcoming meeting, the Committee will evaluate both actual and anticipated advancement toward its goals of maximum employment and 2 percent inflation.",calendar,yes,tighter,no,no,no,calendar,yes,tighter,no,no,no
+20151216-p1-s1,P4,"At present, the Committee projects that, alongside incremental modifications to the posture of monetary policy, the expansion of economic activity will persist at a moderate rate and metrics of the labor market will keep firming.",none,no,unclear,no,no,no,unclear,no,unclear,no,no,no
+20151216-p2-s0,P4,"The Committee assesses that conditions in the labor market have shown substantial improvement during this year, and it holds reasonable confidence that inflation will increase to its 2 percent target over the medium term.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20151216-p3-s2,P4,"Because inflation currently falls short of 2 percent, the Committee will closely track both realized and anticipated progress toward its inflation objective.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20160127-p0-s0,P4,"Data gathered following the Federal Open Market Committee's December meeting suggests that, even though economic expansion decelerated toward the end of last year, conditions across the labor market experienced additional improvement.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20160127-p1-s2,P4,"Over the near term, inflation is projected to stay subdued, partly driven by additional drops in energy costs, yet it is anticipated to climb to 2 percent over the medium term once the temporary impacts of lower energy and import prices fade and labor market conditions firm further.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20160127-p2-s1,P4,"Because the stance of monetary policy continues to be accommodative, it fosters additional progress in labor market conditions and a return to 2 percent inflation.",none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20160316-p0-s2,P4,"Various recent measures, which feature robust job growth, indicate that the labor market is experiencing further strengthening.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20160316-p0-s3,P4,"Although inflation rose during recent months, it stayed below the Committee's 2 percent longer-run target, in part reflecting decreases in the prices of energy and non-energy imports.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20160316-p1-s3,P4,"Driven partly by earlier reductions in energy prices, inflation is projected to stay subdued over the near term, yet it is anticipated to climb to 2 percent across the medium term as the temporary impacts from falling energy and import prices fade and the labor market strengthens further.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20160427-p0-s1,P4,"Even though real income of households has increased at a solid pace and consumer sentiment stays elevated, the expansion in household spending has slowed.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20160427-p1-s3,P4,Inflation metrics as well as international economic and financial developments remain under the close observation of the Committee.,none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,no
+20160615-p0-s4,P4,"Partially driven by prior drops in energy costs and non-energy import prices, inflation has persisted beneath the 2 percent longer-run goal set by the Committee.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20160727-p0-s0,P4,Data gathered following the June meeting of the Federal Open Market Committee suggests that the job market grew stronger and that the economy has been growing at a moderate pace.,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20160921-p0-s0,P4,"Data gathered since the Federal Open Market Committee's July meeting indicates that further strengthening has occurred in the labor market, while the growth of economic activity has gained momentum compared to the modest rate recorded during the first half of this year.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20160921-p0-s2,P4,"Although spending by households has expanded at a robust pace, fixed investment by businesses has continued to be subdued.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20161102-p0-s2,P4,"Although spending by households has expanded at a moderate pace, fixed investment by businesses has continued to be weak.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20161214-p0-s1,P4,"Over recent months, employment increases have been strong, and the jobless rate has fallen.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20161214-p2-s1,P4,"Because the stance of monetary policy continues to be accommodative, it supports some additional improvement in labor market conditions alongside a return of inflation to 2 percent.",none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20170201-p0-s1,P4,"Employment growth continued to be strong, while the rate of unemployment held close to its recent low.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20170201-p0-s5,P4,"Indicators of inflation compensation that are market-based continue to be low, while, on balance, the majority of survey-derived gauges of longer-term inflation expectations have experienced little change.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20170201-p1-s1,P4,"The Committee anticipates that, as the stance of monetary policy undergoes gradual adjustments, economic activity will grow at a moderate rate, labor market conditions will firm somewhat further, and inflation will climb to 2 percent over the medium term.",none,no,unclear,no,yes,no,unclear,no,unclear,no,yes,no
+20170201-p2-s0,P4,"The Committee chose to keep the target range for the federal funds rate at 1/2 to 3/4 percent, taking into account observed and projected labor market conditions as well as inflation.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20170315-p0-s4,P4,"Indicators of inflation compensation derived from the market continue to sit at low levels, while survey-derived gauges of longer-horizon inflation expectations have, on the whole, exhibited little change.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20170503-p0-s5,P4,"With food and energy excluded, consumer prices decreased during March, and inflation continued to track somewhat below 2 percent.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20170503-p1-s1,P4,"The Committee considers the first-quarter slowdown in growth to be probably temporary and maintains its expectation that, through progressive modifications to the monetary policy stance, economic activity will grow at a moderate pace, labor market conditions will experience somewhat more firming, and inflation will settle near 2 percent across the medium term.",none,no,unclear,no,yes,no,qualitative_direction,no,tighter,no,yes,no
+20170614-p0-s0,P4,"According to data gathered after the Federal Open Market Committee's May meeting, the labor market has kept strengthening, and economic activity has expanded at a moderate pace thus far this year.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20170614-p0-s1,P4,"Since the start of the year, employment increases have eased but remained solid on average, while the rate of unemployment has decreased.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20170614-p1-s2,P4,"Over the short run, 12-month inflation is anticipated to persist slightly below 2 percent, yet it is projected to settle near the Committee's 2 percent target across the medium term.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20170726-p0-s1,P4,"Since the start of the year, employment growth has, on average, been robust, and the rate of unemployment has decreased.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20170726-p0-s3,P4,"Over a 12-month period, both total inflation and the metric that strips out food and energy costs have decreased and are operating under 2 percent.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20170920-p1-s1,P4,"Severe hardship has been inflicted on numerous communities, which have been devastated by Hurricanes Harvey, Irma, and Maria.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20170920-p4-s0,P4,The balance sheet normalization program detailed in the June 2017 Addendum to the Committee's Policy Normalization Principles and Plans will be launched by the Committee in October.,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20171213-p0-s3,P4,"Over a 12-month period, total inflation alongside inflation for items excluding food and energy have decreased this year and currently stand below 2 percent.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20171213-p2-s0,P4,"Considering both actual and anticipated labor market conditions and inflation, the Committee resolved to increase the target range for the federal funds rate to 1-1/4 to 1-1/2 percent.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20171213-p2-s1,P4,"Monetary policy continues to maintain an accommodative stance, thereby fostering robust labor market conditions and a lasting return to 2 percent inflation.",none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20180321-p0-s0,P4,"According to data acquired since the January meeting of the Federal Open Market Committee, the labor market has continued to gain strength, and economic activity has expanded at a moderate pace.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20180321-p0-s1,P4,"Over recent months, employment increases have been robust, while the unemployment rate has remained low.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20180321-p1-s2,P4,"The Committee anticipates that, alongside ongoing incremental adjustments to the stance of monetary policy, economic activity will grow at a moderate rate over the medium term, while labor market conditions will stay strong.",none,not_applicable,not_applicable,no,no,no,qualitative_direction,yes,tighter,no,yes,no
+20180502-p0-s1,P4,"Over recent months, employment growth has, on average, been robust, and the jobless rate has remained low.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20180613-p3-s0,P4,"To decide when and to what extent to modify the target range for the federal funds rate in the future, the Committee will evaluate both actual and projected economic circumstances in relation to its goals of maximum employment and symmetric 2 percent inflation.",none,no,unclear,no,no,no,none,no,unclear,no,no,no
+20180801-p0-s0,P4,Data obtained following the June meeting of the Federal Open Market Committee suggests that the labor market has persisted in strengthening and that economic activity has been expanding at a strong pace.,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20181219-p1-s1,P4,"The Committee assesses that some additional progressive rises in the target band for the federal funds rate will remain compatible with continuous growth in economic activity, robust labor market conditions, and inflation close to the Committee's symmetric 2 percent target across the medium term.",qualitative_direction,no,tighter,no,yes,no,qualitative_direction,no,tighter,no,yes,no
+20181219-p1-s2,P4,"Although the Committee considers the risks to economic prospects to be broadly balanced, it will persist in tracking international economic and financial conditions and evaluating their implications for the economic outlook.",none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20190130-p1-s2,P4,"Ongoing economic expansion, robust labor market conditions, and inflation close to the Committee's symmetric 2 percent target continue to be regarded by the Committee as the most probable results.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20190320-p0-s2,P4,Recent data indicate that growth in spending by households and business fixed investment decelerated during the first quarter.,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20190320-p0-s3,P4,"Over a 12-month period, total inflation has decreased, primarily due to lower energy prices, while inflation for items excluding food and energy stays close to 2 percent.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20190501-p0-s1,P4,"Over recent months, employment growth has, on average, been robust, and the rate of unemployment has continued to be low.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20190619-p0-s2,P4,"While the expansion in household expenditures seems to have strengthened relative to earlier in the year, measures of business fixed investment have been weak.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20190619-p0-s3,P4,"Measured over a 12-month period, both total inflation and inflation excluding food and energy remain under 2 percent.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20190619-p1-s2,P4,"Although uncertainties regarding this projection have risen, the Committee still considers ongoing growth in economic activity, robust labor market conditions, and inflation close to its symmetric 2 percent goal to be the most probable results.",none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20190619-p1-s3,P4,"Given these uncertainties as well as subdued inflationary pressures, the Committee will carefully track how incoming data affects the economic outlook and will take suitable action to maintain economic expansion, alongside a robust job market and inflation close to its symmetric 2 percent goal.",none,yes,unclear,no,no,yes,none,no,unclear,no,no,yes
+20190731-p3-s0,P4,"In August, two months ahead of what was previously indicated, the Committee will bring to an end the reduction of its overall securities holdings in the System Open Market Account.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20191011-p5-s1,P4,"Because the Federal Reserve's non-reserve liabilities have recently risen and are anticipated to expand further, the Desk has been instructed by the Committee to buy Treasury bills through at least the second quarter of next year, aiming to sustain ample reserve balances over time at or above early September 2019 levels.",none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20191011-p5-s2,P4,"Additionally, the Committee instructs the Desk to carry out overnight and term repurchase agreement operations until at least January of next year, aiming to guarantee that the reserve supply stays ample even amid steep rises in non-reserve liabilities and to reduce the risk of money market strains that could negatively influence policy implementation.",none,not_applicable,not_applicable,no,yes,yes,none,not_applicable,not_applicable,no,yes,yes
+20191011-p5-s3,P4,"Furthermore, the Desk is instructed by the Committee to execute overnight reverse repurchase operations (as well as reverse repurchase transactions with maturities exceeding one day if required to account for weekends, holidays, or comparable trading conventions) at an offering rate of 1.70 percent, subject only to the availability and value of Treasury securities held outright in the System Open Market Account for these operations and an individual counterparty cap of $30 billion each day.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20191011-p6-s0,P4,"The Desk is instructed by the Committee to maintain the rollover at auction of every principal payment derived from the Federal Reserve's Treasury security holdings, as well as to keep reinvesting all principal payments collected in each calendar month from the Federal Reserve's holdings of agency debt and agency mortgage-backed securities.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20191011-p6-s1,P4,"Monthly principal receipts from agency debt and agency mortgage-backed securities will keep being reinvested in Treasury securities for amounts up to $20 billion, so as to roughly mirror the maturity distribution of outstanding Treasuries, while any monthly principal exceeding $20 billion will continue to be reinvested in agency mortgage-backed securities.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20191011-p7-s0,P4,"Additionally, the Desk is instructed by the Committee to conduct dollar roll and coupon swap transactions as needed to help settle the Federal Reserve's agency mortgage-backed securities transactions.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20191011-p8-s0,P4,Further details regarding these plans may be obtained from the Federal Reserve Bank of New York's website.,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20191030-p1-s3,P4,"While evaluating the suitable trajectory for the target range of the federal funds rate, the Committee will maintain its monitoring of how incoming data affects the economic outlook.",none,no,unclear,no,no,no,none,no,unclear,no,no,no
+20191211-p1-s3,P4,"While evaluating the suitable trajectory for the target range of the federal funds rate, the Committee will persist in observing the effects of newly received information on the economic outlook, encompassing worldwide events and subdued inflationary pressures.",none,no,unclear,no,no,no,none,no,unclear,no,no,no
+20200129-p1-s2,P4,"The Committee considers the prevailing monetary policy posture to be suitable for supporting ongoing expansion in economic activity, robust labor market conditions, and the return of inflation to the Committee's symmetric 2 percent goal.",none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20200303-p0-s2,P4,"Today, to assist in reaching its objectives of maximum employment and price stability and given these risks, the Federal Open Market Committee determined to reduce the target range for the federal funds rate by 1/2 percentage point to 1 to 1-1/4 percent.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20200315-p1-s1,P4,"Over the near term, economic activity will be pressured by the impacts of the coronavirus, which will also introduce risks to the economic outlook.",none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20200315-p1-s2,P4,"Given these developments, the Committee resolved to reduce the target range for the federal funds rate to 0 to 1/4 percent.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20200315-p1-s3,P4,The Committee anticipates preserving this target range until it is convinced that the economy has withstood recent developments and is progressing toward fulfilling its objectives of maximum employment and price stability.,threshold,yes,unchanged,no,no,no,threshold,yes,unchanged,no,no,no
+20200315-p1-s4,P4,"This measure will assist in supporting economic activity, robust labor market conditions, and the return of inflation to the Committee's symmetric 2 percent target.",none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20200315-p2-s0,P4,"In order to support the economy, the Committee will deploy its instruments and take suitable measures as warranted, while continuing to assess how incoming data—encompassing matters of public health, international developments, and subdued inflationary pressures—affects the economic outlook.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20200315-p2-s1,P4,The Committee will evaluate both actual and projected economic developments in relation to its maximum employment goal and its symmetric 2 percent inflation target when deciding when and by how much to modify its monetary policy stance in the future.,none,yes,unclear,no,no,no,none,no,unclear,no,no,no
+20200315-p3-s0,P4,"The Federal Reserve stands ready to deploy the entire spectrum of its policy instruments to back the provision of credit to families and firms, and in doing so, advance its objectives of maximum employment and price stability.",none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20200315-p3-s2,P4,"Additionally, the Committee will reinvest every principal payment derived from the agency debt and agency mortgage-backed securities held by the Federal Reserve into agency mortgage-backed securities.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20200315-p3-s3,P4,"Furthermore, the Open Market Desk has lately increased its operations involving overnight and term repurchase agreements.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20200315-p3-s4,P4,"Market conditions will continue to be observed closely by the Committee, which stands ready to modify its plans as warranted.",none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,no
+20200315-p4-s0,P4,"To assist with the credit demands of households and businesses through an associated collection of actions, the Federal Reserve introduced steps regarding the discount window, intraday credit, capital and liquidity buffers for banks, reserve requirements, as well as U.S. dollar liquidity swap line agreements established jointly with other central banks.",none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20200315-p4-s1,P4,Further details are available on the Federal Reserve Board's website.,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20200323-p1-s1,P4,"In order to sustain the smooth functioning of markets and the effective transmission of monetary policy to wider financial conditions, the Federal Reserve will persist in buying Treasury and agency mortgage-backed securities in whatever quantities are necessary.",none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20200323-p1-s4,P4,"In addition to maintaining its close observation of market conditions, the Committee will evaluate the suitable rate of its purchases of securities during upcoming meetings.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20200323-p3-s0,P4,"Associated with these plans, the Committee gave its unanimous approval instructing and empowering the Federal Reserve Bank of New York to carry out transactions within the System Open Market Account pursuant to the following domestic policy directive, unless directed otherwise:",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20200323-p4-s0,P4,"Starting March 23, 2020, the Desk is instructed by the Federal Open Market Committee to carry out open market operations as required to keep the federal funds rate within a target range of 0 to 1/4 percent.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20200323-p4-s2,P4,"Additionally, the Desk is instructed by the Committee to incorporate the purchase of agency commercial mortgage-backed securities into its acquisitions of agency mortgage-backed securities.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20200323-p5-s0,P4,"Additionally, the Desk is instructed by the Committee to keep carrying out overnight and term repurchase agreement transactions in order to guarantee an ample supply of reserves and to foster the orderly operation of short-term U.S. dollar funding markets.",none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20200323-p8-s0,P4,Additional details about open market operations and reinvestments may be accessed via the Federal Reserve Bank of New York's website.,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20200429-p0-s0,P4,"The Federal Reserve is dedicated to deploying its complete array of instruments to aid the U.S. economy throughout this difficult period, in doing so advancing its objectives of maximum employment and price stability.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20200429-p1-s3,P4,"Financial conditions have been substantially impacted, and the flow of credit to American households and firms has been hindered, by interruptions to economic activity both domestically and internationally.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20200429-p2-s1,P4,"Given these developments, the Committee chose to keep the target range for the federal funds rate at 0 to 1/4 percent.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20200429-p4-s2,P4,"Market conditions will be attentively tracked by the Committee, which stands ready to alter its plans as appropriate.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,yes
+20200610-p4-s2,P4,"Developments will be carefully tracked by the Committee, which stands ready to modify its plans as warranted.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20200729-p1-s3,P4,"Over recent months, broad financial conditions have strengthened, partly as a result of policy actions intended to support the economy and the flow of credit to American households and businesses.",none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20200916-p1-s0,P4,Profound human and economic adversity is being inflicted throughout the United States and across the globe by the COVID-19 pandemic.,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20200916-p1-s1,P4,"While economic activity and employment have improved over the past few months, they continue to be substantially beneath their levels at the start of the year.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20200916-p3-s0,P4,"Over the longer term, the Committee aims to attain both maximum employment and an inflation rate of 2 percent.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20200916-p3-s1,P4,"Because inflation has persistently remained below this longer-run objective, the Committee seeks to reach inflation moderately above 2 percent for a period of time, in order that inflation averages 2 percent over time and longer-term inflation expectations stay firmly anchored at 2 percent.",none,not_applicable,not_applicable,yes,yes,no,none,not_applicable,not_applicable,yes,yes,no
+20200916-p3-s2,P4,The Committee anticipates sustaining an accommodative monetary policy stance until these outcomes are attained.,none,yes,unchanged,no,no,no,threshold,yes,unchanged,no,no,no
+20200916-p3-s3,P4,"The Committee chose to leave the target range for the federal funds rate at 0 to 1/4 percent and anticipates that sustaining this target range will remain suitable until conditions in the labor market reach levels in line with the Committee's assessments of maximum employment, inflation has climbed to 2 percent, and it is on course to moderately surpass 2 percent for some time.",threshold,yes,unchanged,no,no,no,threshold,yes,unchanged,no,no,no
+20200916-p4-s0,P4,"While evaluating the suitable position of monetary policy, the Committee will keep tracking what incoming information implies for the economic outlook.",none,no,unclear,no,no,no,none,no,unclear,no,no,no
+20201105-p1-s1,P4,"Although economic activity and employment have sustained their recovery, both are still substantially below their levels at the start of the year.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20201216-p3-s4,P4,"Additionally, the Federal Reserve will persist in expanding its holdings of Treasury securities by no less than $80 billion each month and agency mortgage-backed securities by no less than $40 billion each month, until substantial further progress toward the Committee's goals of maximum employment and price stability has been achieved.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20210127-p1-s1,P4,"Over recent months, the rebound in employment and economic activity has slowed its pace, with the softness primarily focused in the sectors most negatively impacted by the pandemic.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20210317-p1-s1,P4,"Even though those sectors most severely impacted by the pandemic continue to be weak, measures of economic activity and employment have recently picked up after a slowdown in the speed of the recovery.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20210317-p1-s2,P4,The inflation rate continues to remain under 2 percent.,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20210616-p1-s1,P4,"Against the backdrop of this progress and robust policy support, measures of economic activity and employment have improved.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20210616-p2-s1,P4,"While advancements in vaccination will likely keep lessening the economic impact of the public health crisis, risks to the economic outlook still persist.",none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20210616-p3-s1,P4,"Because inflation has consistently run under this longer-run objective, the Committee will seek to attain inflation moderately exceeding 2 percent for a period, so that inflation averages 2 percent over time and longer-term inflation expectations stay firmly anchored at 2 percent.",none,not_applicable,not_applicable,yes,no,no,none,not_applicable,not_applicable,yes,yes,no
+20210728-p1-s0,P4,"Bolstered by vaccination progress and robust policy backing, measures of economic activity and employment have persisted in strengthening.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20210728-p1-s1,P4,"While progress has been made across the industries hit hardest by the pandemic, their recovery remains incomplete.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20210728-p3-s4,P4,"The Committee signaled last December that it would keep expanding its holdings of Treasury securities by no less than $80 billion monthly and agency mortgage-backed securities by a minimum of $40 billion per month, continuing until substantial further progress has been achieved toward its targets of maximum employment and price stability.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20210728-p3-s5,P4,"The economy has advanced toward these objectives in the period since, and the Committee will persist in evaluating such headway at subsequent meetings.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20210922-p3-s5,P4,Progress toward these objectives has been achieved by the economy since that time.,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20210922-p3-s6,P4,"The Committee considers that slowing the rate of asset acquisitions might shortly be justified, provided developments proceed largely in line with expectations.",none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,no
+20211103-p1-s1,P4,"Although the industries experiencing the greatest negative impact from the pandemic have shown progress over recent months, the increase in COVID-19 cases during the summer has decelerated their rebound.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20211103-p2-s1,P4,"Ongoing growth in economic activity and employment, along with a decrease in inflation, are projected to be underpinned by advances in vaccinations and the alleviation of supply constraints.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,yes,no
+20211103-p2-s2,P4,The outlook for the economy continues to face risks.,none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20211103-p3-s4,P4,"Because the economy has achieved substantial further progress toward the Committee's objectives since last December, the Committee determined to start scaling down the monthly rate of its net asset purchases by $10 billion for Treasury securities and $5 billion for agency mortgage-backed securities.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20211103-p3-s7,P4,"In the Committee's assessment, comparable monthly cutbacks in the rate of net asset purchases will probably be suitable, though it stands ready to alter the buying pace should shifts in the economic outlook justify doing so.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20211103-p3-s8,P4,"Continued purchases and holdings of securities by the Federal Reserve will keep encouraging orderly market functioning and accommodative financial conditions, thus bolstering the flow of credit to households and businesses.",none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20211215-p1-s3,P4,Mismatches between supply and demand associated with the pandemic and the reopening of the economy have continued to add to elevated levels of inflation.,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20211215-p3-s1,P4,"To assist in achieving these objectives, the Committee resolved to maintain the federal funds rate target range at 0 to 1/4 percent.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20211215-p3-s2,P4,"Given that inflation has run above 2 percent for some time, the Committee anticipates that preserving this target range will be suitable until conditions in the labor market achieve levels in line with the Committee's evaluations of maximum employment.",threshold,yes,unchanged,no,no,no,threshold,yes,unchanged,no,no,no
+20211215-p3-s3,P4,"The Committee resolved to scale back the monthly rate of its net asset acquisitions by $20 billion in Treasury securities and $10 billion in agency mortgage-backed securities, reflecting inflation developments and further progress in the labor market.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20220126-p2-s2,P4,"The Committee anticipates that an increase in the target range for the federal funds rate will be warranted before long, given that inflation significantly exceeds 2 percent and the job market remains robust.",qualitative_direction,yes,tighter,no,no,no,qualitative_direction,yes,tighter,no,no,no
+20220126-p2-s3,P4,"A decision was made by the Committee to persist in scaling back the rate of its net asset purchases each month, concluding them in early March.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20220126-p2-s4,P4,"Starting in February, the Committee will expand its portfolio by a minimum of $20 billion monthly in Treasury securities and no less than $10 billion monthly in agency mortgage-backed securities.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20220316-p0-s1,P4,"Over recent months, employment growth has been robust, and the jobless rate has dropped considerably.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20220316-p1-s0,P4,Enormous human and economic distress is being caused by Russia's invasion of Ukraine.,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20220316-p1-s1,P4,"Although the consequences for the United States economy remain highly uncertain, over the near term the invasion alongside connected developments is likely to exert further upward pressure on inflation and act as a drag on economic activity.",none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20220316-p2-s1,P4,"The Committee anticipates that inflation will revert to its 2 percent target and the job market will stay robust, given a suitable tightening of the monetary policy stance.",none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20220316-p2-s2,P4,"To help advance these objectives, the Committee resolved to lift the federal funds rate target range to 1/4 to 1/2 percent and foresees that continued increases in the target range will be suitable.",qualitative_direction,no,tighter,no,no,no,qualitative_direction,no,tighter,no,no,no
+20220504-p0-s0,P4,"Spending by households and fixed investment by businesses stayed robust, even though aggregate economic activity dipped slightly during the first quarter.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20220504-p0-s1,P4,"Over recent months, employment growth has been strong, and the rate of unemployment has fallen considerably.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20220504-p1-s3,P4,"Additionally, interruptions to supply chains are likely to be aggravated by China's COVID-induced lockdowns.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20220504-p2-s3,P4,"Furthermore, the Committee resolved to start cutting back its portfolio of Treasury securities, agency debt, and agency mortgage-backed securities on June 1, in accordance with the Plans for Reducing the Size of the Federal Reserve's Balance Sheet published alongside this release.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20220615-p2-s1,P4,"To help achieve these objectives, the Committee resolved to lift the target range for the federal funds rate to 1-1/2 to 1-3/4 percent and foresees that continued hikes in the target range will be suitable.",qualitative_direction,no,tighter,no,no,no,qualitative_direction,no,tighter,no,no,no
+20220615-p2-s3,P4,Restoring inflation to its 2 percent target is an outcome to which the Committee remains firmly dedicated.,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20220727-p0-s0,P4,Measures of expenditure and output have recently moderated.,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20220727-p1-s0,P4,"Immense adversity, both human and economic, is resulting from the war Russia is waging against Ukraine.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20220727-p1-s1,P4,"Further upward pressure is being exerted on inflation, and global economic activity is being dampened, by the war and associated developments.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20221102-p2-s1,P4,"To further these objectives, the Committee resolved to increase the federal funds rate's target range to 3-3/4 to 4 percent.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20221102-p2-s2,P4,"In order to reach a monetary policy stance restrictive enough to restore inflation to 2 percent over time, the Committee expects that continued increases in the target range will be suitable.",qualitative_direction,no,tighter,no,yes,no,qualitative_direction,no,tighter,no,yes,no
+20221102-p2-s3,P4,"When deciding the speed of upcoming increases in the target range, the Committee will consider the total accumulated tightening of monetary policy, the delayed impact of monetary policy on economic activity and inflation, and economic and financial developments.",qualitative_direction,yes,tighter,no,no,no,qualitative_direction,yes,tighter,no,no,no
+20230201-p2-s4,P4,"Furthermore, the Committee will proceed with shrinking its portfolio of Treasury securities, agency debt, and agency mortgage-backed securities, in line with the plans it previously announced.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20230201-p3-s2,P4,"A broad array of information will be factored into the Committee's evaluations, encompassing indicators of labor market conditions, inflationary pressures and expectations regarding inflation, as well as financial and international developments.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20230322-p1-s2,P4,The magnitude of these impacts remains uncertain.,none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20230322-p2-s3,P4,"To achieve a monetary policy posture restrictive enough to bring inflation back to 2 percent over time, the Committee expects that some further policy tightening could be warranted.",qualitative_direction,no,tighter,no,yes,no,qualitative_direction,no,tighter,no,yes,no
+20230503-p1-s2,P4,The magnitude of these impacts continues to be uncertain.,none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20230503-p2-s3,P4,"When evaluating the degree to which further policy firming may be appropriate to restore inflation to 2 percent over time, the Committee will consider the accumulated tightening of monetary policy, the delayed effects of monetary policy on economic activity and inflation, along with economic and financial developments.",qualitative_direction,yes,tighter,no,yes,no,qualitative_direction,yes,tighter,no,yes,no
+20230614-p0-s0,P4,Latest data suggest that the expansion of economic activity has persisted at a moderate rate.,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20230614-p2-s3,P4,"To assess the degree of further policy firming that might be suitable for bringing inflation back to 2 percent over time, the Committee will factor in the total monetary policy tightening accumulated so far, the delayed impact of monetary policy on economic activity and inflation, as well as economic and financial developments.",qualitative_direction,no,tighter,no,yes,no,qualitative_direction,yes,tighter,no,yes,no
+20231101-p0-s0,P4,"Recent data suggest that during the third quarter, economic activity advanced at a robust pace.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20231213-p0-s0,P4,Latest indicators point to a moderation in the expansion of economic activity from the robust pace recorded during the third quarter.,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20231213-p2-s3,P4,"When assessing how much further policy firming could be suitable to bring inflation back to 2 percent over time, the Committee will consider the total tightening of monetary policy implemented so far, the delayed effects of monetary policy on economic activity and inflation, as well as economic and financial developments.",qualitative_direction,yes,tighter,no,yes,no,qualitative_direction,yes,tighter,no,yes,no
+20240131-p1-s1,P4,"In the Committee's view, the risks associated with reaching its employment and inflation objectives are progressing toward a better balance.",none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20240131-p2-s0,P4,"To support its objectives, the Committee chose to keep the target range for the federal funds rate unchanged at 5-1/4 to 5-1/2 percent.",none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,no,no
+20240131-p2-s1,P4,"When evaluating any revisions to the target range for the federal funds rate, the Committee will thoroughly review incoming information, the shifting outlook, and the balance of risks.",none,no,unclear,no,no,yes,none,no,unclear,no,no,yes
+20240131-p2-s2,P4,Lowering the target range is not anticipated by the Committee to be suitable until it has acquired increased assurance that inflation is advancing sustainably toward 2 percent.,threshold,yes,easier,no,no,no,threshold,yes,easier,no,no,no
+20240501-p0-s0,P4,Latest data point to an ongoing expansion in economic activity at a firm rate.,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20240501-p0-s3,P4,"Over recent months, there has been an absence of additional advancement toward the Committee's 2 percent inflation target.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20240501-p2-s3,P4,"Furthermore, the Committee will proceed with decreasing its portfolio of Treasury securities, agency debt, and agency mortgage-backed securities.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20240501-p2-s4,P4,"Starting in June, the Committee will decelerate the contraction of its securities holdings by lowering the monthly redemption limit on Treasury securities from $60 billion to $25 billion.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20240612-p0-s3,P4,"Over recent months, modest additional headway has been made toward the Committee's 2 percent inflation target.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20240731-p0-s1,P4,"Employment increases have slowed down, and while the rate of unemployment has risen, it continues to be low.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20240731-p0-s3,P4,"Over recent months, some additional headway has been made toward the Committee's 2 percent inflation target.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20240731-p1-s2,P4,"Uncertainty clouds the economic trajectory, and the Committee remains watchful of the risks confronting both dimensions of its dual mandate.",none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20240918-p0-s2,P4,"While inflation continues to be somewhat elevated, it has advanced further toward the Committee's 2 percent target.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20240918-p1-s1,P4,"The Committee has developed increased confidence that inflation is progressing sustainably toward 2 percent, and it assesses the risks surrounding the attainment of its employment and inflation targets to be approximately balanced.",none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20240918-p2-s0,P4,"The Committee opted to reduce the target range for the federal funds rate by 1/2 percentage point to 4-3/4 to 5 percent, taking into account advancements made regarding inflation and the balance of risks.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20240918-p2-s3,P4,The Committee remains firmly dedicated to fostering maximum employment and bringing inflation back to its 2 percent target.,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20241107-p0-s2,P4,"Although inflation continues to be somewhat elevated, it has advanced toward the Committee's 2 percent target.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20241107-p2-s0,P4,"To advance its objectives, the Committee opted to reduce the federal funds rate's target range by 1/4 percentage point to 4-1/2 to 4-3/4 percent.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20250319-p2-s3,P4,"Starting in April, the Committee will moderate the rate at which its securities holdings decrease by lowering the monthly redemption ceiling for Treasury securities from $25 billion to $5 billion.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20250507-p1-s1,P4,There has been an additional rise in uncertainty regarding the prospects for the economy.,none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20250618-p1-s1,P4,"While uncertainty surrounding economic prospects has decreased, it continues to be heightened.",none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20250730-p0-s0,P4,"Even though the figures remain influenced by fluctuations in net exports, recent metrics suggest that the expansion of economic activity slowed during the first half of the year.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20250917-p0-s2,P4,Inflation has increased and continues to be somewhat high.,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20250917-p2-s0,P4,"To advance its goals and considering the change in the balance of risks, the Committee opted to reduce the federal funds rate target range by 1/4 percentage point to 4 to 4-1/4 percent.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,yes
+20251029-p2-s0,P4,"To promote its objectives and given the change in the balance of risks, the Committee chose to reduce the target range for the federal funds rate by 1/4 percentage point, bringing it to 3-3/4 to 4 percent.",none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20251029-p2-s2,P4,The Committee resolved to bring the decrease in its total securities holdings to an end on December 1.,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20251210-p4-s0,P4,The Committee assesses that reserve balances have decreased to ample levels and will begin purchasing shorter-maturity Treasury securities as necessary to continuously sustain an ample supply of reserves.,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20000202-p1-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,yes
+20000628-p0-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20001115-p1-s0,R,,none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20001219-p1-s1,R,,none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20010103-p0-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20010131-p0-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20010131-p0-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20010131-p2-s1,R,,none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20010131-p3-s0,R,,none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20010418-p1-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20010418-p1-s3,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20010418-p2-s2,R,,none,no,unclear,no,no,no,calendar,no,unclear,no,no,no
+20010627-p1-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20010917-p0-s2,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,yes,no
+20010917-p1-s2,R,,none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20011211-p1-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20020130-p0-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20020130-p1-s1,R,,none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20020924-p2-s0,R,,none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20020924-p3-s0,R,,none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20030129-p1-s1,R,,none,not_applicable,not_applicable,no,yes,yes,none,not_applicable,not_applicable,no,yes,no
+20030318-p1-s2,R,,none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,yes
+20030318-p2-s1,R,,none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20030506-p1-s2,R,,none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20030625-p1-s3,R,,none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20030812-p0-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20030812-p1-s2,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20030916-p1-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20040128-p1-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20040128-p1-s2,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20040128-p2-s2,R,,qualitative_duration,yes,unchanged,no,no,no,qualitative_duration,yes,easier,no,no,no
+20040504-p2-s2,R,,qualitative_direction,no,tighter,no,no,no,qualitative_direction,no,tighter,no,no,no
+20040630-p0-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20040810-p1-s3,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20040921-p1-s2,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20041110-p1-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20050322-p2-s1,R,,qualitative_direction,yes,tighter,no,no,no,qualitative_direction,yes,tighter,no,no,no
+20050503-p1-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20050503-p1-s2,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20050809-p1-s2,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20050920-p2-s1,R,,none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20051213-p1-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20051213-p1-s2,R,,none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20051213-p2-s0,R,,qualitative_direction,no,tighter,no,no,yes,qualitative_direction,no,tighter,no,no,yes
+20060131-p2-s0,R,,qualitative_direction,no,tighter,no,no,yes,qualitative_direction,no,tighter,no,no,yes
+20060328-p1-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20060328-p1-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20060328-p1-s3,R,,none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20060808-p2-s1,R,,none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20070131-p2-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20070321-p3-s0,R,,none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20070509-p1-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20070509-p2-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20070817-p0-s0,R,,none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20071031-p1-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20071031-p1-s2,R,,none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20071211-p1-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20071211-p1-s2,R,,none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20080122-p3-s1,R,,qualitative_direction,yes,easier,no,no,yes,qualitative_direction,yes,easier,no,no,yes
+20080311-p3-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20080625-p3-s0,R,,none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20080916-p1-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20081008-p2-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20081216-p1-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20081216-p3-s1,R,,qualitative_duration,yes,easier,no,no,no,qualitative_duration,yes,easier,no,no,no
+20081216-p4-s0,R,,none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20081216-p4-s2,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20090429-p2-s4,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20090812-p2-s4,R,,none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20090923-p0-s4,R,,none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20090923-p1-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20090923-p2-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20091104-p0-s2,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20091216-p0-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20091216-p0-s2,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20100623-p0-s6,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20100810-p0-s5,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20100921-p1-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20100921-p1-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20100921-p2-s0,R,,qualitative_duration,yes,easier,no,no,no,qualitative_duration,yes,unchanged,no,no,no
+20101103-p1-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20101103-p2-s2,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20101214-p2-s2,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20110126-p0-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20110126-p0-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20110622-p2-s2,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20110809-p3-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20111102-p1-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20120620-p3-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20120620-p3-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20120801-p0-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20120913-p0-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20120913-p2-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20121024-p2-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20121024-p2-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20130130-p0-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20130918-p2-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20131218-p4-s3,R,,threshold,yes,unchanged,no,no,no,threshold,yes,unchanged,no,no,no
+20140319-p2-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20140319-p5-s1,R,,qualitative_duration,yes,easier,no,no,no,qualitative_duration,yes,easier,no,no,no
+20140618-p0-s3,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20140917-p0-s4,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20141029-p3-s0,R,,none,not_applicable,not_applicable,no,no,no,none,no,unchanged,no,yes,no
+20141217-p0-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20141217-p2-s3,R,,qualitative_duration,no,tighter,no,no,no,qualitative_duration,no,unchanged,no,no,no
+20150429-p0-s5,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20150617-p0-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20150617-p0-s2,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20150617-p0-s4,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20150617-p1-s3,R,,none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20150729-p2-s3,R,,threshold,yes,tighter,no,no,no,threshold,yes,tighter,no,no,no
+20150917-p0-s4,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20151028-p2-s1,R,,calendar,yes,tighter,no,no,no,calendar,yes,tighter,no,no,no
+20151216-p1-s1,R,,qualitative_direction,no,unclear,no,yes,no,unclear,no,unclear,no,no,no
+20151216-p2-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20151216-p3-s2,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20160127-p0-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20160127-p1-s2,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20160127-p2-s1,R,,none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20160316-p0-s2,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20160316-p0-s3,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20160316-p1-s3,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20160427-p0-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20160427-p1-s3,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20160615-p0-s4,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20160727-p0-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20160921-p0-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20160921-p0-s2,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20161102-p0-s2,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20161214-p0-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20161214-p2-s1,R,,none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20170201-p0-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20170201-p0-s5,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20170201-p1-s1,R,,none,no,unclear,no,yes,no,unclear,no,unclear,no,yes,no
+20170201-p2-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20170315-p0-s4,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20170503-p0-s5,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20170503-p1-s1,R,,qualitative_direction,no,tighter,no,yes,no,qualitative_direction,no,tighter,no,yes,no
+20170614-p0-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20170614-p0-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20170614-p1-s2,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20170726-p0-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20170726-p0-s3,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20170920-p1-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20170920-p4-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20171213-p0-s3,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20171213-p2-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20171213-p2-s1,R,,none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20180321-p0-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20180321-p0-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20180321-p1-s2,R,,qualitative_direction,yes,tighter,no,yes,no,qualitative_direction,yes,tighter,no,yes,no
+20180502-p0-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20180613-p3-s0,R,,none,no,unclear,no,no,no,none,no,unclear,no,no,no
+20180801-p0-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20181219-p1-s1,R,,qualitative_direction,no,tighter,no,yes,no,qualitative_direction,no,tighter,no,yes,no
+20181219-p1-s2,R,,none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20190130-p1-s2,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20190320-p0-s2,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20190320-p0-s3,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20190501-p0-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20190619-p0-s2,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20190619-p0-s3,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20190619-p1-s2,R,,none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20190619-p1-s3,R,,qualitative_direction,yes,unclear,no,no,yes,none,no,unclear,no,no,yes
+20190731-p3-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20191011-p5-s1,R,,none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20191011-p5-s2,R,,none,not_applicable,not_applicable,no,yes,yes,none,not_applicable,not_applicable,no,yes,yes
+20191011-p5-s3,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20191011-p6-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20191011-p6-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20191011-p7-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20191011-p8-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20191030-p1-s3,R,,none,no,unclear,no,no,no,none,no,unclear,no,no,no
+20191211-p1-s3,R,,none,no,unclear,no,no,no,none,no,unclear,no,no,no
+20200129-p1-s2,R,,none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20200303-p0-s2,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20200315-p1-s1,R,,none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20200315-p1-s2,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20200315-p1-s3,R,,threshold,yes,unchanged,no,no,no,threshold,yes,unchanged,no,no,no
+20200315-p1-s4,R,,none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20200315-p2-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20200315-p2-s1,R,,none,no,unclear,no,no,no,none,no,unclear,no,no,no
+20200315-p3-s0,R,,none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20200315-p3-s2,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20200315-p3-s3,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20200315-p3-s4,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20200315-p4-s0,R,,none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20200315-p4-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20200323-p1-s1,R,,none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20200323-p1-s4,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20200323-p3-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20200323-p4-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20200323-p4-s2,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20200323-p5-s0,R,,none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20200323-p8-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20200429-p0-s0,R,,none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,no,no
+20200429-p1-s3,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20200429-p2-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20200429-p4-s2,R,,none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20200610-p4-s2,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20200729-p1-s3,R,,none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20200916-p1-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20200916-p1-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20200916-p3-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20200916-p3-s1,R,,none,not_applicable,not_applicable,yes,yes,no,none,not_applicable,not_applicable,yes,yes,no
+20200916-p3-s2,R,,none,not_applicable,not_applicable,no,no,no,threshold,yes,unchanged,no,no,no
+20200916-p3-s3,R,,threshold,yes,unchanged,no,no,no,threshold,yes,unchanged,no,no,no
+20200916-p4-s0,R,,none,no,unclear,no,no,no,none,no,unclear,no,no,no
+20201105-p1-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20201216-p3-s4,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20210127-p1-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20210317-p1-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20210317-p1-s2,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20210616-p1-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20210616-p2-s1,R,,none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20210616-p3-s1,R,,none,not_applicable,not_applicable,yes,no,no,none,not_applicable,not_applicable,yes,yes,no
+20210728-p1-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20210728-p1-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20210728-p3-s4,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20210728-p3-s5,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20210922-p3-s5,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20210922-p3-s6,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20211103-p1-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20211103-p2-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,yes,no
+20211103-p2-s2,R,,none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20211103-p3-s4,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20211103-p3-s7,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20211103-p3-s8,R,,none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20211215-p1-s3,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20211215-p3-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20211215-p3-s2,R,,threshold,yes,unchanged,no,no,no,threshold,yes,unchanged,no,no,no
+20211215-p3-s3,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20220126-p2-s2,R,,qualitative_direction,yes,tighter,no,no,no,qualitative_direction,yes,tighter,no,no,no
+20220126-p2-s3,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20220126-p2-s4,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20220316-p0-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20220316-p1-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20220316-p1-s1,R,,none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20220316-p2-s1,R,,none,not_applicable,not_applicable,no,yes,no,none,not_applicable,not_applicable,no,yes,no
+20220316-p2-s2,R,,qualitative_direction,no,tighter,no,no,no,qualitative_direction,no,tighter,no,no,no
+20220504-p0-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20220504-p0-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20220504-p1-s3,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20220504-p2-s3,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20220615-p2-s1,R,,qualitative_direction,no,tighter,no,no,no,qualitative_direction,no,tighter,no,no,no
+20220615-p2-s3,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20220727-p0-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20220727-p1-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20220727-p1-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20221102-p2-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20221102-p2-s2,R,,qualitative_direction,no,tighter,no,yes,no,qualitative_direction,no,tighter,no,yes,no
+20221102-p2-s3,R,,none,yes,tighter,no,yes,no,qualitative_direction,yes,tighter,no,no,no
+20230201-p2-s4,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20230201-p3-s2,R,,none,no,unclear,no,no,no,none,not_applicable,not_applicable,no,no,no
+20230322-p1-s2,R,,none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20230322-p2-s3,R,,qualitative_direction,no,tighter,no,yes,no,qualitative_direction,no,tighter,no,yes,no
+20230503-p1-s2,R,,none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20230503-p2-s3,R,,qualitative_direction,yes,tighter,no,yes,no,qualitative_direction,yes,tighter,no,yes,no
+20230614-p0-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20230614-p2-s3,R,,qualitative_direction,yes,tighter,no,yes,no,qualitative_direction,yes,tighter,no,yes,no
+20231101-p0-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20231213-p0-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20231213-p2-s3,R,,qualitative_direction,yes,tighter,no,yes,no,qualitative_direction,yes,tighter,no,yes,no
+20240131-p1-s1,R,,none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20240131-p2-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20240131-p2-s1,R,,none,no,unclear,no,no,yes,none,no,unclear,no,no,yes
+20240131-p2-s2,R,,threshold,yes,easier,no,no,no,threshold,yes,easier,no,no,no
+20240501-p0-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20240501-p0-s3,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20240501-p2-s3,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20240501-p2-s4,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20240612-p0-s3,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20240731-p0-s1,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20240731-p0-s3,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20240731-p1-s2,R,,none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20240918-p0-s2,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20240918-p1-s1,R,,none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20240918-p2-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20240918-p2-s3,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20241107-p0-s2,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20241107-p2-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20250319-p2-s3,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20250507-p1-s1,R,,none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20250618-p1-s1,R,,none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20250730-p0-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20250917-p0-s2,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20250917-p2-s0,R,,none,not_applicable,not_applicable,no,no,yes,none,not_applicable,not_applicable,no,no,yes
+20251029-p2-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20251029-p2-s2,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no
+20251210-p4-s0,R,,none,not_applicable,not_applicable,no,no,no,none,not_applicable,not_applicable,no,no,no

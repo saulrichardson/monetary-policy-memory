@@ -1,0 +1,755 @@
+{
+  "params": {
+    "sigma": 2.0,
+    "gamma": 3.86,
+    "beta": 0.9902427357425654,
+    "markup": 0.25,
+    "gov_share": 0.17,
+    "calvo": 0.8,
+    "rho_z": 0.95,
+    "rho_g": 0.56,
+    "rho_m": 0.64,
+    "sd_z": 0.007,
+    "sd_g": 0.224,
+    "sd_m": 0.115
+  },
+  "derived_coefficients": {
+    "labor": 0.19981018032868778,
+    "eta": 0.24970347712091895,
+    "mc_y": 1.4545227542293528,
+    "natural_z": 0.8591845493562231,
+    "natural_g": 0.14081545064377682,
+    "a": 1.4457831325301207,
+    "natural_rate_z": -0.11030249754382347,
+    "natural_rate_g": 0.09066197838564559,
+    "calvo_factor": 0.0519514528514869,
+    "kappa": 0.07556457028776109,
+    "markup_loading": 0.024649785964990317
+  },
+  "source_replication": {
+    "max_sd_difference_pp": 0.05187879634340842,
+    "max_relative_sd_difference_percent": 0.9058319197998748,
+    "qualification": "First-order reconstruction from printed primitives and calibration; small table discrepancies remain. No source consumption-equivalent welfare replication claimed."
+  },
+  "matched_shapes": [
+    {
+      "rho": 0.8,
+      "phi_pi": 1.5,
+      "phi_x": 0.5,
+      "kind": "current",
+      "window": 1,
+      "decay": 0.0,
+      "inflation_sd": 3.259810487448083,
+      "output_gap_sd": 2.369034521461007,
+      "rate_sd": 3.132691728848797,
+      "rate_change_sd": 1.4088554162468574,
+      "loss": 16.434964127310444
+    },
+    {
+      "rho": 0.8,
+      "phi_pi": 1.5,
+      "phi_x": 0.5,
+      "kind": "rolling",
+      "window": 12,
+      "decay": 0.0,
+      "inflation_sd": 3.0397837036718935,
+      "output_gap_sd": 2.434360025882063,
+      "rate_sd": 2.3534138520824985,
+      "rate_change_sd": 0.9725289452876411,
+      "loss": 15.277164835905209
+    },
+    {
+      "rho": 0.8,
+      "phi_pi": 1.5,
+      "phi_x": 0.5,
+      "kind": "geometric",
+      "window": 12,
+      "decay": 0.8461538461538461,
+      "inflation_sd": 3.082638778042323,
+      "output_gap_sd": 2.412236671691144,
+      "rate_sd": 2.4146248619309434,
+      "rate_change_sd": 0.9978510743420204,
+      "loss": 15.438155860618934
+    }
+  ],
+  "optimized_best": [
+    {
+      "rho": 0.0,
+      "kind": "current",
+      "phi_pi": 11.508010043180137,
+      "phi_x": 3.0,
+      "window": 1,
+      "decay": 0.0,
+      "inflation_sd": 2.481197837747152,
+      "output_gap_sd": 1.9514529774859297,
+      "rate_sd": 10.480035529138892,
+      "rate_change_sd": 9.533413542929244,
+      "loss": 12.161134327220111,
+      "success": true,
+      "boundary": true,
+      "multistart_loss_spread": 1.0312817266822094e-10,
+      "equilibrium_residual": 8.326672684688674e-17,
+      "spectral_radius": 0.95
+    },
+    {
+      "rho": 0.0,
+      "kind": "geometric",
+      "phi_pi": 20.0,
+      "phi_x": 2.1562162112310665,
+      "window": 12,
+      "decay": 0.8461538461538461,
+      "inflation_sd": 1.973998058870631,
+      "output_gap_sd": 1.7070629814733507,
+      "rate_sd": 7.869415047813823,
+      "rate_change_sd": 7.122584543606231,
+      "loss": 8.049286223036876,
+      "success": true,
+      "boundary": true,
+      "multistart_loss_spread": 6.252776074688882e-13,
+      "equilibrium_residual": 5.329070518200751e-15,
+      "spectral_radius": 0.95
+    },
+    {
+      "rho": 0.0,
+      "kind": "rolling",
+      "phi_pi": 20.0,
+      "phi_x": 2.537839547037468,
+      "window": 8,
+      "decay": 0.0,
+      "inflation_sd": 1.961346686521474,
+      "output_gap_sd": 1.7495560130234729,
+      "rate_sd": 8.190131983990158,
+      "rate_change_sd": 7.5480699981632124,
+      "loss": 8.249392305738926,
+      "success": true,
+      "boundary": true,
+      "multistart_loss_spread": 3.035793838535028e-12,
+      "equilibrium_residual": 6.772360450213455e-15,
+      "spectral_radius": 0.95
+    },
+    {
+      "rho": 0.4,
+      "kind": "current",
+      "phi_pi": 11.208925305651897,
+      "phi_x": 2.7145592600147825,
+      "window": 1,
+      "decay": 0.0,
+      "inflation_sd": 2.4040148565075565,
+      "output_gap_sd": 1.999386321730854,
+      "rate_sd": 9.12903096708891,
+      "rate_change_sd": 7.366971943177802,
+      "loss": 11.443617221794847,
+      "success": true,
+      "boundary": false,
+      "multistart_loss_spread": 5.118749868415762e-11,
+      "equilibrium_residual": 5.585809592645319e-16,
+      "spectral_radius": 0.95
+    },
+    {
+      "rho": 0.4,
+      "kind": "geometric",
+      "phi_pi": 20.0,
+      "phi_x": 2.2711882797090497,
+      "window": 12,
+      "decay": 0.8461538461538461,
+      "inflation_sd": 2.0094531305078696,
+      "output_gap_sd": 1.7172087960826932,
+      "rate_sd": 6.853290416413745,
+      "rate_change_sd": 5.33004449934457,
+      "loss": 7.926059723685819,
+      "success": true,
+      "boundary": true,
+      "multistart_loss_spread": 2.892797112963308e-12,
+      "equilibrium_residual": 7.771561172376096e-15,
+      "spectral_radius": 0.95
+    },
+    {
+      "rho": 0.4,
+      "kind": "rolling",
+      "phi_pi": 20.0,
+      "phi_x": 2.6261018351230256,
+      "window": 8,
+      "decay": 0.0,
+      "inflation_sd": 1.9857399399228208,
+      "output_gap_sd": 1.760148500951657,
+      "rate_sd": 7.144277411961266,
+      "rate_change_sd": 5.695744267376452,
+      "loss": 8.062099849188254,
+      "success": true,
+      "boundary": true,
+      "multistart_loss_spread": 1.9539925233402755e-12,
+      "equilibrium_residual": 2.55351295663786e-15,
+      "spectral_radius": 0.95
+    },
+    {
+      "rho": 0.8,
+      "kind": "current",
+      "phi_pi": 14.198369245809747,
+      "phi_x": 3.0,
+      "window": 1,
+      "decay": 0.0,
+      "inflation_sd": 2.222562127188137,
+      "output_gap_sd": 2.1508356648097045,
+      "rate_sd": 6.722001221668279,
+      "rate_change_sd": 4.3119682649026,
+      "loss": 10.469582474710656,
+      "success": true,
+      "boundary": true,
+      "multistart_loss_spread": 9.488232421972498e-11,
+      "equilibrium_residual": 3.885780586188048e-16,
+      "spectral_radius": 0.95
+    },
+    {
+      "rho": 0.8,
+      "kind": "geometric",
+      "phi_pi": 20.0,
+      "phi_x": 2.8069017258386353,
+      "window": 12,
+      "decay": 0.8461538461538461,
+      "inflation_sd": 2.167540239348851,
+      "output_gap_sd": 1.777770991380215,
+      "rate_sd": 5.084181136926093,
+      "rate_change_sd": 3.017086042305365,
+      "loss": 8.375678343650971,
+      "success": true,
+      "boundary": true,
+      "multistart_loss_spread": 4.730438263322867e-12,
+      "equilibrium_residual": 8.881784197001252e-16,
+      "spectral_radius": 0.95
+    },
+    {
+      "rho": 0.8,
+      "kind": "rolling",
+      "phi_pi": 20.0,
+      "phi_x": 3.0,
+      "window": 8,
+      "decay": 0.0,
+      "inflation_sd": 2.095429267698981,
+      "output_gap_sd": 1.8504158324602071,
+      "rate_sd": 5.247174798008617,
+      "rate_change_sd": 3.140877443030395,
+      "loss": 8.365519436166025,
+      "success": true,
+      "boundary": true,
+      "multistart_loss_spread": 0.0,
+      "equilibrium_residual": 1.3322676295501878e-15,
+      "spectral_radius": 0.95
+    },
+    {
+      "rho": 0.9,
+      "kind": "current",
+      "phi_pi": 16.784756500395098,
+      "phi_x": 3.0,
+      "window": 1,
+      "decay": 0.0,
+      "inflation_sd": 2.099164901663038,
+      "output_gap_sd": 2.331158698404738,
+      "rate_sd": 5.3173904511265935,
+      "rate_change_sd": 2.9789212349208243,
+      "loss": 10.40628698571671,
+      "success": true,
+      "boundary": true,
+      "multistart_loss_spread": 4.39541736341198e-11,
+      "equilibrium_residual": 2.220446049250313e-16,
+      "spectral_radius": 0.95
+    },
+    {
+      "rho": 0.9,
+      "kind": "geometric",
+      "phi_pi": 20.0,
+      "phi_x": 3.0,
+      "window": 8,
+      "decay": 0.7777777777777778,
+      "inflation_sd": 2.132555189419368,
+      "output_gap_sd": 2.0491890386160665,
+      "rate_sd": 4.1621854046808915,
+      "rate_change_sd": 2.0688407258605586,
+      "loss": 9.093443098762489,
+      "success": true,
+      "boundary": true,
+      "multistart_loss_spread": 0.0,
+      "equilibrium_residual": 7.771561172376096e-16,
+      "spectral_radius": 0.95
+    },
+    {
+      "rho": 0.9,
+      "kind": "rolling",
+      "phi_pi": 20.0,
+      "phi_x": 3.0,
+      "window": 8,
+      "decay": 0.0,
+      "inflation_sd": 2.1389066651559876,
+      "output_gap_sd": 2.042989017394851,
+      "rate_sd": 4.078468998226957,
+      "rate_change_sd": 2.014503524959216,
+      "loss": 9.081404034834653,
+      "success": true,
+      "boundary": true,
+      "multistart_loss_spread": 0.0,
+      "equilibrium_residual": 2.7755575615628914e-15,
+      "spectral_radius": 0.95
+    }
+  ],
+  "robustness": {
+    "scenarios": [
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9
+    ],
+    "scenario_interpretation": "Design sensitivity over Calvo price nonadjustment; not a confidence interval or an estimated distribution.",
+    "menu_count": 440,
+    "invalid_cases": 0,
+    "benchmark": "Best rule in the same finite menu, re-optimized with knowledge of each scenario.",
+    "selected": [
+      {
+        "selection": "central_calibration",
+        "policy_id": 399,
+        "rho": 0.8,
+        "phi_pi": 20.0,
+        "phi_x": 2.0,
+        "kind": "geometric",
+        "window": 12,
+        "decay": 0.8461538461538461,
+        "loss_at_central": 8.541790857002226,
+        "worst_relative_regret_percent": 11.217814261839143,
+        "mean_relative_regret_percent": 5.707019426364974,
+        "worst_calvo": 0.9
+      },
+      {
+        "selection": "minimax_regret",
+        "policy_id": 399,
+        "rho": 0.8,
+        "phi_pi": 20.0,
+        "phi_x": 2.0,
+        "kind": "geometric",
+        "window": 12,
+        "decay": 0.8461538461538461,
+        "loss_at_central": 8.541790857002226,
+        "worst_relative_regret_percent": 11.217814261839143,
+        "mean_relative_regret_percent": 5.707019426364974,
+        "worst_calvo": 0.9
+      },
+      {
+        "selection": "current_only_minimax",
+        "policy_id": 34,
+        "rho": 0.8,
+        "phi_pi": 12.0,
+        "phi_x": 2.0,
+        "kind": "current",
+        "window": 1,
+        "decay": 0.0,
+        "loss_at_central": 10.61849246819957,
+        "worst_relative_regret_percent": 29.06431187455929,
+        "mean_relative_regret_percent": 24.1392135282756,
+        "worst_calvo": 0.85
+      }
+    ],
+    "oracle": [
+      {
+        "calvo": 0.7,
+        "loss": 11.236378611184463,
+        "policy_id": 119,
+        "rho": 0.8,
+        "phi_pi": 20.0,
+        "phi_x": 2.0,
+        "kind": "rolling",
+        "window": 4,
+        "decay": 0.0
+      },
+      {
+        "calvo": 0.75,
+        "loss": 10.19736157657377,
+        "policy_id": 359,
+        "rho": 0.8,
+        "phi_pi": 20.0,
+        "phi_x": 2.0,
+        "kind": "geometric",
+        "window": 8,
+        "decay": 0.7777777777777778
+      },
+      {
+        "calvo": 0.8,
+        "loss": 8.541790857002226,
+        "policy_id": 399,
+        "rho": 0.8,
+        "phi_pi": 20.0,
+        "phi_x": 2.0,
+        "kind": "geometric",
+        "window": 12,
+        "decay": 0.8461538461538461
+      },
+      {
+        "calvo": 0.85,
+        "loss": 6.484879955270007,
+        "policy_id": 439,
+        "rho": 0.8,
+        "phi_pi": 20.0,
+        "phi_x": 2.0,
+        "kind": "geometric",
+        "window": 20,
+        "decay": 0.9047619047619048
+      },
+      {
+        "calvo": 0.9,
+        "loss": 4.470468493385116,
+        "policy_id": 434,
+        "rho": 0.8,
+        "phi_pi": 12.0,
+        "phi_x": 2.0,
+        "kind": "geometric",
+        "window": 20,
+        "decay": 0.9047619047619048
+      }
+    ]
+  },
+  "verification": {
+    "passed": true,
+    "checks": [
+      {
+        "name": "current: QZ equilibrium residual",
+        "error": 2.220446049250313e-16,
+        "tolerance": 1e-10,
+        "passed": true
+      },
+      {
+        "name": "current: Lyapunov vs independent impulse sum",
+        "error": 5.421010862427522e-19,
+        "tolerance": 1e-10,
+        "passed": true
+      },
+      {
+        "name": "current: independent-shock covariance sum",
+        "error": 6.505213034913027e-19,
+        "tolerance": 1e-10,
+        "passed": true
+      },
+      {
+        "name": "rolling: QZ equilibrium residual",
+        "error": 1.3322676295501878e-15,
+        "tolerance": 1e-10,
+        "passed": true
+      },
+      {
+        "name": "rolling: Lyapunov vs independent impulse sum",
+        "error": 2.168404344971009e-19,
+        "tolerance": 1e-10,
+        "passed": true
+      },
+      {
+        "name": "rolling: independent-shock covariance sum",
+        "error": 4.336808689942018e-19,
+        "tolerance": 1e-10,
+        "passed": true
+      },
+      {
+        "name": "geometric: QZ equilibrium residual",
+        "error": 2.220446049250313e-15,
+        "tolerance": 1e-10,
+        "passed": true
+      },
+      {
+        "name": "geometric: Lyapunov vs independent impulse sum",
+        "error": 1.2197274440461925e-19,
+        "tolerance": 1e-10,
+        "passed": true
+      },
+      {
+        "name": "geometric: independent-shock covariance sum",
+        "error": 1.0842021724855044e-19,
+        "tolerance": 1e-10,
+        "passed": true
+      },
+      {
+        "name": "Zero added memory reproduces current-rule covariance",
+        "error": 1.3010426069826053e-18,
+        "tolerance": 1e-12,
+        "passed": true
+      },
+      {
+        "name": "Exact memory-filter interchange with zero output feedback",
+        "error": 2.42861286636753e-17,
+        "tolerance": 1e-11,
+        "passed": true
+      },
+      {
+        "name": "Geometric averaging unit total gain",
+        "error": 1.1102230246251565e-16,
+        "tolerance": 1e-12,
+        "passed": true
+      },
+      {
+        "name": "Matched mean lag, 12-quarter rolling vs geometric",
+        "error": 8.881784197001252e-16,
+        "tolerance": 1e-12,
+        "passed": true
+      }
+    ],
+    "meaning": "Implementation verification; not independent empirical validation."
+  },
+  "seconds": 14.462039917008951,
+  "activity": {
+    "rate_sd_cap": 3.132691728848797,
+    "cap_units": "Annualized log percentage points; stationary rate-level standard deviation, not a pathwise bound.",
+    "primary_comparison": [
+      {
+        "rho": 0.8,
+        "phi_pi": 2.4555523822104686,
+        "phi_x": 0.26396425644149385,
+        "kind": "current",
+        "window": 1,
+        "decay": 0.0,
+        "inflation_sd": 2.6022932692895706,
+        "output_gap_sd": 2.80117384314509,
+        "rate_sd": 3.1326917289398253,
+        "rate_change_sd": 1.4088046191455386,
+        "loss": 14.814780308281396,
+        "rate_sd_cap": 3.132691728848797,
+        "feasible": true,
+        "success": true,
+        "converged_starts": 5,
+        "multistart_loss_spread": 3.5215919069742085e-10,
+        "coefficient_boundary": false,
+        "constraint_residual": 9.102807396743628e-11,
+        "budget_multiple": 1.0
+      },
+      {
+        "rho": 0.8,
+        "phi_pi": 10.392424868065248,
+        "phi_x": 0.8047272154066086,
+        "kind": "rolling",
+        "window": 12,
+        "decay": 0.0,
+        "inflation_sd": 2.03449504406394,
+        "output_gap_sd": 2.447332286547095,
+        "rate_sd": 3.1326917288862215,
+        "rate_change_sd": 1.43216846182675,
+        "loss": 10.324880554461208,
+        "rate_sd_cap": 3.132691728848797,
+        "feasible": true,
+        "success": true,
+        "converged_starts": 5,
+        "multistart_loss_spread": 3.595204134398955e-10,
+        "coefficient_boundary": false,
+        "constraint_residual": 3.742428589248448e-11,
+        "budget_multiple": 1.0
+      },
+      {
+        "rho": 0.8,
+        "phi_pi": 8.461006199446185,
+        "phi_x": 0.7217689704665958,
+        "kind": "geometric",
+        "window": 12,
+        "decay": 0.8461538461538461,
+        "inflation_sd": 2.064853716898503,
+        "output_gap_sd": 2.46434481026188,
+        "rate_sd": 3.132691729013543,
+        "rate_change_sd": 1.3867544423436946,
+        "loss": 10.532891365434821,
+        "rate_sd_cap": 3.132691728848797,
+        "feasible": true,
+        "success": true,
+        "converged_starts": 5,
+        "multistart_loss_spread": 3.2595615095942776e-10,
+        "coefficient_boundary": false,
+        "constraint_residual": 1.6474599462412698e-10,
+        "budget_multiple": 1.0
+      }
+    ],
+    "expanded_domain_audit": [
+      {
+        "kind": "current",
+        "primary_loss": 14.814780308281396,
+        "expanded_loss": 14.814780308410933,
+        "absolute_loss_difference": 1.2953726979958446e-10,
+        "expanded_boundary": false
+      },
+      {
+        "kind": "rolling",
+        "primary_loss": 10.324880554461208,
+        "expanded_loss": 10.324880554521407,
+        "absolute_loss_difference": 6.019895693043509e-11,
+        "expanded_boundary": false
+      },
+      {
+        "kind": "geometric",
+        "primary_loss": 10.532891365434821,
+        "expanded_loss": 10.532891365434821,
+        "absolute_loss_difference": 0.0,
+        "expanded_boundary": false
+      }
+    ],
+    "menu_count": 288,
+    "feasible_in_all_scenarios": 87,
+    "scenarios": [
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9
+    ],
+    "selected": [
+      {
+        "selection": "central_calibration",
+        "policy_id": 172,
+        "rho": 0.8,
+        "phi_pi": 12.0,
+        "phi_x": 0.75,
+        "kind": "rolling",
+        "window": 12,
+        "decay": 0.0,
+        "central_loss": 10.394253180603835,
+        "max_rate_sd": 3.317609284966344,
+        "budget_violations": 2,
+        "worst_feasible_comparator_excess_percent": 11.958428176865187,
+        "mean_feasible_comparator_excess_percent": 2.257513781580467,
+        "central_cost_vs_central_choice_percent": 0.0
+      },
+      {
+        "selection": "minimax_regret",
+        "policy_id": 156,
+        "rho": 0.8,
+        "phi_pi": 8.0,
+        "phi_x": 0.75,
+        "kind": "rolling",
+        "window": 12,
+        "decay": 0.0,
+        "central_loss": 10.665088241100388,
+        "max_rate_sd": 3.0937460985136553,
+        "budget_violations": 0,
+        "worst_feasible_comparator_excess_percent": 10.606844356961753,
+        "mean_feasible_comparator_excess_percent": 4.559395764393903,
+        "central_cost_vs_central_choice_percent": 2.605623086052433
+      },
+      {
+        "selection": "current_only_minimax",
+        "policy_id": 8,
+        "rho": 0.8,
+        "phi_pi": 1.5,
+        "phi_x": 0.0,
+        "kind": "current",
+        "window": 1,
+        "decay": 0.0,
+        "central_loss": 21.14012811273624,
+        "max_rate_sd": 3.115248144467992,
+        "budget_violations": 0,
+        "worst_feasible_comparator_excess_percent": 164.6894697709422,
+        "mean_feasible_comparator_excess_percent": 116.377135874341,
+        "central_cost_vs_central_choice_percent": 103.38284766994815
+      }
+    ],
+    "scenario_interpretation": "Calvo sensitivity set chosen by design; not an estimated confidence set.",
+    "oracle": "Best feasible candidate in the same 288-policy menu for each known scenario.",
+    "cost_of_robustness_percent": 2.605623086052433,
+    "limits": "The common rate-volatility budget is a design constraint. It does not impose a lower bound or cap individual rate realizations. All policies have rho=.8; memory choices are current, rolling12, or same-mean-age geometric."
+  },
+  "refinement": {
+    "meaning": "Finer menu over the same domain, containing all coarse candidates. The original 288-policy experiment remains separate.",
+    "rate_sd_cap": 3.132691728848797,
+    "scenarios": [
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9
+    ],
+    "menu_count": 10962,
+    "invalid_cases": 0,
+    "all_scenario_feasible_count": 1782,
+    "selected": [
+      {
+        "selection": "central_calibration",
+        "rho": 0.8,
+        "phi_pi": 10.549999999999999,
+        "phi_x": 0.8,
+        "kind": "rolling",
+        "window": 12,
+        "decay": 0.0,
+        "central_loss": 10.32649181563495,
+        "max_rate_sd": 3.2914424507824904,
+        "budget_violations": 2,
+        "worst_excess_loss_percent": 16.084554715324305,
+        "central_cost_percent": 0.0,
+        "scenario_losses": [
+          15.36213450248188,
+          12.520893442251937,
+          10.32649181563495,
+          8.58206925294044,
+          7.0437693058746005
+        ],
+        "scenario_rate_sds": [
+          3.2914424507824904,
+          3.2107268952771313,
+          3.1320366265341737,
+          3.053984440438372,
+          2.9731219630134227
+        ]
+      },
+      {
+        "selection": "minimax_regret",
+        "rho": 0.8,
+        "phi_pi": 7.565789473684211,
+        "phi_x": 0.75,
+        "kind": "rolling",
+        "window": 12,
+        "decay": 0.0,
+        "central_loss": 10.725017752087442,
+        "max_rate_sd": 3.0679970225801627,
+        "budget_violations": 0,
+        "worst_excess_loss_percent": 14.69917600989108,
+        "central_cost_percent": 3.859257757306289,
+        "scenario_losses": [
+          16.80644781807717,
+          13.370583425810707,
+          10.725017752087442,
+          8.655819221151209,
+          6.939517878660606
+        ],
+        "scenario_rate_sds": [
+          3.0679970225801627,
+          3.0126578282013807,
+          2.957965698199967,
+          2.9024039713188374,
+          2.8432116578134976
+        ]
+      },
+      {
+        "selection": "current_only_minimax",
+        "rho": 0.8,
+        "phi_pi": 1.5,
+        "phi_x": 0.0,
+        "kind": "current",
+        "window": 1,
+        "decay": 0.0,
+        "central_loss": 21.14012811273624,
+        "max_rate_sd": 3.115248144467992,
+        "budget_violations": 0,
+        "worst_excess_loss_percent": 190.54536286690956,
+        "central_cost_percent": 104.71742475725172,
+        "scenario_losses": [
+          29.985737985957897,
+          24.837382725389517,
+          21.14012811273624,
+          18.739044209238212,
+          17.62968823841276
+        ],
+        "scenario_rate_sds": [
+          3.115248144467992,
+          2.7998586929639355,
+          2.461894031211543,
+          2.0840442758921642,
+          1.617626563454396
+        ]
+      }
+    ],
+    "oracle_losses": [
+      14.652631695129063,
+      12.406571081172283,
+      10.32649181563495,
+      8.199120811906809,
+      6.067791984168893
+    ],
+    "seconds": 9.710065499995835
+  }
+}
